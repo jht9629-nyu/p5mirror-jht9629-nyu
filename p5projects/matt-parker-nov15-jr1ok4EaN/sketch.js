@@ -27,6 +27,7 @@ function setup() {
 }
 function draw() {
   // console.log('frameCount', frameCount);
+  loadPixels();
   if ((m < 1) | (m >= n * n)) {
     xset(n - 1, n - 1, (o = p));
     xset(9, 9, (p = xcolor(random(n), n, n)));

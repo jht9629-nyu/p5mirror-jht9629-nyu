@@ -1,10 +1,294 @@
 # Sketches for jht9629-nyu
-976 sketches  
-[matt-parker-oct-16 v3](../../p5projects/matt-parker-oct-16%20v3-8DQnfxeLs) [[p5js](https://editor.p5js.org/jht9629-nyu/sketches/8DQnfxeLs)]<!-- 2026-05-25T07:50:50.695Z -->  
+1254 sketches  
+[2026-wk12-jht1900-first v1.2](../../p5projects/2026-wk12-jht1900-first%20v1.2-pm_Hh0xh4) [[p5js](https://editor.p5js.org/jht9629-nyu/sketches/pm_Hh0xh4)]<!-- 2026-11-29T23:15:14.779Z -->  
+[2026-wk12-jht1900-first v1.1](../../p5projects/2026-wk12-jht1900-first%20v1.1-MpY0L88I8) [[p5js](https://editor.p5js.org/jht9629-nyu/sketches/MpY0L88I8)]<!-- 2026-11-29T16:10:27.688Z -->  
+[2026-wk12-jht1900-first v1](../../p5projects/2026-wk12-jht1900-first%20v1-bp3xsrrUw) [[p5js](https://editor.p5js.org/jht9629-nyu/sketches/bp3xsrrUw)]<!-- 2026-11-29T16:02:37.664Z -->  
+[2026-wk12-jht1900-first v3](../../p5projects/2026-wk12-jht1900-first%20v3-Nyp218p8D) [[p5js](https://editor.p5js.org/jht9629-nyu/sketches/Nyp218p8D)]<!-- 2026-11-29T15:42:22.445Z -->  
+[2026-wk12-jht1900-first v2](../../p5projects/2026-wk12-jht1900-first%20v2-JNg4mEKQX) [[p5js](https://editor.p5js.org/jht9629-nyu/sketches/JNg4mEKQX)]<!-- 2026-11-29T15:40:35.790Z -->  
+[2026-WK09-Melting-Me-Yijie](../../p5projects/2026-WK09-Melting-Me-Yijie-l4l3fXXL9) [[p5js](https://editor.p5js.org/jht9629-nyu/sketches/l4l3fXXL9)]<!-- 2026-11-23T16:15:32.357Z -->  
+[2026-wk10-forward](../../p5projects/2026-wk10-forward-m0U-ZzkKe) [[p5js](https://editor.p5js.org/jht9629-nyu/sketches/m0U-ZzkKe)]<!-- 2026-11-23T15:38:53.819Z -->  
+[2026-wk10-Assignment-10-audio-Fiona](../../p5projects/2026-wk10-Assignment-10-audio-Fiona-LLRIGYQZ6) [[p5js](https://editor.p5js.org/jht9629-nyu/sketches/LLRIGYQZ6)]<!-- 2026-11-23T15:15:43.847Z -->  
+[2026-wk10-Amenable-wasabi-dashboard-Kim](../../p5projects/2026-wk10-Amenable-wasabi-dashboard-Kim-cY8C0Brrs) [[p5js](https://editor.p5js.org/jht9629-nyu/sketches/cY8C0Brrs)]<!-- 2026-11-23T15:13:10.724Z -->  
+[Star burst copy](../../p5projects/Star%20burst%20copy-X6rtLs0B0) [[p5js](https://editor.p5js.org/jht9629-nyu/sketches/X6rtLs0B0)]<!-- 2026-11-23T14:49:46.421Z -->  
+[wk10 Homework-Wangshu11](../../p5projects/wk10%20Homework-Wangshu11-frY2MlrrN) [[p5js](https://editor.p5js.org/jht9629-nyu/sketches/frY2MlrrN)]<!-- 2026-11-23T14:49:11.567Z -->  
+[2026-wk10-Cello-lines-Bettina](../../p5projects/2026-wk10-Cello-lines-Bettina-uJLn8yxd4) [[p5js](https://editor.p5js.org/jht9629-nyu/sketches/uJLn8yxd4)]<!-- 2026-11-23T13:19:57.404Z -->  
+[2026-wk10-Superficial-creator-JinsungKim](../../p5projects/2026-wk10-Superficial-creator-JinsungKim-AI3Qs-3HE) [[p5js](https://editor.p5js.org/jht9629-nyu/sketches/AI3Qs-3HE)]<!-- 2026-11-23T13:17:48.648Z -->  
+[2026-Wk10-Star-burst-Yuyao](../../p5projects/2026-Wk10-Star-burst-Yuyao-gxCnkWB5F) [[p5js](https://editor.p5js.org/jht9629-nyu/sketches/gxCnkWB5F)]<!-- 2026-11-23T13:11:49.173Z -->  
+[2026-wk10 Homework-Wangshu11](../../p5projects/2026-wk10%20Homework-Wangshu11-ZhtkOuC1f) [[p5js](https://editor.p5js.org/jht9629-nyu/sketches/ZhtkOuC1f)]<!-- 2026-11-23T13:01:45.023Z -->  
+[2026-raw-mic-input](../../p5projects/2026-raw-mic-input-90iB0uTGx) [[p5js](https://editor.p5js.org/jht9629-nyu/sketches/90iB0uTGx)]<!-- 2026-11-23T03:33:44.824Z -->  
+[2026-claude-p5.AudioIn](../../p5projects/2026-claude-p5.AudioIn-gKyVOBuEA) [[p5js](https://editor.p5js.org/jht9629-nyu/sketches/gKyVOBuEA)]<!-- 2026-11-23T03:17:58.582Z -->  
+[2026-chatgpt-p5.AudioIn](../../p5projects/2026-chatgpt-p5.AudioIn-A4Pv52eJl) [[p5js](https://editor.p5js.org/jht9629-nyu/sketches/A4Pv52eJl)]<!-- 2026-11-23T03:11:18.522Z -->  
+[2026-p5.AudioIn](../../p5projects/2026-p5.AudioIn-3BDz2k6eK) [[p5js](https://editor.p5js.org/jht9629-nyu/sketches/3BDz2k6eK)]<!-- 2026-11-23T02:52:58.581Z -->  
+[p5.Sound: Microphone Input copy](../../p5projects/p5.Sound%20Microphone%20Input%20copy-LP4ZoHp4G) [[p5js](https://editor.p5js.org/jht9629-nyu/sketches/LP4ZoHp4G)]<!-- 2026-11-23T02:45:45.500Z -->  
+[p5.Sound: Microphone Input](../../p5projects/p5.Sound%20Microphone%20Input-Jp5DjXYTI) [[p5js](https://editor.p5js.org/jht9629-nyu/sketches/Jp5DjXYTI)]<!-- 2026-11-23T02:19:39.039Z -->  
+[wk10 Homework-Wangshu v2-debugging](../../p5projects/wk10%20Homework-Wangshu%20v2-debugging-GH4pYJ7vR) [[p5js](https://editor.p5js.org/jht9629-nyu/sketches/GH4pYJ7vR)]<!-- 2026-11-23T01:12:16.350Z -->  
+[2:4 Loopy % Drum v2](../../p5projects/24%20Loopy%20%25%20Drum%20v2-dKLsraZ9f) [[p5js](https://editor.p5js.org/jht9629-nyu/sketches/dKLsraZ9f)]<!-- 2026-11-23T00:55:46.327Z -->  
+[2:4 Loopy % Drum v1](../../p5projects/24%20Loopy%20%25%20Drum%20v1-DkLp0yLyD) [[p5js](https://editor.p5js.org/jht9629-nyu/sketches/DkLp0yLyD)]<!-- 2026-11-23T00:25:56.376Z -->  
+[Fingertip Star v2](../../p5projects/Fingertip%20Star%20v2-YNXWsqn3t) [[p5js](https://editor.p5js.org/jht9629-nyu/sketches/YNXWsqn3t)]<!-- 2026-11-22T03:47:36.928Z -->  
+[matt-parker-PixelBased](../../p5projects/matt-parker-PixelBased-4zKw44vi8) [[p5js](https://editor.p5js.org/jht9629-nyu/sketches/4zKw44vi8)]<!-- 2026-11-16T18:17:07.956Z -->  
+[matt-parker-Move3DShape](../../p5projects/matt-parker-Move3DShape-nD7tZL1_m) [[p5js](https://editor.p5js.org/jht9629-nyu/sketches/nD7tZL1_m)]<!-- 2026-11-16T18:17:05.811Z -->  
+[matt-parker-Rose](../../p5projects/matt-parker-Rose-p0HQn4EP) [[p5js](https://editor.p5js.org/jht9629-nyu/sketches/-p0HQn4EP)]<!-- 2026-11-16T18:17:03.671Z -->  
+[Fingertip Star copy](../../p5projects/Fingertip%20Star%20copy-CEAc-N3Ps) [[p5js](https://editor.p5js.org/jht9629-nyu/sketches/CEAc-N3Ps)]<!-- 2026-11-16T15:19:39.567Z -->  
+[week 9 homework copy](../../p5projects/week%209%20homework%20copy-5oVRMWE_o) [[p5js](https://editor.p5js.org/jht9629-nyu/sketches/5oVRMWE_o)]<!-- 2026-11-16T15:00:09.440Z -->  
+[Misty catmint copy](../../p5projects/Misty%20catmint%20copy-yaO6gqoWu) [[p5js](https://editor.p5js.org/jht9629-nyu/sketches/yaO6gqoWu)]<!-- 2026-11-16T14:51:04.660Z -->  
+[2026-wk09 Homework wangshu v1](../../p5projects/2026-wk09%20Homework%20wangshu%20v1-HwOYN9f6G) [[p5js](https://editor.p5js.org/jht9629-nyu/sketches/HwOYN9f6G)]<!-- 2026-11-16T14:45:16.606Z -->  
+[2026-wk10-guinea pig-Angela](../../p5projects/2026-wk10-guinea%20pig-Angela-cCWt79uNV) [[p5js](https://editor.p5js.org/jht9629-nyu/sketches/cCWt79uNV)]<!-- 2026-11-16T13:52:49.940Z -->  
+[ICM-Midterm-Jerome v0](../../p5projects/ICM-Midterm-Jerome%20v0-ep6jUPv5h) [[p5js](https://editor.p5js.org/jht9629-nyu/sketches/ep6jUPv5h)]<!-- 2026-11-16T12:20:36.396Z -->  
+[matt-parker-11\_19-PlusOne](../../p5projects/matt-parker-11_19-PlusOne-E6cPNXasi) [[p5js](https://editor.p5js.org/jht9629-nyu/sketches/E6cPNXasi)]<!-- 2026-11-16T06:08:18.010Z -->  
+[matt-parker-11\_18-Finale](../../p5projects/matt-parker-11_18-Finale-7ANMVLJXF) [[p5js](https://editor.p5js.org/jht9629-nyu/sketches/7ANMVLJXF)]<!-- 2026-11-16T06:08:15.631Z -->  
+[matt-parker-11\_17-NotGreat](../../p5projects/matt-parker-11_17-NotGreat-0HSLQEziN) [[p5js](https://editor.p5js.org/jht9629-nyu/sketches/0HSLQEziN)]<!-- 2026-11-16T06:08:13.388Z -->  
+[matt-parker-11\_16-OpenAir](../../p5projects/matt-parker-11_16-OpenAir-1jNK0j_mJ) [[p5js](https://editor.p5js.org/jht9629-nyu/sketches/1jNK0j_mJ)]<!-- 2026-11-16T06:08:11.175Z -->  
+[matt-parker-11\_13-EsherSphere](../../p5projects/matt-parker-11_13-EsherSphere-LkmrJopO) [[p5js](https://editor.p5js.org/jht9629-nyu/sketches/-LkmrJopO)]<!-- 2026-11-16T06:08:08.781Z -->  
+[matt-parker-11\_12-WaterFinal](../../p5projects/matt-parker-11_12-WaterFinal-mOMHTzRsF) [[p5js](https://editor.p5js.org/jht9629-nyu/sketches/mOMHTzRsF)]<!-- 2026-11-16T06:08:06.567Z -->  
+[matt-parker-11\_11-WaterWater](../../p5projects/matt-parker-11_11-WaterWater-_KmJpVPRY) [[p5js](https://editor.p5js.org/jht9629-nyu/sketches/_KmJpVPRY)]<!-- 2026-11-16T06:08:04.350Z -->  
+[matt-parker-11\_10-WaterOne](../../p5projects/matt-parker-11_10-WaterOne-E1oessv36) [[p5js](https://editor.p5js.org/jht9629-nyu/sketches/E1oessv36)]<!-- 2026-11-16T06:08:01.970Z -->  
+[matt-parker-11\_09-krispr](../../p5projects/matt-parker-11_09-krispr-Ni1ShTydd) [[p5js](https://editor.p5js.org/jht9629-nyu/sketches/Ni1ShTydd)]<!-- 2026-11-16T06:07:59.748Z -->  
+[matt-parker-11\_08-NoiseLines](../../p5projects/matt-parker-11_08-NoiseLines-ZdksarxaK) [[p5js](https://editor.p5js.org/jht9629-nyu/sketches/ZdksarxaK)]<!-- 2026-11-16T06:07:57.525Z -->  
+[matt-parker-11\_07-Flocking](../../p5projects/matt-parker-11_07-Flocking-2N2Ft29be) [[p5js](https://editor.p5js.org/jht9629-nyu/sketches/2N2Ft29be)]<!-- 2026-11-16T06:07:55.288Z -->  
+[matt-parker-11\_05-RainbowBall](../../p5projects/matt-parker-11_05-RainbowBall-H7LIJZAxO) [[p5js](https://editor.p5js.org/jht9629-nyu/sketches/H7LIJZAxO)]<!-- 2026-11-16T06:07:52.973Z -->  
+[matt-parker-11\_04-Grouper](../../p5projects/matt-parker-11_04-Grouper-PndwAmiJ9) [[p5js](https://editor.p5js.org/jht9629-nyu/sketches/PndwAmiJ9)]<!-- 2026-11-16T06:07:50.716Z -->  
+[matt-parker-11\_03-DontPanic](../../p5projects/matt-parker-11_03-DontPanic-fnGP84eXE) [[p5js](https://editor.p5js.org/jht9629-nyu/sketches/fnGP84eXE)]<!-- 2026-11-16T06:07:48.313Z -->  
+[matt-parker-11\_02-SquareDown](../../p5projects/matt-parker-11_02-SquareDown-ymzgRgT6k) [[p5js](https://editor.p5js.org/jht9629-nyu/sketches/ymzgRgT6k)]<!-- 2026-11-16T06:07:46.016Z -->  
+[matt-parker-11\_01-EyesInTheDark](../../p5projects/matt-parker-11_01-EyesInTheDark-oFzZo_gYl) [[p5js](https://editor.p5js.org/jht9629-nyu/sketches/oFzZo_gYl)]<!-- 2026-11-16T06:07:43.751Z -->  
+[matt-parker-10\_31-ColorDrain](../../p5projects/matt-parker-10_31-ColorDrain-pAA4G44vg) [[p5js](https://editor.p5js.org/jht9629-nyu/sketches/pAA4G44vg)]<!-- 2026-11-16T06:07:41.447Z -->  
+[matt-parker-10\_30-ColorWheel](../../p5projects/matt-parker-10_30-ColorWheel-_TYEtAvfA) [[p5js](https://editor.p5js.org/jht9629-nyu/sketches/_TYEtAvfA)]<!-- 2026-11-16T06:07:39.168Z -->  
+[matt-parker-10\_29-ColorPortal](../../p5projects/matt-parker-10_29-ColorPortal-l2CTqeUay) [[p5js](https://editor.p5js.org/jht9629-nyu/sketches/l2CTqeUay)]<!-- 2026-11-16T06:02:50.252Z -->  
+[matt-parker-10\_28-ClipSpiral](../../p5projects/matt-parker-10_28-ClipSpiral-1vlcwZ2va) [[p5js](https://editor.p5js.org/jht9629-nyu/sketches/1vlcwZ2va)]<!-- 2026-11-16T06:02:47.828Z -->  
+[matt-parker-10\_27-ColorMerge](../../p5projects/matt-parker-10_27-ColorMerge-_2zIW2YfD) [[p5js](https://editor.p5js.org/jht9629-nyu/sketches/_2zIW2YfD)]<!-- 2026-11-16T06:02:45.565Z -->  
+[matt-parker-10\_26-CowSpots](../../p5projects/matt-parker-10_26-CowSpots-YXy_etBBQ) [[p5js](https://editor.p5js.org/jht9629-nyu/sketches/YXy_etBBQ)]<!-- 2026-11-16T06:02:43.223Z -->  
+[matt-parker-10\_25-Opening](../../p5projects/matt-parker-10_25-Opening-ggyJmcyjU) [[p5js](https://editor.p5js.org/jht9629-nyu/sketches/ggyJmcyjU)]<!-- 2026-11-16T06:02:40.987Z -->  
+[matt-parker-10\_24-DepthRot](../../p5projects/matt-parker-10_24-DepthRot-7qQ3fLBSx) [[p5js](https://editor.p5js.org/jht9629-nyu/sketches/7qQ3fLBSx)]<!-- 2026-11-16T06:02:38.784Z -->  
+[matt-parker-10\_22-StainedGlassTunnel](../../p5projects/matt-parker-10_22-StainedGlassTunnel-GavhOMDdK) [[p5js](https://editor.p5js.org/jht9629-nyu/sketches/GavhOMDdK)]<!-- 2026-11-16T06:02:36.496Z -->  
+[matt-parker-10\_21-ColorSpace](../../p5projects/matt-parker-10_21-ColorSpace-Cttx3oxYo) [[p5js](https://editor.p5js.org/jht9629-nyu/sketches/Cttx3oxYo)]<!-- 2026-11-16T06:02:34.182Z -->  
+[matt-parker-10\_20-NoiseShift](../../p5projects/matt-parker-10_20-NoiseShift-xGXMhpWFI) [[p5js](https://editor.p5js.org/jht9629-nyu/sketches/xGXMhpWFI)]<!-- 2026-11-16T06:02:31.955Z -->  
+[matt-parker-10\_19-CircleTown](../../p5projects/matt-parker-10_19-CircleTown-kByEfwb-O) [[p5js](https://editor.p5js.org/jht9629-nyu/sketches/kByEfwb-O)]<!-- 2026-11-16T06:02:29.688Z -->  
+[matt-parker-10\_18-RainbowTunnel](../../p5projects/matt-parker-10_18-RainbowTunnel-nZuCdiiwn) [[p5js](https://editor.p5js.org/jht9629-nyu/sketches/nZuCdiiwn)]<!-- 2026-11-16T06:02:27.282Z -->  
+[matt-parker-10\_16-CaveAdventure](../../p5projects/matt-parker-10_16-CaveAdventure-LoaDTc232) [[p5js](https://editor.p5js.org/jht9629-nyu/sketches/LoaDTc232)]<!-- 2026-11-16T06:02:24.970Z -->  
+[matt-parker-10\_15-Tired](../../p5projects/matt-parker-10_15-Tired-0pF0A9RIv) [[p5js](https://editor.p5js.org/jht9629-nyu/sketches/0pF0A9RIv)]<!-- 2026-11-16T06:02:22.672Z -->  
+[matt-parker-10\_14-Wormies](../../p5projects/matt-parker-10_14-Wormies-068bK9gUm) [[p5js](https://editor.p5js.org/jht9629-nyu/sketches/068bK9gUm)]<!-- 2026-11-16T06:02:20.367Z -->  
+[matt-parker-10\_13-MapGen](../../p5projects/matt-parker-10_13-MapGen-DN9sM-lCE) [[p5js](https://editor.p5js.org/jht9629-nyu/sketches/DN9sM-lCE)]<!-- 2026-11-16T06:02:18.158Z -->  
+[matt-parker-10\_12-ColorMoves](../../p5projects/matt-parker-10_12-ColorMoves-d8DkFLngS) [[p5js](https://editor.p5js.org/jht9629-nyu/sketches/d8DkFLngS)]<!-- 2026-11-16T06:02:15.844Z -->  
+[matt-parker-10\_11-DessertIsland](../../p5projects/matt-parker-10_11-DessertIsland-nTYLTyntu) [[p5js](https://editor.p5js.org/jht9629-nyu/sketches/nTYLTyntu)]<!-- 2026-11-16T06:02:13.607Z -->  
+[matt-parker-10\_10-Beach](../../p5projects/matt-parker-10_10-Beach-yx3lGOO49) [[p5js](https://editor.p5js.org/jht9629-nyu/sketches/yx3lGOO49)]<!-- 2026-11-16T06:02:11.247Z -->  
+[matt-parker-10\_09-LineColor](../../p5projects/matt-parker-10_09-LineColor-mcUV4WB41) [[p5js](https://editor.p5js.org/jht9629-nyu/sketches/mcUV4WB41)]<!-- 2026-11-16T06:02:09.007Z -->  
+[matt-parker-10\_07-WiggleCave](../../p5projects/matt-parker-10_07-WiggleCave-GaBmZG42g) [[p5js](https://editor.p5js.org/jht9629-nyu/sketches/GaBmZG42g)]<!-- 2026-11-16T06:02:06.702Z -->  
+[matt-parker-10\_06-NoiseCircles](../../p5projects/matt-parker-10_06-NoiseCircles-BOenJtbnc) [[p5js](https://editor.p5js.org/jht9629-nyu/sketches/BOenJtbnc)]<!-- 2026-11-16T05:51:29.809Z -->  
+[matt-parker-10\_05-FantasyIsland](../../p5projects/matt-parker-10_05-FantasyIsland-WCwnXkfXD) [[p5js](https://editor.p5js.org/jht9629-nyu/sketches/WCwnXkfXD)]<!-- 2026-11-16T05:51:27.574Z -->  
+[matt-parker-10\_04-RedStar](../../p5projects/matt-parker-10_04-RedStar-1l5lG8iUk) [[p5js](https://editor.p5js.org/jht9629-nyu/sketches/1l5lG8iUk)]<!-- 2026-11-16T05:51:25.152Z -->  
+[matt-parker-10\_03-LineSwitch](../../p5projects/matt-parker-10_03-LineSwitch-GnhRS-rB9) [[p5js](https://editor.p5js.org/jht9629-nyu/sketches/GnhRS-rB9)]<!-- 2026-11-16T05:51:22.905Z -->  
+[matt-parker-10\_02-RingOfNonFire](../../p5projects/matt-parker-10_02-RingOfNonFire-4q5Aq4BYB) [[p5js](https://editor.p5js.org/jht9629-nyu/sketches/4q5Aq4BYB)]<!-- 2026-11-16T05:51:20.563Z -->  
+[matt-parker-10\_01-DisplayPattern](../../p5projects/matt-parker-10_01-DisplayPattern-Osdli3t_C) [[p5js](https://editor.p5js.org/jht9629-nyu/sketches/Osdli3t_C)]<!-- 2026-11-16T05:51:18.323Z -->  
+[matt-parker-09\_30-MiddleSeq](../../p5projects/matt-parker-09_30-MiddleSeq-qkbGJlxdf) [[p5js](https://editor.p5js.org/jht9629-nyu/sketches/qkbGJlxdf)]<!-- 2026-11-16T05:51:16.092Z -->  
+[matt-parker-09\_29-Blend](../../p5projects/matt-parker-09_29-Blend-5pUt4RrnY) [[p5js](https://editor.p5js.org/jht9629-nyu/sketches/5pUt4RrnY)]<!-- 2026-11-16T05:51:13.723Z -->  
+[matt-parker-09\_28-InfintityAndBeyond](../../p5projects/matt-parker-09_28-InfintityAndBeyond-ikxmKse4A) [[p5js](https://editor.p5js.org/jht9629-nyu/sketches/ikxmKse4A)]<!-- 2026-11-16T05:51:11.505Z -->  
+[matt-parker-09\_27-CommetCross](../../p5projects/matt-parker-09_27-CommetCross-hKjGglluN) [[p5js](https://editor.p5js.org/jht9629-nyu/sketches/hKjGglluN)]<!-- 2026-11-16T05:51:09.278Z -->  
+[matt-parker-09\_26-SlowSpread](../../p5projects/matt-parker-09_26-SlowSpread-O_-KQ41rS) [[p5js](https://editor.p5js.org/jht9629-nyu/sketches/O_-KQ41rS)]<!-- 2026-11-16T05:51:07.050Z -->  
+[matt-parker-09\_25-ColorLines](../../p5projects/matt-parker-09_25-ColorLines-M4jkjaA-q) [[p5js](https://editor.p5js.org/jht9629-nyu/sketches/M4jkjaA-q)]<!-- 2026-11-16T05:51:04.751Z -->  
+[matt-parker-09\_23-SpiralWorm](../../p5projects/matt-parker-09_23-SpiralWorm-g8x29CXUH) [[p5js](https://editor.p5js.org/jht9629-nyu/sketches/g8x29CXUH)]<!-- 2026-11-16T05:51:02.514Z -->  
+[matt-parker-09\_22-OrthoFlower](../../p5projects/matt-parker-09_22-OrthoFlower-xL0zqoMZi) [[p5js](https://editor.p5js.org/jht9629-nyu/sketches/xL0zqoMZi)]<!-- 2026-11-16T05:51:00.257Z -->  
+[matt-parker-09\_21-Crowd](../../p5projects/matt-parker-09_21-Crowd-q0dayD41M) [[p5js](https://editor.p5js.org/jht9629-nyu/sketches/q0dayD41M)]<!-- 2026-11-16T05:50:57.931Z -->  
+[matt-parker-09\_20-Bonk](../../p5projects/matt-parker-09_20-Bonk-qcQZapbFc) [[p5js](https://editor.p5js.org/jht9629-nyu/sketches/qcQZapbFc)]<!-- 2026-11-16T05:50:55.697Z -->  
+[matt-parker-09\_19-Herd](../../p5projects/matt-parker-09_19-Herd-16fjJQcFt) [[p5js](https://editor.p5js.org/jht9629-nyu/sketches/16fjJQcFt)]<!-- 2026-11-16T05:50:53.275Z -->  
+[matt-parker-09\_18-Flock](../../p5projects/matt-parker-09_18-Flock-RyoyLpZs-) [[p5js](https://editor.p5js.org/jht9629-nyu/sketches/RyoyLpZs-)]<!-- 2026-11-16T05:50:51.036Z -->  
+[matt-parker-09\_17-ParticleTrail2](../../p5projects/matt-parker-09_17-ParticleTrail2-F_CMlzDz0) [[p5js](https://editor.p5js.org/jht9629-nyu/sketches/F_CMlzDz0)]<!-- 2026-11-16T05:50:48.551Z -->  
+[matt-parker-09\_16-Crawl](../../p5projects/matt-parker-09_16-Crawl-tIb_sQwhL) [[p5js](https://editor.p5js.org/jht9629-nyu/sketches/tIb_sQwhL)]<!-- 2026-11-16T05:50:46.276Z -->  
+[matt-parker-09\_15-Snake](../../p5projects/matt-parker-09_15-Snake-LO5j6pdxY) [[p5js](https://editor.p5js.org/jht9629-nyu/sketches/LO5j6pdxY)]<!-- 2026-11-16T05:44:38.456Z -->  
+[matt-parker-09\_14-DownTheSpiral](../../p5projects/matt-parker-09_14-DownTheSpiral-nEGDufxjM) [[p5js](https://editor.p5js.org/jht9629-nyu/sketches/nEGDufxjM)]<!-- 2026-11-16T05:44:36.158Z -->  
+[matt-parker-09\_13-ColorSpiral](../../p5projects/matt-parker-09_13-ColorSpiral-yzi6bknZ9) [[p5js](https://editor.p5js.org/jht9629-nyu/sketches/yzi6bknZ9)]<!-- 2026-11-16T05:44:33.962Z -->  
+[matt-parker-09\_12-Abstract](../../p5projects/matt-parker-09_12-Abstract-KSb9e_750) [[p5js](https://editor.p5js.org/jht9629-nyu/sketches/KSb9e_750)]<!-- 2026-11-16T05:44:31.603Z -->  
+[matt-parker-09\_09-DominoTwist](../../p5projects/matt-parker-09_09-DominoTwist-nyubP_KEx) [[p5js](https://editor.p5js.org/jht9629-nyu/sketches/nyubP_KEx)]<!-- 2026-11-16T05:44:29.409Z -->  
+[matt-parker-09\_07-Satisfying](../../p5projects/matt-parker-09_07-Satisfying-uawC8LZRu) [[p5js](https://editor.p5js.org/jht9629-nyu/sketches/uawC8LZRu)]<!-- 2026-11-16T05:44:27.199Z -->  
+[matt-parker-09\_06-ColorSquares](../../p5projects/matt-parker-09_06-ColorSquares-jSG2T6p29) [[p5js](https://editor.p5js.org/jht9629-nyu/sketches/jSG2T6p29)]<!-- 2026-11-16T05:44:24.794Z -->  
+[matt-parker-09\_05-InvertGear](../../p5projects/matt-parker-09_05-InvertGear-T3EDozkvn) [[p5js](https://editor.p5js.org/jht9629-nyu/sketches/T3EDozkvn)]<!-- 2026-11-16T05:44:22.583Z -->  
+[matt-parker-09\_04-Gears](../../p5projects/matt-parker-09_04-Gears-gmZX13h7E) [[p5js](https://editor.p5js.org/jht9629-nyu/sketches/gmZX13h7E)]<!-- 2026-11-16T05:44:20.323Z -->  
+[matt-parker-09\_03-IslandChains](../../p5projects/matt-parker-09_03-IslandChains-1SH62gtdO) [[p5js](https://editor.p5js.org/jht9629-nyu/sketches/1SH62gtdO)]<!-- 2026-11-16T05:44:17.969Z -->  
+[matt-parker-08\_24-WireWorld](../../p5projects/matt-parker-08_24-WireWorld-zsSBDT0o-) [[p5js](https://editor.p5js.org/jht9629-nyu/sketches/zsSBDT0o-)]<!-- 2026-11-16T05:33:50.605Z -->  
+[matt-parker-09\_02-compromise](../../p5projects/matt-parker-09_02-compromise-BRb-izXNb) [[p5js](https://editor.p5js.org/jht9629-nyu/sketches/BRb-izXNb)]<!-- 2026-11-16T05:30:44.841Z -->  
+[matt-parker-09\_01-SunDown](../../p5projects/matt-parker-09_01-SunDown-qi8XVEeIx) [[p5js](https://editor.p5js.org/jht9629-nyu/sketches/qi8XVEeIx)]<!-- 2026-11-16T05:30:42.637Z -->  
+[matt-parker-08\_31-Nova](../../p5projects/matt-parker-08_31-Nova-ceOFqLZ0D) [[p5js](https://editor.p5js.org/jht9629-nyu/sketches/ceOFqLZ0D)]<!-- 2026-11-16T05:30:40.402Z -->  
+[matt-parker-08\_30-BezSwirl](../../p5projects/matt-parker-08_30-BezSwirl-F-7kg5JAQ) [[p5js](https://editor.p5js.org/jht9629-nyu/sketches/F-7kg5JAQ)]<!-- 2026-11-16T05:30:38.168Z -->  
+[matt-parker-08\_29-ColorSwirl](../../p5projects/matt-parker-08_29-ColorSwirl-YIcnK3ulW) [[p5js](https://editor.p5js.org/jht9629-nyu/sketches/YIcnK3ulW)]<!-- 2026-11-16T05:30:35.825Z -->  
+[matt-parker-08\_28-WASD](../../p5projects/matt-parker-08_28-WASD-G76HABt9m) [[p5js](https://editor.p5js.org/jht9629-nyu/sketches/G76HABt9m)]<!-- 2026-11-16T05:30:33.581Z -->  
+[matt-parker-08\_27-ColorLightning](../../p5projects/matt-parker-08_27-ColorLightning-37aGNdr-M) [[p5js](https://editor.p5js.org/jht9629-nyu/sketches/37aGNdr-M)]<!-- 2026-11-16T05:30:31.179Z -->  
+[matt-parker-08\_26-Blake](../../p5projects/matt-parker-08_26-Blake-7T4-kYXxx) [[p5js](https://editor.p5js.org/jht9629-nyu/sketches/7T4-kYXxx)]<!-- 2026-11-16T05:30:28.856Z -->  
+[matt-parker-08\_22-ParticleTrail](../../p5projects/matt-parker-08_22-ParticleTrail-8adGEdvDB) [[p5js](https://editor.p5js.org/jht9629-nyu/sketches/8adGEdvDB)]<!-- 2026-11-16T05:30:24.341Z -->  
+[matt-parker-08\_18-SpaceValley](../../p5projects/matt-parker-08_18-SpaceValley-swmcFAivC) [[p5js](https://editor.p5js.org/jht9629-nyu/sketches/swmcFAivC)]<!-- 2026-11-16T05:26:13.003Z -->  
+[matt-parker-08\_12-Landscape](../../p5projects/matt-parker-08_12-Landscape-5ZlzF453b) [[p5js](https://editor.p5js.org/jht9629-nyu/sketches/5ZlzF453b)]<!-- 2026-11-16T05:24:46.459Z -->  
+[matt-parker-08\_21-Pinwheels](../../p5projects/matt-parker-08_21-Pinwheels-6WArDkYaZ) [[p5js](https://editor.p5js.org/jht9629-nyu/sketches/6WArDkYaZ)]<!-- 2026-11-16T05:22:03.678Z -->  
+[matt-parker-08\_20-Concussion](../../p5projects/matt-parker-08_20-Concussion-01VI_6i4k) [[p5js](https://editor.p5js.org/jht9629-nyu/sketches/01VI_6i4k)]<!-- 2026-11-16T05:22:01.462Z -->  
+[matt-parker-08\_19-ColorSpread](../../p5projects/matt-parker-08_19-ColorSpread-7WhSnuiTN) [[p5js](https://editor.p5js.org/jht9629-nyu/sketches/7WhSnuiTN)]<!-- 2026-11-16T05:21:59.251Z -->  
+[matt-parker-08\_17-LavaLamp](../../p5projects/matt-parker-08_17-LavaLamp-H1RP64ChY) [[p5js](https://editor.p5js.org/jht9629-nyu/sketches/H1RP64ChY)]<!-- 2026-11-16T05:21:54.646Z -->  
+[matt-parker-08\_16-Pattern](../../p5projects/matt-parker-08_16-Pattern-LS1ZyAkEE) [[p5js](https://editor.p5js.org/jht9629-nyu/sketches/LS1ZyAkEE)]<!-- 2026-11-16T05:21:52.415Z -->  
+[matt-parker-08\_15-Fleur](../../p5projects/matt-parker-08_15-Fleur-VBjv-a2pV) [[p5js](https://editor.p5js.org/jht9629-nyu/sketches/VBjv-a2pV)]<!-- 2026-11-16T05:21:50.203Z -->  
+[matt-parker-08\_14-CircleClock](../../p5projects/matt-parker-08_14-CircleClock-lswuHsJnx) [[p5js](https://editor.p5js.org/jht9629-nyu/sketches/lswuHsJnx)]<!-- 2026-11-16T05:21:47.931Z -->  
+[matt-parker-08\_13-LavaFlow](../../p5projects/matt-parker-08_13-LavaFlow-CQ7QLnBlN) [[p5js](https://editor.p5js.org/jht9629-nyu/sketches/CQ7QLnBlN)]<!-- 2026-11-16T05:21:45.712Z -->  
+[matt-parker-08\_11-CovidCases](../../p5projects/matt-parker-08_11-CovidCases-6QdozLlq3) [[p5js](https://editor.p5js.org/jht9629-nyu/sketches/6QdozLlq3)]<!-- 2026-11-16T05:16:08.629Z -->  
+[matt-parker-08\_09-Spider\_Man](../../p5projects/matt-parker-08_09-Spider_Man-d0fh_gkLP) [[p5js](https://editor.p5js.org/jht9629-nyu/sketches/d0fh_gkLP)]<!-- 2026-11-16T05:16:06.377Z -->  
+[matt-parker-08\_08-Covid](../../p5projects/matt-parker-08_08-Covid-cBhYvma_R) [[p5js](https://editor.p5js.org/jht9629-nyu/sketches/cBhYvma_R)]<!-- 2026-11-16T05:16:04.046Z -->  
+[matt-parker-08\_07-ColorVolcano](../../p5projects/matt-parker-08_07-ColorVolcano-ic0BuYMfR) [[p5js](https://editor.p5js.org/jht9629-nyu/sketches/ic0BuYMfR)]<!-- 2026-11-16T05:16:01.815Z -->  
+[matt-parker-08\_06-Cave](../../p5projects/matt-parker-08_06-Cave-O89S_O20V) [[p5js](https://editor.p5js.org/jht9629-nyu/sketches/O89S_O20V)]<!-- 2026-11-16T05:15:59.598Z -->  
+[matt-parker-08\_05-RoseGarden](../../p5projects/matt-parker-08_05-RoseGarden-pJ1ydwBw4) [[p5js](https://editor.p5js.org/jht9629-nyu/sketches/pJ1ydwBw4)]<!-- 2026-11-16T05:15:57.109Z -->  
+[matt-parker-08\_04-ColorTiles](../../p5projects/matt-parker-08_04-ColorTiles-fcw9m_HKJ) [[p5js](https://editor.p5js.org/jht9629-nyu/sketches/fcw9m_HKJ)]<!-- 2026-11-16T05:15:54.860Z -->  
+[matt-parker-08\_03-NightPond](../../p5projects/matt-parker-08_03-NightPond-TvygEpWFi) [[p5js](https://editor.p5js.org/jht9629-nyu/sketches/TvygEpWFi)]<!-- 2026-11-16T05:15:52.423Z -->  
+[matt-parker-08\_02-RainbowFlag](../../p5projects/matt-parker-08_02-RainbowFlag-cGvcf1HkU) [[p5js](https://editor.p5js.org/jht9629-nyu/sketches/cGvcf1HkU)]<!-- 2026-11-16T05:15:50.178Z -->  
+[matt-parker-08\_01-Miami](../../p5projects/matt-parker-08_01-Miami-lomU-Etxt) [[p5js](https://editor.p5js.org/jht9629-nyu/sketches/lomU-Etxt)]<!-- 2026-11-16T05:15:47.906Z -->  
+[matt-parker-07\_31-life](../../p5projects/matt-parker-07_31-life-z5-_kyl9b) [[p5js](https://editor.p5js.org/jht9629-nyu/sketches/z5-_kyl9b)]<!-- 2026-11-16T05:06:25.572Z -->  
+[matt-parker-07\_30-portal](../../p5projects/matt-parker-07_30-portal-Hb_AjaQZP) [[p5js](https://editor.p5js.org/jht9629-nyu/sketches/Hb_AjaQZP)]<!-- 2026-11-16T05:06:23.365Z -->  
+[matt-parker-07\_29-ClockGame](../../p5projects/matt-parker-07_29-ClockGame-54WTmJ8Ck) [[p5js](https://editor.p5js.org/jht9629-nyu/sketches/54WTmJ8Ck)]<!-- 2026-11-16T05:06:21.024Z -->  
+[matt-parker-07\_28-Clock](../../p5projects/matt-parker-07_28-Clock-19oFMnbvP) [[p5js](https://editor.p5js.org/jht9629-nyu/sketches/19oFMnbvP)]<!-- 2026-11-16T05:06:18.761Z -->  
+[matt-parker-07\_26-Bez](../../p5projects/matt-parker-07_26-Bez-cKrlHVYIO) [[p5js](https://editor.p5js.org/jht9629-nyu/sketches/cKrlHVYIO)]<!-- 2026-11-16T05:06:16.564Z -->  
+[matt-parker-07\_25-TriRot](../../p5projects/matt-parker-07_25-TriRot-pU9XzbVrn) [[p5js](https://editor.p5js.org/jht9629-nyu/sketches/pU9XzbVrn)]<!-- 2026-11-16T05:06:14.305Z -->  
+[matt-parker-07\_24-Spiral](../../p5projects/matt-parker-07_24-Spiral-B9nlllLrq) [[p5js](https://editor.p5js.org/jht9629-nyu/sketches/B9nlllLrq)]<!-- 2026-11-16T05:06:11.644Z -->  
+[matt-parker-07\_23-Tunnel](../../p5projects/matt-parker-07_23-Tunnel-EHIApUeDs) [[p5js](https://editor.p5js.org/jht9629-nyu/sketches/EHIApUeDs)]<!-- 2026-11-16T05:06:09.354Z -->  
+[matt-parker-07\_21-Cloud](../../p5projects/matt-parker-07_21-Cloud-brxWUnggV) [[p5js](https://editor.p5js.org/jht9629-nyu/sketches/brxWUnggV)]<!-- 2026-11-16T05:06:07.144Z -->  
+[matt-parker-07\_20-Mandala](../../p5projects/matt-parker-07_20-Mandala-QKoTecAqc) [[p5js](https://editor.p5js.org/jht9629-nyu/sketches/QKoTecAqc)]<!-- 2026-11-16T05:06:04.871Z -->  
+[matt-parker-07\_19-sketch\_200718a](../../p5projects/matt-parker-07_19-sketch_200718a-atJyaCbzt) [[p5js](https://editor.p5js.org/jht9629-nyu/sketches/atJyaCbzt)]<!-- 2026-11-16T04:58:34.371Z -->  
+[matt-parker-07\_18-Fans](../../p5projects/matt-parker-07_18-Fans-7ESgGHwjs) [[p5js](https://editor.p5js.org/jht9629-nyu/sketches/7ESgGHwjs)]<!-- 2026-11-16T04:58:32.136Z -->  
+[matt-parker-07\_17-ColorCity](../../p5projects/matt-parker-07_17-ColorCity-s_nTD2zk1) [[p5js](https://editor.p5js.org/jht9629-nyu/sketches/s_nTD2zk1)]<!-- 2026-11-16T04:58:29.959Z -->  
+[matt-parker-07\_16-Multiverse](../../p5projects/matt-parker-07_16-Multiverse-TozqrNHIT) [[p5js](https://editor.p5js.org/jht9629-nyu/sketches/TozqrNHIT)]<!-- 2026-11-16T04:58:27.754Z -->  
+[matt-parker-07\_15-Whack](../../p5projects/matt-parker-07_15-Whack-V_cWhWr95) [[p5js](https://editor.p5js.org/jht9629-nyu/sketches/V_cWhWr95)]<!-- 2026-11-16T04:58:25.397Z -->  
+[matt-parker-07\_14-Towers](../../p5projects/matt-parker-07_14-Towers-51qckQJsE) [[p5js](https://editor.p5js.org/jht9629-nyu/sketches/51qckQJsE)]<!-- 2026-11-16T04:58:23.194Z -->  
+[matt-parker-07\_13-Iris](../../p5projects/matt-parker-07_13-Iris-LYn4BrfITY) [[p5js](https://editor.p5js.org/jht9629-nyu/sketches/LYn4BrfITY)]<!-- 2026-11-16T04:58:20.996Z -->  
+[matt-parker-07\_11-SquishSquash](../../p5projects/matt-parker-07_11-SquishSquash-KQX34Do6x) [[p5js](https://editor.p5js.org/jht9629-nyu/sketches/KQX34Do6x)]<!-- 2026-11-16T04:58:18.529Z -->  
+[matt-parker-07\_10-Warp](../../p5projects/matt-parker-07_10-Warp-vsdIp8sww) [[p5js](https://editor.p5js.org/jht9629-nyu/sketches/vsdIp8sww)]<!-- 2026-11-16T04:58:16.286Z -->  
+[matt-parker-07\_09-HSBNoise](../../p5projects/matt-parker-07_09-HSBNoise-qssv4zIay) [[p5js](https://editor.p5js.org/jht9629-nyu/sketches/qssv4zIay)]<!-- 2026-11-16T04:58:13.917Z -->  
+[matt-parker-11\_15-ColorStorm](../../p5projects/matt-parker-11_15-ColorStorm-sS9vSRDfM) [[p5js](https://editor.p5js.org/jht9629-nyu/sketches/sS9vSRDfM)]<!-- 2026-11-16T04:54:55.745Z -->  
+[matt-parker-11\_14-BlueCircle](../../p5projects/matt-parker-11_14-BlueCircle-0uW9-3N81) [[p5js](https://editor.p5js.org/jht9629-nyu/sketches/0uW9-3N81)]<!-- 2026-11-16T04:54:53.617Z -->  
+[matt-parker-11\_06-CaveExplorers](../../p5projects/matt-parker-11_06-CaveExplorers-U9IbSZiu4) [[p5js](https://editor.p5js.org/jht9629-nyu/sketches/U9IbSZiu4)]<!-- 2026-11-16T04:54:51.469Z -->  
+[matt-parker-10\_23-ColorRotate](../../p5projects/matt-parker-10_23-ColorRotate-1TSnMwDUJ) [[p5js](https://editor.p5js.org/jht9629-nyu/sketches/1TSnMwDUJ)]<!-- 2026-11-16T04:54:49.298Z -->  
+[matt-parker-10\_17-MazeAdventure](../../p5projects/matt-parker-10_17-MazeAdventure-1DuQrws03) [[p5js](https://editor.p5js.org/jht9629-nyu/sketches/1DuQrws03)]<!-- 2026-11-16T04:54:47.145Z -->  
+[matt-parker-10\_08-BoltTunnel](../../p5projects/matt-parker-10_08-BoltTunnel-BPXQBPa3U) [[p5js](https://editor.p5js.org/jht9629-nyu/sketches/BPXQBPa3U)]<!-- 2026-11-16T04:54:44.987Z -->  
+[matt-parker-09\_24-distress](../../p5projects/matt-parker-09_24-distress-5me_wC0a9) [[p5js](https://editor.p5js.org/jht9629-nyu/sketches/5me_wC0a9)]<!-- 2026-11-16T04:54:42.838Z -->  
+[matt-parker-09\_11-Rings](../../p5projects/matt-parker-09_11-Rings-OH4-niZQK) [[p5js](https://editor.p5js.org/jht9629-nyu/sketches/OH4-niZQK)]<!-- 2026-11-16T04:54:40.540Z -->  
+[matt-parker-09\_10-CircleOfLife](../../p5projects/matt-parker-09_10-CircleOfLife-w0y82c6cQ) [[p5js](https://editor.p5js.org/jht9629-nyu/sketches/w0y82c6cQ)]<!-- 2026-11-16T04:54:38.360Z -->  
+[matt-parker-09\_08-ColorNoise](../../p5projects/matt-parker-09_08-ColorNoise-AopVkuWww) [[p5js](https://editor.p5js.org/jht9629-nyu/sketches/AopVkuWww)]<!-- 2026-11-16T04:54:36.182Z -->  
+[matt-parker-08\_25-CharTrain](../../p5projects/matt-parker-08_25-CharTrain-VLuVSNoQY) [[p5js](https://editor.p5js.org/jht9629-nyu/sketches/VLuVSNoQY)]<!-- 2026-11-16T04:54:34.037Z -->  
+[matt-parker-08\_23-MazeGrowth](../../p5projects/matt-parker-08_23-MazeGrowth-C11ce8WLk) [[p5js](https://editor.p5js.org/jht9629-nyu/sketches/C11ce8WLk)]<!-- 2026-11-16T04:54:31.878Z -->  
+[matt-parker-08\_10-Settling](../../p5projects/matt-parker-08_10-Settling-GZPwxlJ4i) [[p5js](https://editor.p5js.org/jht9629-nyu/sketches/GZPwxlJ4i)]<!-- 2026-11-16T04:54:29.721Z -->  
+[matt-parker-07\_27-Coral](../../p5projects/matt-parker-07_27-Coral-YXUvGQ5OA) [[p5js](https://editor.p5js.org/jht9629-nyu/sketches/YXUvGQ5OA)]<!-- 2026-11-16T04:54:27.419Z -->  
+[matt-parker-07\_22-Peek](../../p5projects/matt-parker-07_22-Peek-q4fdjRXyQ) [[p5js](https://editor.p5js.org/jht9629-nyu/sketches/q4fdjRXyQ)]<!-- 2026-11-16T04:54:25.279Z -->  
+[matt-parker-07\_24-Spiral](../../p5projects/matt-parker-07_24-Spiral-S0WX2HLd6) [[p5js](https://editor.p5js.org/jht9629-nyu/sketches/S0WX2HLd6)]<!-- 2026-11-16T04:54:23.145Z -->  
+[matt-parker-07\_12-Round](../../p5projects/matt-parker-07_12-Round-6I67CfIAT) [[p5js](https://editor.p5js.org/jht9629-nyu/sketches/6I67CfIAT)]<!-- 2026-11-16T04:54:20.997Z -->  
+[matt-parker-07\_08-Game](../../p5projects/matt-parker-07_08-Game-pBVF2_qmU) [[p5js](https://editor.p5js.org/jht9629-nyu/sketches/pBVF2_qmU)]<!-- 2026-11-16T04:54:18.819Z -->  
+[matt-parker-07\_07-Pattern](../../p5projects/matt-parker-07_07-Pattern-Oe3Q6gjBr) [[p5js](https://editor.p5js.org/jht9629-nyu/sketches/Oe3Q6gjBr)]<!-- 2026-11-16T04:54:16.621Z -->  
+[matt-parker-07\_06-Ranges](../../p5projects/matt-parker-07_06-Ranges-hxuiCBsRj) [[p5js](https://editor.p5js.org/jht9629-nyu/sketches/hxuiCBsRj)]<!-- 2026-11-16T04:54:14.333Z -->  
+[matt-parker-07\_05-Wipe](../../p5projects/matt-parker-07_05-Wipe-Jx3r264x_) [[p5js](https://editor.p5js.org/jht9629-nyu/sketches/Jx3r264x_)]<!-- 2026-11-16T04:54:12.180Z -->  
+[matt-parker-07\_04-Star](../../p5projects/matt-parker-07_04-Star-s4VFvi00Q) [[p5js](https://editor.p5js.org/jht9629-nyu/sketches/s4VFvi00Q)]<!-- 2026-11-16T04:54:10.033Z -->  
+[matt-parker-07\_03-string](../../p5projects/matt-parker-07_03-string-NPokgCe5N) [[p5js](https://editor.p5js.org/jht9629-nyu/sketches/NPokgCe5N)]<!-- 2026-11-16T04:54:07.886Z -->  
+[matt-parker-07\_02-sketch\_200701a](../../p5projects/matt-parker-07_02-sketch_200701a-ueeTNGcPm) [[p5js](https://editor.p5js.org/jht9629-nyu/sketches/ueeTNGcPm)]<!-- 2026-11-16T04:54:05.739Z -->  
+[matt-parker-07\_01-Knit](../../p5projects/matt-parker-07_01-Knit-W5udAFlQk) [[p5js](https://editor.p5js.org/jht9629-nyu/sketches/W5udAFlQk)]<!-- 2026-11-16T04:54:03.590Z -->  
+[matt-parker-06\_29-Aurora](../../p5projects/matt-parker-06_29-Aurora-229mgvaUF) [[p5js](https://editor.p5js.org/jht9629-nyu/sketches/229mgvaUF)]<!-- 2026-11-16T04:54:01.415Z -->  
+[matt-parker-06\_28-sketch\_final](../../p5projects/matt-parker-06_28-sketch_final-qCnALUL54) [[p5js](https://editor.p5js.org/jht9629-nyu/sketches/qCnALUL54)]<!-- 2026-11-16T04:53:59.099Z -->  
+[matt-parker-06\_28-sketch\_2](../../p5projects/matt-parker-06_28-sketch_2-KitwPp777) [[p5js](https://editor.p5js.org/jht9629-nyu/sketches/KitwPp777)]<!-- 2026-11-16T04:53:56.962Z -->  
+[matt-parker-06\_28-sketch\_1](../../p5projects/matt-parker-06_28-sketch_1-6qnB6wKcJ) [[p5js](https://editor.p5js.org/jht9629-nyu/sketches/6qnB6wKcJ)]<!-- 2026-11-16T04:53:54.809Z -->  
+[matt-parker-05\_20-MazeMaker3](../../p5projects/matt-parker-05_20-MazeMaker3-rhfiDKZQS) [[p5js](https://editor.p5js.org/jht9629-nyu/sketches/rhfiDKZQS)]<!-- 2026-11-16T04:53:52.665Z -->  
+[matt-parker-05\_20-MazeMaker2](../../p5projects/matt-parker-05_20-MazeMaker2-W-JA5WYhG) [[p5js](https://editor.p5js.org/jht9629-nyu/sketches/W-JA5WYhG)]<!-- 2026-11-16T04:53:50.518Z -->  
+[matt-parker-05\_20-MazeMaker](../../p5projects/matt-parker-05_20-MazeMaker-7R428xmHa) [[p5js](https://editor.p5js.org/jht9629-nyu/sketches/7R428xmHa)]<!-- 2026-11-16T04:53:48.376Z -->  
+[matt-parker-05\_19-Mandlebrot](../../p5projects/matt-parker-05_19-Mandlebrot-zal5XgYS-) [[p5js](https://editor.p5js.org/jht9629-nyu/sketches/zal5XgYS-)]<!-- 2026-11-16T04:53:46.244Z -->  
+[matt-parker-05\_17-SnailShellFinal](../../p5projects/matt-parker-05_17-SnailShellFinal-6KNw9YWkj) [[p5js](https://editor.p5js.org/jht9629-nyu/sketches/6KNw9YWkj)]<!-- 2026-11-16T04:53:43.941Z -->  
+[matt-parker-05\_17-SnailShell](../../p5projects/matt-parker-05_17-SnailShell-1KXpj3bCe) [[p5js](https://editor.p5js.org/jht9629-nyu/sketches/1KXpj3bCe)]<!-- 2026-11-16T04:53:41.783Z -->  
+[matt-parker-05\_13-MazeFinal](../../p5projects/matt-parker-05_13-MazeFinal-xggX2Qi29) [[p5js](https://editor.p5js.org/jht9629-nyu/sketches/xggX2Qi29)]<!-- 2026-11-16T04:53:39.594Z -->  
+[matt-parker-05\_13-MazeDraft](../../p5projects/matt-parker-05_13-MazeDraft-1WBzHrfO) [[p5js](https://editor.p5js.org/jht9629-nyu/sketches/-1WBzHrfO)]<!-- 2026-11-16T04:53:37.391Z -->  
+[matt-parker-05\_11-LangtonsAnt](../../p5projects/matt-parker-05_11-LangtonsAnt-SzpF8TGe4) [[p5js](https://editor.p5js.org/jht9629-nyu/sketches/SzpF8TGe4)]<!-- 2026-11-16T04:53:35.215Z -->  
+[matt-parker-05\_11 v1 copy](../../p5projects/matt-parker-05_11%20v1%20copy-Aa50Y46dY) [[p5js](https://editor.p5js.org/jht9629-nyu/sketches/Aa50Y46dY)]<!-- 2026-11-16T03:28:05.929Z -->  
+[11.6 Painting with Pixels v5](../../p5projects/11.6%20Painting%20with%20Pixels%20v5-yjo8x8OI9) [[p5js](https://editor.p5js.org/jht9629-nyu/sketches/yjo8x8OI9)]<!-- 2026-11-09T20:25:36.041Z -->  
+[BodyPose - More Parts v1](../../p5projects/BodyPose%20-%20More%20Parts%20v1-6EhejgNA5) [[p5js](https://editor.p5js.org/jht9629-nyu/sketches/6EhejgNA5)]<!-- 2026-11-09T20:17:23.326Z -->  
+[BodyPose - More Parts copy](../../p5projects/BodyPose%20-%20More%20Parts%20copy-Hhc1NqJZa) [[p5js](https://editor.p5js.org/jht9629-nyu/sketches/Hhc1NqJZa)]<!-- 2026-11-09T20:05:41.586Z -->  
+[FaceMesh - all keypoints two faces](../../p5projects/FaceMesh%20-%20all%20keypoints%20two%20faces-t9wdubSo_) [[p5js](https://editor.p5js.org/jht9629-nyu/sketches/t9wdubSo_)]<!-- 2026-11-09T16:57:56.013Z -->  
+[11.6 Painting with Pixels v4](../../p5projects/11.6%20Painting%20with%20Pixels%20v4-x5c5iAAjH) [[p5js](https://editor.p5js.org/jht9629-nyu/sketches/x5c5iAAjH)]<!-- 2026-11-09T16:55:06.749Z -->  
+[11.6 Painting with Pixels v3](../../p5projects/11.6%20Painting%20with%20Pixels%20v3-nSJPxBTdz) [[p5js](https://editor.p5js.org/jht9629-nyu/sketches/nSJPxBTdz)]<!-- 2026-11-09T16:44:29.322Z -->  
+[11.6 Painting with Pixels v2](../../p5projects/11.6%20Painting%20with%20Pixels%20v2-BGmTAvsh2) [[p5js](https://editor.p5js.org/jht9629-nyu/sketches/BGmTAvsh2)]<!-- 2026-11-09T16:35:34.646Z -->  
+[11.6 Painting with Pixels](../../p5projects/11.6%20Painting%20with%20Pixels-sd8fP5xtL) [[p5js](https://editor.p5js.org/jht9629-nyu/sketches/sd8fP5xtL)]<!-- 2026-11-09T16:17:19.124Z -->  
+[2026-wk08 cat pixelate loadImage get() v2 copy](../../p5projects/2026-wk08%20cat%20pixelate%20loadImage%20get()%20v2%20copy-QbEcX_X4N) [[p5js](https://editor.p5js.org/jht9629-nyu/sketches/QbEcX_X4N)]<!-- 2026-11-09T13:40:03.113Z -->  
+[2026-wk08 cat pixelate loadImage get() v2](../../p5projects/2026-wk08%20cat%20pixelate%20loadImage%20get()%20v2-vZHbbF27w) [[p5js](https://editor.p5js.org/jht9629-nyu/sketches/vZHbbF27w)]<!-- 2026-11-02T16:18:22.693Z -->  
+[2026-wk08 11.3: The Pixel Array - p5.js Tutorial v0 copy](../../p5projects/2026-wk08%2011.3%20The%20Pixel%20Array%20-%20p5.js%20Tutorial%20v0%20copy-iPdyBI4I5) [[p5js](https://editor.p5js.org/jht9629-nyu/sketches/iPdyBI4I5)]<!-- 2026-11-02T16:06:23.045Z -->  
+[2026-wk08 11.3: The Pixel Array - p5.js Tutorial v0](../../p5projects/2026-wk08%2011.3%20The%20Pixel%20Array%20-%20p5.js%20Tutorial%20v0-VE0Zcvyoj) [[p5js](https://editor.p5js.org/jht9629-nyu/sketches/VE0Zcvyoj)]<!-- 2026-11-02T13:54:03.892Z -->  
+[2026-wk08 Pixelated video mirror v4](../../p5projects/2026-wk08%20Pixelated%20video%20mirror%20v4-kc1uv-iXu) [[p5js](https://editor.p5js.org/jht9629-nyu/sketches/kc1uv-iXu)]<!-- 2026-11-02T13:43:02.602Z -->  
+[random student 2026 v3](../../p5projects/random%20student%202026%20v3-LAgezfM0Z) [[p5js](https://editor.p5js.org/jht9629-nyu/sketches/LAgezfM0Z)]<!-- 2026-11-02T12:40:29.654Z -->  
+[Pixelated mirror v3](../../p5projects/Pixelated%20mirror%20v3-kZnyRl7b6) [[p5js](https://editor.p5js.org/jht9629-nyu/sketches/kZnyRl7b6)]<!-- 2026-11-01T23:56:00.237Z -->  
+[Pixelated mirror v2](../../p5projects/Pixelated%20mirror%20v2-JRHGrVKdV) [[p5js](https://editor.p5js.org/jht9629-nyu/sketches/JRHGrVKdV)]<!-- 2026-11-01T23:19:44.992Z -->  
+[Pixelated mirror v1](../../p5projects/Pixelated%20mirror%20v1-xEYLCl3hW) [[p5js](https://editor.p5js.org/jht9629-nyu/sketches/xEYLCl3hW)]<!-- 2026-11-01T23:15:01.852Z -->  
+[cat pixelate with get() v1](../../p5projects/cat%20pixelate%20with%20get()%20v1-8GfoA0_pE) [[p5js](https://editor.p5js.org/jht9629-nyu/sketches/8GfoA0_pE)]<!-- 2026-11-01T23:08:32.843Z -->  
+[Succinct rover copy](../../p5projects/Succinct%20rover%20copy-AmQArMqLX) [[p5js](https://editor.p5js.org/jht9629-nyu/sketches/AmQArMqLX)]<!-- 2026-10-26T14:45:17.565Z -->  
+[Spring cookie copy](../../p5projects/Spring%20cookie%20copy-LS3z7fpAH) [[p5js](https://editor.p5js.org/jht9629-nyu/sketches/LS3z7fpAH)]<!-- 2026-10-26T14:19:04.315Z -->  
+[20 bouncing balls copy copy](../../p5projects/20%20bouncing%20balls%20copy%20copy-nzQIa4wQR) [[p5js](https://editor.p5js.org/jht9629-nyu/sketches/nzQIa4wQR)]<!-- 2026-10-26T13:54:56.261Z -->  
+[wk06 4.1 copy](../../p5projects/wk06%204.1%20copy-j937QT1OB) [[p5js](https://editor.p5js.org/jht9629-nyu/sketches/j937QT1OB)]<!-- 2026-10-26T13:53:51.939Z -->  
+[Dour consonant copy](../../p5projects/Dour%20consonant%20copy-yUA8SkPCQ) [[p5js](https://editor.p5js.org/jht9629-nyu/sketches/yUA8SkPCQ)]<!-- 2026-10-26T13:47:46.560Z -->  
+[2026-wk07-Fiona fish](../../p5projects/2026-wk07-Fiona%20fish-vpIiVT818N) [[p5js](https://editor.p5js.org/jht9629-nyu/sketches/vpIiVT818N)]<!-- 2026-10-26T12:11:48.755Z -->  
+[2026-wk07-Kim Ppomo](../../p5projects/2026-wk07-Kim%20Ppomo-WlHdJX1Pq) [[p5js](https://editor.p5js.org/jht9629-nyu/sketches/WlHdJX1Pq)]<!-- 2026-10-26T12:09:09.558Z -->  
+[2026-wk07-Wangshu-galaxy](../../p5projects/2026-wk07-Wangshu-galaxy-GW7kv8MfO) [[p5js](https://editor.p5js.org/jht9629-nyu/sketches/GW7kv8MfO)]<!-- 2026-10-25T22:45:52.371Z -->  
+[2026-wk07-Leo-flowers](../../p5projects/2026-wk07-Leo-flowers-AudjrduLa) [[p5js](https://editor.p5js.org/jht9629-nyu/sketches/AudjrduLa)]<!-- 2026-10-25T22:40:26.029Z -->  
+[Placid machine v3](../../p5projects/Placid%20machine%20v3-iXDCLTVva) [[p5js](https://editor.p5js.org/jht9629-nyu/sketches/iXDCLTVva)]<!-- 2026-10-19T16:02:20.606Z -->  
+[p5js Code\! - Classes in Javascript with ES6 v5](../../p5projects/p5js%20Code!%20-%20Classes%20in%20Javascript%20with%20ES6%20v5-Yn9oFOxRM) [[p5js](https://editor.p5js.org/jht9629-nyu/sketches/Yn9oFOxRM)]<!-- 2026-10-19T16:01:52.247Z -->  
+[p5js Code\! - Classes in Javascript with ES6 v4](../../p5projects/p5js%20Code!%20-%20Classes%20in%20Javascript%20with%20ES6%20v4-TRl9BodRv) [[p5js](https://editor.p5js.org/jht9629-nyu/sketches/TRl9BodRv)]<!-- 2026-10-19T16:01:40.953Z -->  
+[p5js Code\! - Classes in Javascript with ES6 v3](../../p5projects/p5js%20Code!%20-%20Classes%20in%20Javascript%20with%20ES6%20v3-Qg8FX9LJv) [[p5js](https://editor.p5js.org/jht9629-nyu/sketches/Qg8FX9LJv)]<!-- 2026-10-19T16:01:30.235Z -->  
+[p5js Code\! - Classes in Javascript with ES6 v2](../../p5projects/p5js%20Code!%20-%20Classes%20in%20Javascript%20with%20ES6%20v2-AeHWvC7E9) [[p5js](https://editor.p5js.org/jht9629-nyu/sketches/AeHWvC7E9)]<!-- 2026-10-19T16:01:16.721Z -->  
+[ICM Week 3 Pair Work - Leo and Yna v1](../../p5projects/ICM%20Week%203%20Pair%20Work%20-%20Leo%20and%20Yna%20v1-86Csnbc5C) [[p5js](https://editor.p5js.org/jht9629-nyu/sketches/86Csnbc5C)]<!-- 2026-10-19T16:01:05.091Z -->  
+[2026-wk06-Kim-drawPommo](../../p5projects/2026-wk06-Kim-drawPommo-fFSpLDx0v) [[p5js](https://editor.p5js.org/jht9629-nyu/sketches/fFSpLDx0v)]<!-- 2026-10-19T14:54:20.703Z -->  
+[2026-wk06-Forward-circle](../../p5projects/2026-wk06-Forward-circle-MxH_OvE7c) [[p5js](https://editor.p5js.org/jht9629-nyu/sketches/MxH_OvE7c)]<!-- 2026-10-19T14:45:08.156Z -->  
+[Placid machine copy](../../p5projects/Placid%20machine%20copy-EnORvAY60) [[p5js](https://editor.p5js.org/jht9629-nyu/sketches/EnORvAY60)]<!-- 2026-10-19T14:21:11.493Z -->  
+[2026-wk06-Cora-pigions v2 copy](../../p5projects/2026-wk06-Cora-pigions%20v2%20copy-GZZZscXrt) [[p5js](https://editor.p5js.org/jht9629-nyu/sketches/GZZZscXrt)]<!-- 2026-10-19T14:18:18.762Z -->  
+[2026-wk06-rect copy](../../p5projects/2026-wk06-rect%20copy-P2vzk9AB) [[p5js](https://editor.p5js.org/jht9629-nyu/sketches/-P2vzk9AB)]<!-- 2026-10-19T14:07:23.220Z -->  
+[2026-wk06-rect](../../p5projects/2026-wk06-rect-5_3wfh1Vd) [[p5js](https://editor.p5js.org/jht9629-nyu/sketches/5_3wfh1Vd)]<!-- 2026-10-19T13:17:32.315Z -->  
+[2026-wk06-Cora-pigions v2](../../p5projects/2026-wk06-Cora-pigions%20v2-TYdOPZfoG) [[p5js](https://editor.p5js.org/jht9629-nyu/sketches/TYdOPZfoG)]<!-- 2026-10-19T13:01:10.153Z -->  
+[assignment 5: function](../../p5projects/assignment%205%20function-8ElEfM9Ni) [[p5js](https://editor.p5js.org/jht9629-nyu/sketches/8ElEfM9Ni)]<!-- 2026-10-19T12:43:56.169Z -->  
+[2026-wk06-Leo-Yna-duck v2](../../p5projects/2026-wk06-Leo-Yna-duck%20v2-kp5iMsqS0) [[p5js](https://editor.p5js.org/jht9629-nyu/sketches/kp5iMsqS0)]<!-- 2026-10-19T12:40:01.364Z -->  
+[2025-wk06-jerry Pattern 2.0 v2](../../p5projects/2025-wk06-jerry%20Pattern%202.0%20v2-twzh6nVSt) [[p5js](https://editor.p5js.org/jht9629-nyu/sketches/twzh6nVSt)]<!-- 2026-10-19T12:00:01.501Z -->  
+[circleX buttons copy](../../p5projects/circleX%20buttons%20copy-57DXiQJnK) [[p5js](https://editor.p5js.org/jht9629-nyu/sketches/57DXiQJnK)]<!-- 2026-10-19T03:04:39.778Z -->  
+[Ex 6.2 JitterBug line copy](../../p5projects/Ex%206.2%20JitterBug%20line%20copy-GU4lPwKTh) [[p5js](https://editor.p5js.org/jht9629-nyu/sketches/GU4lPwKTh)]<!-- 2026-10-19T03:01:58.229Z -->  
+[polar heart v1 ex3](../../p5projects/polar%20heart%20v1%20ex3-lmR6hA7VK) [[p5js](https://editor.p5js.org/jht9629-nyu/sketches/lmR6hA7VK)]<!-- 2026-10-14T16:20:10.971Z -->  
+[polar heart v1 ex2](../../p5projects/polar%20heart%20v1%20ex2-zJM5fnin7) [[p5js](https://editor.p5js.org/jht9629-nyu/sketches/zJM5fnin7)]<!-- 2026-10-14T16:18:33.165Z -->  
+[W5 Q1 copy](../../p5projects/W5%20Q1%20copy-UfquvkdJ7) [[p5js](https://editor.p5js.org/jht9629-nyu/sketches/UfquvkdJ7)]<!-- 2026-10-14T13:39:20.527Z -->  
+[polar heart v0](../../p5projects/polar%20heart%20v0-phdkJtq2y) [[p5js](https://editor.p5js.org/jht9629-nyu/sketches/phdkJtq2y)]<!-- 2026-10-14T12:59:10.736Z -->  
+[polar heart v1](../../p5projects/polar%20heart%20v1-JZ3TXy0tu) [[p5js](https://editor.p5js.org/jht9629-nyu/sketches/JZ3TXy0tu)]<!-- 2026-10-14T12:57:31.346Z -->  
+[polar heart v3](../../p5projects/polar%20heart%20v3-RnVKulibW) [[p5js](https://editor.p5js.org/jht9629-nyu/sketches/RnVKulibW)]<!-- 2026-10-14T12:55:36.825Z -->  
+[polar heart v5 - line fill](../../p5projects/polar%20heart%20v5%20-%20line%20fill-gDv_bnzzb) [[p5js](https://editor.p5js.org/jht9629-nyu/sketches/gDv_bnzzb)]<!-- 2026-10-14T12:54:49.252Z -->  
+[polar heart v6 - object literal](../../p5projects/polar%20heart%20v6%20-%20object%20literal-TZcabLajj) [[p5js](https://editor.p5js.org/jht9629-nyu/sketches/TZcabLajj)]<!-- 2026-10-14T12:54:20.140Z -->  
+[polar heart v7 - obj array](../../p5projects/polar%20heart%20v7%20-%20obj%20array-XZxVR6m3B) [[p5js](https://editor.p5js.org/jht9629-nyu/sketches/XZxVR6m3B)]<!-- 2026-10-14T12:53:51.350Z -->  
+[polar heart v4 - responsive](../../p5projects/polar%20heart%20v4%20-%20responsive-62VNlFBXi) [[p5js](https://editor.p5js.org/jht9629-nyu/sketches/62VNlFBXi)]<!-- 2026-10-14T11:49:52.941Z -->  
+[polar heart v2](../../p5projects/polar%20heart%20v2-1dJDnBU01) [[p5js](https://editor.p5js.org/jht9629-nyu/sketches/1dJDnBU01)]<!-- 2026-10-13T23:52:32.945Z -->  
+[p5t-p5js ColorStorm 1115](../../p5projects/p5t-p5js%20ColorStorm%201115-3r_XRYscR) [[p5js](https://editor.p5js.org/jht9629-nyu/sketches/3r_XRYscR)]<!-- 2026-10-13T23:35:24.772Z -->  
+[Cautious editorial](../../p5projects/Cautious%20editorial-ZEW6LZ7IV) [[p5js](https://editor.p5js.org/jht9629-nyu/sketches/ZEW6LZ7IV)]<!-- 2026-10-05T15:19:07.614Z -->  
+[2026-week4-for-loop frameCount](../../p5projects/2026-week4-for-loop%20frameCount-YnCOETMmA) [[p5js](https://editor.p5js.org/jht9629-nyu/sketches/YnCOETMmA)]<!-- 2026-10-05T14:53:21.157Z -->  
+[2026-week4-for-loop](../../p5projects/2026-week4-for-loop-XnqUbPPsY) [[p5js](https://editor.p5js.org/jht9629-nyu/sketches/XnqUbPPsY)]<!-- 2026-10-05T14:49:55.323Z -->  
+[2026-week4-while-loop](../../p5projects/2026-week4-while-loop-GwlssIcTc) [[p5js](https://editor.p5js.org/jht9629-nyu/sketches/GwlssIcTc)]<!-- 2026-10-05T14:38:16.354Z -->  
+[week3 worksheet2 copy](../../p5projects/week3%20worksheet2%20copy-SQKWEzTm-) [[p5js](https://editor.p5js.org/jht9629-nyu/sketches/SQKWEzTm-)]<!-- 2026-10-05T13:41:07.248Z -->  
+[2026-cell-v3-Jittery-3](../../p5projects/2026-cell-v3-Jittery-3-YkfdZS-ja) [[p5js](https://editor.p5js.org/jht9629-nyu/sketches/YkfdZS-ja)]<!-- 2026-09-30T09:30:56.948Z -->  
+[2026-cell-v7](../../p5projects/2026-cell-v7-F0SnQ5_-v) [[p5js](https://editor.p5js.org/jht9629-nyu/sketches/F0SnQ5_-v)]<!-- 2026-09-29T21:02:55.585Z -->  
+[2026-grid-v2](../../p5projects/2026-grid-v2-zDwCQsS_N) [[p5js](https://editor.p5js.org/jht9629-nyu/sketches/zDwCQsS_N)]<!-- 2026-09-29T20:52:23.907Z -->  
+[2026-cell-v1](../../p5projects/2026-cell-v1-stURg7crK) [[p5js](https://editor.p5js.org/jht9629-nyu/sketches/stURg7crK)]<!-- 2026-09-29T20:47:39.596Z -->  
+[2026-grid-v1](../../p5projects/2026-grid-v1-554q_-G7P) [[p5js](https://editor.p5js.org/jht9629-nyu/sketches/554q_-G7P)]<!-- 2026-09-29T20:46:53.384Z -->  
+[2026-cell-v2](../../p5projects/2026-cell-v2-76OK6c808) [[p5js](https://editor.p5js.org/jht9629-nyu/sketches/76OK6c808)]<!-- 2026-09-29T20:37:56.385Z -->  
+[2026-cell-v5](../../p5projects/2026-cell-v5-atufWNTTC) [[p5js](https://editor.p5js.org/jht9629-nyu/sketches/atufWNTTC)]<!-- 2026-09-29T20:36:17.877Z -->  
+[2026-cell-v4](../../p5projects/2026-cell-v4-H0OuImqZN) [[p5js](https://editor.p5js.org/jht9629-nyu/sketches/H0OuImqZN)]<!-- 2026-09-29T20:36:16.070Z -->  
+[2026-cell-v3](../../p5projects/2026-cell-v3-OUCq8fMoB) [[p5js](https://editor.p5js.org/jht9629-nyu/sketches/OUCq8fMoB)]<!-- 2026-09-29T20:36:14.484Z -->  
+[2026-cell-v6](../../p5projects/2026-cell-v6-sWFXT1UNl) [[p5js](https://editor.p5js.org/jht9629-nyu/sketches/sWFXT1UNl)]<!-- 2026-09-29T20:35:58.220Z -->  
+[circle random practice - bg cycles](../../p5projects/circle%20random%20practice%20-%20bg%20cycles-ubhdbtHey) [[p5js](https://editor.p5js.org/jht9629-nyu/sketches/ubhdbtHey)]<!-- 2026-09-29T20:35:49.324Z -->  
+[2026-cell-v3-Jittery-2](../../p5projects/2026-cell-v3-Jittery-2-a0P6lLNAb) [[p5js](https://editor.p5js.org/jht9629-nyu/sketches/a0P6lLNAb)]<!-- 2026-09-29T20:24:09.225Z -->  
+[2026-cell-v3-Jittery-1](../../p5projects/2026-cell-v3-Jittery-1-9wLeFfund) [[p5js](https://editor.p5js.org/jht9629-nyu/sketches/9wLeFfund)]<!-- 2026-09-29T19:43:36.314Z -->  
+[Assignment 2 copy](../../p5projects/Assignment%202%20copy-S1tVHqspo) [[p5js](https://editor.p5js.org/jht9629-nyu/sketches/S1tVHqspo)]<!-- 2026-09-28T15:05:54.272Z -->  
+[p5.js Code\! - 2.4 random() - Random Square Design copy](../../p5projects/p5.js%20Code!%20-%202.4%20random()%20-%20Random%20Square%20Design%20copy-f8ydgj14E) [[p5js](https://editor.p5js.org/jht9629-nyu/sketches/f8ydgj14E)]<!-- 2026-09-21T20:04:30.654Z -->  
+[p5js Code\! - 2.2 - make your own variable copy](../../p5projects/p5js%20Code!%20-%202.2%20-%20make%20your%20own%20variable%20copy-Jjxc0q9aC) [[p5js](https://editor.p5js.org/jht9629-nyu/sketches/Jjxc0q9aC)]<!-- 2026-09-21T15:06:48.438Z -->  
+[W1: setup() v. draw() copy](../../p5projects/W1%20setup()%20v.%20draw()%20copy-DslcKZI2J) [[p5js](https://editor.p5js.org/jht9629-nyu/sketches/DslcKZI2J)]<!-- 2026-09-21T14:01:51.001Z -->  
+[ICM - WK2 Practice - Variable scope](../../p5projects/ICM%20-%20WK2%20Practice%20-%20Variable%20scope-FoeToRlip) [[p5js](https://editor.p5js.org/jht9629-nyu/sketches/FoeToRlip)]<!-- 2026-09-21T12:53:40.941Z -->  
+[matt-parker-05\_11 v1](../../p5projects/matt-parker-05_11%20v1-ROcHl72Lk) [[p5js](https://editor.p5js.org/jht9629-nyu/sketches/ROcHl72Lk)]<!-- 2026-09-14T19:29:37.384Z -->  
+[matt-parker-oct-16 v3](../../p5projects/matt-parker-oct-16%20v3-8DQnfxeLs) [[p5js](https://editor.p5js.org/jht9629-nyu/sketches/8DQnfxeLs)]<!-- 2026-09-13T23:48:41.313Z -->  
+[Sol LeWitt Sq Lines v5](../../p5projects/Sol%20LeWitt%20Sq%20Lines%20v5-XKZK6fMk9) [[p5js](https://editor.p5js.org/jht9629-nyu/sketches/XKZK6fMk9)]<!-- 2026-07-31T15:32:03.567Z -->  
+[Sol LeWitt Sq Lines v4](../../p5projects/Sol%20LeWitt%20Sq%20Lines%20v4-2a4poWlZP) [[p5js](https://editor.p5js.org/jht9629-nyu/sketches/2a4poWlZP)]<!-- 2026-07-31T15:22:29.180Z -->  
+[lib videoKit v2](../../p5projects/lib%20videoKit%20v2-FVFO1tW1s) [[p5js](https://editor.p5js.org/jht9629-nyu/sketches/FVFO1tW1s)]<!-- 2026-07-30T00:48:14.553Z -->  
+[BareDOM test v2](../../p5projects/BareDOM%20test%20v2-og1PSUPyt) [[p5js](https://editor.p5js.org/jht9629-nyu/sketches/og1PSUPyt)]<!-- 2026-07-13T23:26:42.248Z -->  
+[BareDOM test](../../p5projects/BareDOM%20test-f65NFieFu) [[p5js](https://editor.p5js.org/jht9629-nyu/sketches/f65NFieFu)]<!-- 2026-07-13T14:42:01.896Z -->  
+[static prop fails](../../p5projects/static%20prop%20fails-C7NYoy7Mk) [[p5js](https://editor.p5js.org/jht9629-nyu/sketches/C7NYoy7Mk)]<!-- 2026-06-30T04:39:07.352Z -->  
+[lib videoKit v1](../../p5projects/lib%20videoKit%20v1-CAtSXsCDI) [[p5js](https://editor.p5js.org/jht9629-nyu/sketches/CAtSXsCDI)]<!-- 2026-06-30T04:38:41.991Z -->  
+[Universal walk](../../p5projects/Universal%20walk-wM-1hHQeD) [[p5js](https://editor.p5js.org/jht9629-nyu/sketches/wM-1hHQeD)]<!-- 2026-06-30T03:42:01.993Z -->  
+[CC 166: ASCII video v0](../../p5projects/CC%20166%20ASCII%20video%20v0-vTHc0pruS) [[p5js](https://editor.p5js.org/jht9629-nyu/sketches/vTHc0pruS)]<!-- 2026-06-16T16:25:08.561Z -->  
+[ASCII challenge canvas copy](../../p5projects/ASCII%20challenge%20canvas%20copy-2rj6R291M) [[p5js](https://editor.p5js.org/jht9629-nyu/sketches/2rj6R291M)]<!-- 2026-06-16T16:21:22.634Z -->  
+[ims04-jht scroll color rate v2](../../p5projects/ims04-jht%20scroll%20color%20rate%20v2-FMWlryhhN) [[p5js](https://editor.p5js.org/jht9629-nyu/sketches/FMWlryhhN)]<!-- 2026-06-11T14:58:12.872Z -->  
+[11.4: Brightness getpixel v2](../../p5projects/11.4%20Brightness%20getpixel%20v2-rLkvbwKr3) [[p5js](https://editor.p5js.org/jht9629-nyu/sketches/rLkvbwKr3)]<!-- 2026-06-01T09:20:54.007Z -->  
+[matt-parker-nov15](../../p5projects/matt-parker-nov15-jr1ok4EaN) [[p5js](https://editor.p5js.org/jht9629-nyu/sketches/jr1ok4EaN)]<!-- 2026-05-25T09:25:54.672Z -->  
 [matt-parker-oct-16 v2](../../p5projects/matt-parker-oct-16%20v2-7rR7pHX_l) [[p5js](https://editor.p5js.org/jht9629-nyu/sketches/7rR7pHX_l)]<!-- 2026-05-25T07:38:15.100Z -->  
 [matt-parker-nov15 v2](../../p5projects/matt-parker-nov15%20v2-EE84Ci6hM) [[p5js](https://editor.p5js.org/jht9629-nyu/sketches/EE84Ci6hM)]<!-- 2026-05-25T07:35:22.717Z -->  
 [matt-parker-oct-16](../../p5projects/matt-parker-oct-16-RoplKxfBB) [[p5js](https://editor.p5js.org/jht9629-nyu/sketches/RoplKxfBB)]<!-- 2026-05-25T02:54:38.665Z -->  
-[matt-parker-nov15](../../p5projects/matt-parker-nov15-jr1ok4EaN) [[p5js](https://editor.p5js.org/jht9629-nyu/sketches/jr1ok4EaN)]<!-- 2026-05-22T12:08:51.865Z -->  
 [baredom custom-elements v1](../../p5projects/baredom%20custom-elements%20v1-z4DzWsVot) [[p5js](https://editor.p5js.org/jht9629-nyu/sketches/z4DzWsVot)]<!-- 2026-05-18T03:21:24.841Z -->  
 [BareDOM Binder v1](../../p5projects/BareDOM%20Binder%20v1-H5u5fc4HI) [[p5js](https://editor.p5js.org/jht9629-nyu/sketches/H5u5fc4HI)]<!-- 2026-05-18T00:14:10.597Z -->  
 [test drive DOM.js v11 inputs copy](../../p5projects/test%20drive%20DOM.js%20v11%20inputs%20copy-4Uf3CBcAD) [[p5js](https://editor.p5js.org/jht9629-nyu/sketches/4Uf3CBcAD)]<!-- 2026-05-17T19:40:16.877Z -->  
@@ -76,8 +360,6 @@
 [BodyPose - single image v0](../../p5projects/BodyPose%20-%20single%20image%20v0-JWggodbvY) [[p5js](https://editor.p5js.org/jht9629-nyu/sketches/JWggodbvY)]<!-- 2025-11-20T19:25:52.769Z -->  
 [bodyPose-blazePose-keypoints v0](../../p5projects/bodyPose-blazePose-keypoints%20v0-lbIuVFbNG) [[p5js](https://editor.p5js.org/jht9629-nyu/sketches/lbIuVFbNG)]<!-- 2025-11-20T17:17:07.266Z -->  
 [polar three leaf clover](../../p5projects/polar%20three%20leaf%20clover-EMEY0maqR) [[p5js](https://editor.p5js.org/jht9629-nyu/sketches/EMEY0maqR)]<!-- 2025-11-20T13:58:08.261Z -->  
-[polar heart v1](../../p5projects/polar%20heart%20v1-JZ3TXy0tu) [[p5js](https://editor.p5js.org/jht9629-nyu/sketches/JZ3TXy0tu)]<!-- 2025-11-20T05:44:40.100Z -->  
-[polar heart v0](../../p5projects/polar%20heart%20v0-phdkJtq2y) [[p5js](https://editor.p5js.org/jht9629-nyu/sketches/phdkJtq2y)]<!-- 2025-11-20T05:34:26.600Z -->  
 [polar ellipse](../../p5projects/polar%20ellipse-89QM7p9Gb) [[p5js](https://editor.p5js.org/jht9629-nyu/sketches/89QM7p9Gb)]<!-- 2025-11-20T04:38:52.951Z -->  
 [pointInEllipse](../../p5projects/pointInEllipse-bUW-v4yCt) [[p5js](https://editor.p5js.org/jht9629-nyu/sketches/bUW-v4yCt)]<!-- 2025-11-20T04:32:10.864Z -->  
 [Unruly fat pixels v19](../../p5projects/Unruly%20fat%20pixels%20v19-7nGbPQ4qP) [[p5js](https://editor.p5js.org/jht9629-nyu/sketches/7nGbPQ4qP)]<!-- 2025-11-19T19:22:51.347Z -->  
@@ -193,7 +475,6 @@
 [law of detachment f2](../../p5projects/law%20of%20detachment%20f2-SrelAPCUk) [[p5js](https://editor.p5js.org/jht9629-nyu/sketches/SrelAPCUk)]<!-- 2025-09-03T12:52:39.113Z -->  
 [law of detachment copy](../../p5projects/law%20of%20detachment%20copy-PQzI4NS3O) [[p5js](https://editor.p5js.org/jht9629-nyu/sketches/PQzI4NS3O)]<!-- 2025-09-03T12:50:21.677Z -->  
 [video pixel scan copy](../../p5projects/video%20pixel%20scan%20copy-heaOtyFJz) [[p5js](https://editor.p5js.org/jht9629-nyu/sketches/heaOtyFJz)]<!-- 2025-08-25T00:56:30.720Z -->  
-[Sol LeWitt Sq Lines v4](../../p5projects/Sol%20LeWitt%20Sq%20Lines%20v4-2a4poWlZP) [[p5js](https://editor.p5js.org/jht9629-nyu/sketches/2a4poWlZP)]<!-- 2025-08-25T00:36:22.675Z -->  
 [Scarce abacus truchet v1](../../p5projects/Scarce%20abacus%20truchet%20v1-FkiTjW9bk) [[p5js](https://editor.p5js.org/jht9629-nyu/sketches/FkiTjW9bk)]<!-- 2025-08-20T16:23:31.146Z -->  
 [ims-03-jht truchet tiles pause v4](../../p5projects/ims-03-jht%20truchet%20tiles%20pause%20v4-ZU4qwXI2E) [[p5js](https://editor.p5js.org/jht9629-nyu/sketches/ZU4qwXI2E)]<!-- 2025-08-20T16:21:39.199Z -->  
 [Scarce abacus truchet v0](../../p5projects/Scarce%20abacus%20truchet%20v0-_5metu1S4) [[p5js](https://editor.p5js.org/jht9629-nyu/sketches/_5metu1S4)]<!-- 2025-08-20T08:25:00.238Z -->  
@@ -339,7 +620,6 @@
 [Slime Molds v2](../../p5projects/Slime%20Molds%20v2-n4PPY4sF1) [[p5js](https://editor.p5js.org/jht9629-nyu/sketches/n4PPY4sF1)]<!-- 2025-04-23T22:31:31.598Z -->  
 [Slime Molds v1](../../p5projects/Slime%20Molds%20v1-JG8Tv5W90) [[p5js](https://editor.p5js.org/jht9629-nyu/sketches/JG8Tv5W90)]<!-- 2025-04-21T16:58:56.085Z -->  
 [Slime Molds v0](../../p5projects/Slime%20Molds%20v0-Ol61gpdR1) [[p5js](https://editor.p5js.org/jht9629-nyu/sketches/Ol61gpdR1)]<!-- 2025-04-21T16:46:03.272Z -->  
-[lib videoKit v1](../../p5projects/lib%20videoKit%20v1-CAtSXsCDI) [[p5js](https://editor.p5js.org/jht9629-nyu/sketches/CAtSXsCDI)]<!-- 2025-04-17T01:12:48.395Z -->  
 [简化2-4 copy Lisa](../../p5projects/%E7%AE%80%E5%8C%962-4%20copy%20Lisa-PwD7iEJ_W) [[p5js](https://editor.p5js.org/jht9629-nyu/sketches/PwD7iEJ_W)]<!-- 2025-04-17T00:17:10.105Z -->  
 [Transience omi v1](../../p5projects/Transience%20omi%20v1-P_fljj9ev) [[p5js](https://editor.p5js.org/jht9629-nyu/sketches/P_fljj9ev)]<!-- 2025-04-16T07:00:06.698Z -->  
 [lib videoKit v0](../../p5projects/lib%20videoKit%20v0-M8qZkYc53) [[p5js](https://editor.p5js.org/jht9629-nyu/sketches/M8qZkYc53)]<!-- 2025-04-15T18:08:03.369Z -->  
@@ -780,7 +1060,6 @@
 [two columns draw\_random, draw\_bright](../../p5projects/two%20columns%20draw_random%2C%20draw_bright-D1lGG8qKZ) [[p5js](https://editor.p5js.org/jht9629-nyu/sketches/D1lGG8qKZ)]<!-- 2023-11-13T18:10:28.998Z -->  
 [Garrulous amphibian](../../p5projects/Garrulous%20amphibian-W8Do-exuT) [[p5js](https://editor.p5js.org/jht9629-nyu/sketches/W8Do-exuT)]<!-- 2023-11-13T17:22:51.927Z -->  
 [three video effects](../../p5projects/three%20video%20effects-gXevt_9j8) [[p5js](https://editor.p5js.org/jht9629-nyu/sketches/gXevt_9j8)]<!-- 2023-11-08T19:53:27.088Z -->  
-[11.6 Painting with Pixels](../../p5projects/11.6%20Painting%20with%20Pixels-sd8fP5xtL) [[p5js](https://editor.p5js.org/jht9629-nyu/sketches/sd8fP5xtL)]<!-- 2023-11-08T19:06:24.234Z -->  
 [11.4 Brightness Mirror](../../p5projects/11.4%20Brightness%20Mirror-1DfZ5dRU1) [[p5js](https://editor.p5js.org/jht9629-nyu/sketches/1DfZ5dRU1)]<!-- 2023-11-08T18:59:50.124Z -->  
 [11.3: The Pixel Array](../../p5projects/11.3%20The%20Pixel%20Array-a0HDzoroq) [[p5js](https://editor.p5js.org/jht9629-nyu/sketches/a0HDzoroq)]<!-- 2023-11-06T13:47:56.721Z -->  
 [3.5 DOM Kit slider checkbox select](../../p5projects/3.5%20DOM%20Kit%20slider%20checkbox%20select-UYiQ_IKf2) [[p5js](https://editor.p5js.org/jht9629-nyu/sketches/UYiQ_IKf2)]<!-- 2023-11-06T13:44:26.302Z -->  
@@ -833,7 +1112,6 @@
 [playingWithArcs](../../p5projects/playingWithArcs-9gmJeI1t3) [[p5js](https://editor.p5js.org/jht9629-nyu/sketches/9gmJeI1t3)]<!-- 2023-09-18T20:07:26.027Z -->  
 [ICM Week 1 Assignment - Self Portrait copy](../../p5projects/ICM%20Week%201%20Assignment%20-%20Self%20Portrait%20copy-Wkl-MS8LU) [[p5js](https://editor.p5js.org/jht9629-nyu/sketches/Wkl-MS8LU)]<!-- 2023-09-18T19:47:58.465Z -->  
 [ICM Week 1 Assignment - Self Portrait](../../p5projects/ICM%20Week%201%20Assignment%20-%20Self%20Portrait-tOvM0opxr) [[p5js](https://editor.p5js.org/jht9629-nyu/sketches/tOvM0opxr)]<!-- 2023-09-18T15:22:45.964Z -->  
-[circleX buttons copy](../../p5projects/circleX%20buttons%20copy-57DXiQJnK) [[p5js](https://editor.p5js.org/jht9629-nyu/sketches/57DXiQJnK)]<!-- 2023-09-18T15:06:36.838Z -->  
 [two circles object literal](../../p5projects/two%20circles%20object%20literal-N5pj99g-N) [[p5js](https://editor.p5js.org/jht9629-nyu/sketches/N5pj99g-N)]<!-- 2023-09-18T14:49:27.440Z -->  
 [2.2.3 circleX width ui v1 object literal](../../p5projects/2.2.3%20circleX%20width%20ui%20v1%20object%20literal-DfGSm6IZH) [[p5js](https://editor.p5js.org/jht9629-nyu/sketches/DfGSm6IZH)]<!-- 2023-09-18T14:06:44.220Z -->  
 [2.2.3 circleX width ui local vars](../../p5projects/2.2.3%20circleX%20width%20ui%20local%20vars-Av1a8fSj4) [[p5js](https://editor.p5js.org/jht9629-nyu/sketches/Av1a8fSj4)]<!-- 2023-09-18T14:05:45.924Z -->  

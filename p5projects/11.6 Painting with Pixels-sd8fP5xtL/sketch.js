@@ -3,7 +3,7 @@
 // 11.6 Painting with Pixels
 
 let video;
-let vScale = 8;
+let vScale = 1;
 
 let particles = [];
 

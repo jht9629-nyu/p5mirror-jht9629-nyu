@@ -1,6 +1,10 @@
 // https://editor.p5js.org/jht9629-nyu/sketches/CAtSXsCDI
-// lib videoKit v1
+// lib videoKit v1 
 // eff_simplix.js is use to mix live video with another effect
+
+// https://unpkg.com/ml5@0.12.2/dist/ml5.min.js
+// https://unpkg.com/p5-video-kit@0.0.34/dist/p5videoKit.esm.js
+// !!@ Why console message when ui_log disabled
 
 // home for library routines
 let videoKit;

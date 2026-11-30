@@ -3,13 +3,14 @@
 
 //export default
 class eff_simplex {
-  static meta_props = [
-    //
-    { prop: 'uwidth', label: 'width', selection: [100, 200, 300] },
-    // { prop: 'uheight', label: 'height', selection: [60, 100, 200, 300] },
-    { prop: 'uspeed', label: 'speed', selection: [1, 0.05, 0.1, 0.2, 0.5, 1, 2, 4, 10] },
-    { prop: 'umix', label: 'mix', selection: [0.5, 0.1, 0.2, 0.5, 0.6, 0.7, 0.8, 0.9] },
-  ];
+  // !!@ p5 editor fails to parse
+  // static meta_props = [
+  //   //
+  //   { prop: 'uwidth', label: 'width', selection: [100, 200, 300] },
+  //   // { prop: 'uheight', label: 'height', selection: [60, 100, 200, 300] },
+  //   { prop: 'uspeed', label: 'speed', selection: [1, 0.05, 0.1, 0.2, 0.5, 1, 2, 4, 10] },
+  //   { prop: 'umix', label: 'mix', selection: [0.5, 0.1, 0.2, 0.5, 0.6, 0.7, 0.8, 0.9] },
+  // ];
 
   // new eff_example({message_prop1, num_prop, text_prop})
   constructor(props) {
@@ -118,3 +119,20 @@ class eff_simplex {
     this.zoff += this.incrementZ;
   }
 }
+
+eff_simplex.meta_props = [
+  //
+  { prop: "uwidth", label: "width", selection: [100, 200, 300] },
+  // { prop: 'uheight', label: 'height', selection: [60, 100, 200, 300] },
+  {
+    prop: "uspeed",
+    label: "speed",
+    selection: [1, 0.05, 0.1, 0.2, 0.5, 1, 2, 4, 10],
+  },
+  {
+    prop: "umix",
+    label: "mix",
+    selection: [0.5, 0.1, 0.2, 0.5, 0.6, 0.7, 0.8, 0.9],
+  },
+];
+

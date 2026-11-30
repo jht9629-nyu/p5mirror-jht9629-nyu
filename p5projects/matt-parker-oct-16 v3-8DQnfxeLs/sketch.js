@@ -1,5 +1,7 @@
 // https://editor.p5js.org/jht9629-nyu/sketches/8DQnfxeLs
 // matt-parker-oct-16 v3
+// https://github.com/jht9629-nyu/ims-2026-jht
+//   matt-parker-p5t/p5js/sketch_10_16/sketch.js
 // by claude
 
 // https://editor.p5js.org/jht9629-nyu/sketches/7rR7pHX_l
@@ -17,7 +19,7 @@
 // https://x.com/madparker/status/1317229846511144961
 // p5.js port of Matt Parker's sketch_10_16
 
-// use s key to have red text cursor move into view
+// use s & d key to have red text cursor move into view
 
 let s = 0,
   o = 0,

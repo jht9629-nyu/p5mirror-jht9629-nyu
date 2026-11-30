@@ -18,6 +18,9 @@ function setup() {
   createButton('down').mousePressed(function() {
     circleY = (circleY + 40) % height
   });
+  createButton('save').mousePressed(function() {
+    circleY = (circleY + 40) % height
+  });
   background(0);
 }
 
