@@ -1,5 +1,5 @@
 # jht9629-nyu p5projects
-[1254 sketches 2026-11-29T23:15:14.779Z](./downloads/gen/sketches_recent.md)
+[1253 sketches 2026-12-07T10:32:29.347Z](./downloads/gen/sketches_recent.md)
 
 - [011-ReverbDecayTime-CjG\_BTXec](./p5projects/011-ReverbDecayTime-CjG_BTXec) [[p5js](https://editor.p5js.org/jht9629-nyu/sketches/CjG_BTXec)]
 - [03-jht-hatviz-7hzeHDSIl](./p5projects/03-jht-hatviz-7hzeHDSIl) [[p5js](https://editor.p5js.org/jht9629-nyu/sketches/7hzeHDSIl)]
@@ -97,6 +97,8 @@
 - [2026-wk12-jht1900-first v1.2-pm\_Hh0xh4](./p5projects/2026-wk12-jht1900-first%20v1.2-pm_Hh0xh4) [[p5js](https://editor.p5js.org/jht9629-nyu/sketches/pm_Hh0xh4)]
 - [2026-wk12-jht1900-first v2-JNg4mEKQX](./p5projects/2026-wk12-jht1900-first%20v2-JNg4mEKQX) [[p5js](https://editor.p5js.org/jht9629-nyu/sketches/JNg4mEKQX)]
 - [2026-wk12-jht1900-first v3-Nyp218p8D](./p5projects/2026-wk12-jht1900-first%20v3-Nyp218p8D) [[p5js](https://editor.p5js.org/jht9629-nyu/sketches/Nyp218p8D)]
+- [2026-wk13-clock-draw copy-5ODVhuTmy](./p5projects/2026-wk13-clock-draw%20copy-5ODVhuTmy) [[p5js](https://editor.p5js.org/jht9629-nyu/sketches/5ODVhuTmy)]
+- [2026-wk13-clock-draw-Tn8WR\_ZN-](./p5projects/2026-wk13-clock-draw-Tn8WR_ZN-) [[p5js](https://editor.p5js.org/jht9629-nyu/sketches/Tn8WR_ZN-)]
 - [22 HSB swatches ui copy-7Zs1cu5Ci](./p5projects/22%20HSB%20swatches%20ui%20copy-7Zs1cu5Ci) [[p5js](https://editor.p5js.org/jht9629-nyu/sketches/7Zs1cu5Ci)]
 - [22 Tri-Color Background-Foreground ui copy-SecsAyLXs](./p5projects/22%20Tri-Color%20Background-Foreground%20ui%20copy-SecsAyLXs) [[p5js](https://editor.p5js.org/jht9629-nyu/sketches/SecsAyLXs)]
 - [24 Loopy % Drum v1-DkLp0yLyD](./p5projects/24%20Loopy%20%25%20Drum%20v1-DkLp0yLyD) [[p5js](https://editor.p5js.org/jht9629-nyu/sketches/DkLp0yLyD)]
@@ -777,8 +779,6 @@
 - [jht week 01 ex 2-CXOBqb6oj](./p5projects/jht%20week%2001%20ex%202-CXOBqb6oj) [[p5js](https://editor.p5js.org/jht9629-nyu/sketches/CXOBqb6oj)]
 - [jht week 01 in class-oBBTcsqwh](./p5projects/jht%20week%2001%20in%20class-oBBTcsqwh) [[p5js](https://editor.p5js.org/jht9629-nyu/sketches/oBBTcsqwh)]
 - [kylie\_final-UDsjInX5Z](./p5projects/kylie_final-UDsjInX5Z) [[p5js](https://editor.p5js.org/jht9629-nyu/sketches/UDsjInX5Z)]
-- [law of detachment copy-PQzI4NS3O](./p5projects/law%20of%20detachment%20copy-PQzI4NS3O) [[p5js](https://editor.p5js.org/jht9629-nyu/sketches/PQzI4NS3O)]
-- [law of detachment f2-SrelAPCUk](./p5projects/law%20of%20detachment%20f2-SrelAPCUk) [[p5js](https://editor.p5js.org/jht9629-nyu/sketches/SrelAPCUk)]
 - [let draw pattern-jms7R-njY](./p5projects/let%20draw%20pattern-jms7R-njY) [[p5js](https://editor.p5js.org/jht9629-nyu/sketches/jms7R-njY)]
 - [let me variable pattern animation-76kBiMBMU](./p5projects/let%20me%20variable%20pattern%20animation-76kBiMBMU) [[p5js](https://editor.p5js.org/jht9629-nyu/sketches/76kBiMBMU)]
 - [let variables draw-CTgQEzZU8](./p5projects/let%20variables%20draw-CTgQEzZU8) [[p5js](https://editor.p5js.org/jht9629-nyu/sketches/CTgQEzZU8)]
@@ -1120,7 +1120,6 @@
 - [polar heart v6 - object literal-TZcabLajj](./p5projects/polar%20heart%20v6%20-%20object%20literal-TZcabLajj) [[p5js](https://editor.p5js.org/jht9629-nyu/sketches/TZcabLajj)]
 - [polar heart v7 - obj array-XZxVR6m3B](./p5projects/polar%20heart%20v7%20-%20obj%20array-XZxVR6m3B) [[p5js](https://editor.p5js.org/jht9629-nyu/sketches/XZxVR6m3B)]
 - [polar three leaf clover-EMEY0maqR](./p5projects/polar%20three%20leaf%20clover-EMEY0maqR) [[p5js](https://editor.p5js.org/jht9629-nyu/sketches/EMEY0maqR)]
-- [portals by oliviaemlee v0-1nLfUa1PU](./p5projects/portals%20by%20oliviaemlee%20v0-1nLfUa1PU) [[p5js](https://editor.p5js.org/jht9629-nyu/sketches/1nLfUa1PU)]
 - [preload data url-al6qh\_HwA](./p5projects/preload%20data%20url-al6qh_HwA) [[p5js](https://editor.p5js.org/jht9629-nyu/sketches/al6qh_HwA)]
 - [preload loadImage scale-uGJhjABpY](./p5projects/preload%20loadImage%20scale-uGJhjABpY) [[p5js](https://editor.p5js.org/jht9629-nyu/sketches/uGJhjABpY)]
 - [preload loadImage-Q5q1\_WZVS](./p5projects/preload%20loadImage-Q5q1_WZVS) [[p5js](https://editor.p5js.org/jht9629-nyu/sketches/Q5q1_WZVS)]

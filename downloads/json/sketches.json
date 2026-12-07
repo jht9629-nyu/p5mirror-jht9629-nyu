@@ -6387,19 +6387,19 @@
         "fileType": "folder",
         "isSelectedFile": false,
         "_id": "6b0c468151b469eced9e0b01",
-        "createdAt": "2026-11-29T16:02:37.664Z",
-        "updatedAt": "2026-11-29T16:02:37.664Z",
+        "createdAt": "2026-11-30T16:43:21.698Z",
+        "updatedAt": "2026-11-30T16:43:21.698Z",
         "id": "6b0c468151b469eced9e0b01"
       },
       {
         "name": "sketch.js",
-        "content": "// https://editor.p5js.org/jht9629-nyu/sketches/bp3xsrrUw\n// 2026-wk12-jht1900-first v1\n// p5@2.3.4 - shows grid, no grid in p5.js/0.5.11\n\n// https://editor.p5js.org/jht1900/sketches/r1FHIxu0b\n// Exotic rose BLACK -first sketch\n\nvar dim = 256;\n\nfunction setup() { \n  createCanvas(dim, dim);\n\tdraw1();\n} \n\nfunction draw() { \n}\nfunction draw1() { \n  background(color(0, 0, 0));\n\tvar r = 0;\n\tvar g = 0;\n\tvar b = 0;\n\tfor (var y = 0; y < dim; y++) {\n\t\tfor (var x = 0; x < dim; x++) {\n\t\t\tstroke(color(g,r,b));\n\t\t\tpoint(x,y);\n\t\t\tr++;\n\t\t\tif (r > 255) {\n\t\t\t\tr = 0;\n\t\t\t\tg++;\n\t\t\t\tif (g > 255) {\n\t\t\t\t\tg = 0;\n\t\t\t\t\tb++;\n\t\t\t\t\tif (b > 255) {\n\t\t\t\t\t\tb = 0;\n\t\t\t\t\t}\n\t\t\t\t}\n\t\t\t}\n\t\t}\n\t}\n\tconsole.log('r='+r+' g='+g+' b='+b);\n}\n",
+        "content": "// https://editor.p5js.org/jht9629-nyu/sketches/bp3xsrrUw\n// 2026-wk12-jht1900-first v1\n// p5@2.3.4 - shows grid, no grid in p5.js/0.5.11\n\n// https://editor.p5js.org/jht1900/sketches/r1FHIxu0b\n// Exotic rose BLACK -first sketch\n\nvar dim = 256;\n\nfunction setup() { \n  createCanvas(dim, dim);\n\tdraw1();\n} \n\nfunction draw() { \n}\nfunction draw1() { \n  background(color(0, 0, 0));\n\tvar r = 0;\n\tvar g = 0;\n\tvar b = 0;\n\tfor (var y = 0; y < dim; y++) {\n\t\tfor (var x = 0; x < dim; x++) {\n\t\t\t// stroke(color(g,r,b));\n\t\t\tstroke(color(b,g,r));\n\t\t\tpoint(x,y);\n\t\t\tr++;\n\t\t\tif (r > 255) {\n\t\t\t\tr = 0;\n\t\t\t\tg++;\n\t\t\t\tif (g > 255) {\n\t\t\t\t\tg = 0;\n\t\t\t\t\tb++;\n\t\t\t\t\tif (b > 255) {\n\t\t\t\t\t\tb = 0;\n\t\t\t\t\t}\n\t\t\t\t}\n\t\t\t}\n\t\t}\n\t}\n\tconsole.log('r='+r+' g='+g+' b='+b);\n}\n",
         "children": [],
         "fileType": "file",
         "isSelectedFile": true,
         "_id": "6b0c468151b469eced9e0afe",
-        "createdAt": "2026-11-29T16:02:37.664Z",
-        "updatedAt": "2026-11-29T16:02:37.664Z",
+        "createdAt": "2026-11-30T16:43:21.698Z",
+        "updatedAt": "2026-11-30T16:43:21.698Z",
         "id": "6b0c468151b469eced9e0afe"
       },
       {
@@ -6409,8 +6409,8 @@
         "fileType": "file",
         "isSelectedFile": false,
         "_id": "6b0c468151b469eced9e0aff",
-        "createdAt": "2026-11-29T16:02:37.664Z",
-        "updatedAt": "2026-11-29T16:02:37.664Z",
+        "createdAt": "2026-11-30T16:43:21.698Z",
+        "updatedAt": "2026-11-30T16:43:21.698Z",
         "id": "6b0c468151b469eced9e0aff"
       },
       {
@@ -6420,13 +6420,13 @@
         "fileType": "file",
         "isSelectedFile": false,
         "_id": "6b0c468151b469eced9e0b00",
-        "createdAt": "2026-11-29T16:02:37.664Z",
-        "updatedAt": "2026-11-29T16:02:37.664Z",
+        "createdAt": "2026-11-30T16:43:21.698Z",
+        "updatedAt": "2026-11-30T16:43:21.698Z",
         "id": "6b0c468151b469eced9e0b00"
       }
     ],
     "visibility": "Public",
-    "updatedAt": "2026-11-29T16:02:37.664Z",
+    "updatedAt": "2026-11-30T16:43:21.698Z",
     "createdAt": "2026-11-29T15:37:22.498Z",
     "id": "bp3xsrrUw"
   },
@@ -6661,6 +6661,116 @@
     "createdAt": "2026-11-29T15:41:07.821Z",
     "updatedAt": "2026-11-29T15:42:22.445Z",
     "id": "Nyp218p8D"
+  },
+  {
+    "_id": "Tn8WR_ZN-",
+    "name": "2026-wk13-clock-draw",
+    "files": [
+      {
+        "name": "root",
+        "content": "",
+        "children": [
+          "6b13fd5066c3d32045127e0e",
+          "6b13fd5066c3d32045127e0d",
+          "6b13fd5066c3d32045127e0f"
+        ],
+        "fileType": "folder",
+        "_id": "6b13fd5066c3d32045127e10",
+        "createdAt": "2026-12-05T12:03:24.500Z",
+        "updatedAt": "2026-12-05T12:03:24.500Z",
+        "id": "6b13fd5066c3d32045127e10"
+      },
+      {
+        "name": "sketch.js",
+        "content": "// Load the image and create a p5.Image object.\nasync function setup() {\n  img = await loadImage('/assets/laDefense.jpg');\n  createCanvas(100, 100);\n\n  // Draw the image.\n  image(img, 0, 0);\n\n}",
+        "children": [],
+        "fileType": "file",
+        "isSelectedFile": true,
+        "_id": "6b13fd5066c3d32045127e0d",
+        "createdAt": "2026-12-05T12:03:24.500Z",
+        "updatedAt": "2026-12-05T12:03:24.500Z",
+        "id": "6b13fd5066c3d32045127e0d"
+      },
+      {
+        "name": "index.html",
+        "content": "<!DOCTYPE html>\n<html lang=\"en\">\n  <head>\n    <script src=\"https://cdn.jsdelivr.net/npm/p5@2.3.4/lib/p5.js\"></script>\n    <script src=\"https://cdn.jsdelivr.net/npm/p5.sound@0.4.2/dist/p5.sound.min.js\"></script>\n    \n    \n    \n    <link rel=\"stylesheet\" type=\"text/css\" href=\"style.css\">\n    <meta charset=\"utf-8\" />\n\n  </head>\n  <body>\n    <main>\n    </main>\n    <script src=\"sketch.js\"></script>\n  </body>\n</html>\n",
+        "children": [],
+        "fileType": "file",
+        "_id": "6b13fd5066c3d32045127e0e",
+        "createdAt": "2026-12-05T12:03:24.500Z",
+        "updatedAt": "2026-12-05T12:03:24.500Z",
+        "id": "6b13fd5066c3d32045127e0e"
+      },
+      {
+        "name": "style.css",
+        "content": "html, body {\n  margin: 0;\n  padding: 0;\n}\ncanvas {\n  display: block;\n}\n",
+        "children": [],
+        "fileType": "file",
+        "_id": "6b13fd5066c3d32045127e0f",
+        "createdAt": "2026-12-05T12:03:24.500Z",
+        "updatedAt": "2026-12-05T12:03:24.500Z",
+        "id": "6b13fd5066c3d32045127e0f"
+      }
+    ],
+    "visibility": "Public",
+    "updatedAt": "2026-12-05T12:03:24.500Z",
+    "createdAt": "2026-12-05T12:02:43.199Z",
+    "id": "Tn8WR_ZN-"
+  },
+  {
+    "_id": "5ODVhuTmy",
+    "name": "2026-wk13-clock-draw copy",
+    "files": [
+      {
+        "name": "root",
+        "content": "",
+        "children": [
+          "6b13ff5966c3d32045127e12",
+          "6b13ff5966c3d32045127e13",
+          "6b13ff5966c3d32045127e14"
+        ],
+        "fileType": "folder",
+        "_id": "6b13ff5966c3d32045127e11",
+        "createdAt": "2026-12-07T10:32:29.347Z",
+        "updatedAt": "2026-12-07T10:32:29.347Z",
+        "id": "6b13ff5966c3d32045127e11"
+      },
+      {
+        "name": "sketch.js",
+        "content": "// Load the image and create a p5.Image object.\nasync function setup() {\n  img = await loadImage('/assets/laDefense.jpg');\n  createCanvas(100, 100);\n\n  // Draw the image.\n\n}",
+        "children": [],
+        "fileType": "file",
+        "isSelectedFile": true,
+        "_id": "6b13ff5966c3d32045127e13",
+        "createdAt": "2026-12-07T10:32:29.347Z",
+        "updatedAt": "2026-12-07T10:32:29.347Z",
+        "id": "6b13ff5966c3d32045127e13"
+      },
+      {
+        "name": "index.html",
+        "content": "<!DOCTYPE html>\n<html lang=\"en\">\n  <head>\n    <script src=\"https://cdn.jsdelivr.net/npm/p5@2.3.4/lib/p5.js\"></script>\n    <script src=\"https://cdn.jsdelivr.net/npm/p5.sound@0.4.2/dist/p5.sound.min.js\"></script>\n    \n    \n    \n    <link rel=\"stylesheet\" type=\"text/css\" href=\"style.css\">\n    <meta charset=\"utf-8\" />\n\n  </head>\n  <body>\n    <main>\n    </main>\n    <script src=\"sketch.js\"></script>\n  </body>\n</html>\n",
+        "children": [],
+        "fileType": "file",
+        "_id": "6b13ff5966c3d32045127e12",
+        "createdAt": "2026-12-07T10:32:29.347Z",
+        "updatedAt": "2026-12-07T10:32:29.347Z",
+        "id": "6b13ff5966c3d32045127e12"
+      },
+      {
+        "name": "style.css",
+        "content": "html, body {\n  margin: 0;\n  padding: 0;\n}\ncanvas {\n  display: block;\n}\n",
+        "children": [],
+        "fileType": "file",
+        "_id": "6b13ff5966c3d32045127e14",
+        "createdAt": "2026-12-07T10:32:29.347Z",
+        "updatedAt": "2026-12-07T10:32:29.347Z",
+        "id": "6b13ff5966c3d32045127e14"
+      }
+    ],
+    "visibility": "Public",
+    "createdAt": "2026-12-05T12:11:05.472Z",
+    "updatedAt": "2026-12-07T10:32:29.347Z",
+    "id": "5ODVhuTmy"
   },
   {
     "_id": "1OY9mWiG4",
@@ -18733,7 +18843,6 @@
     "id": "hSsq9S2fq"
   },
   {
-    "visibility": "Public",
     "_id": "EY7PtpKAG",
     "name": "CORS bug demo",
     "files": [
@@ -18747,21 +18856,21 @@
           "6631906d65380a6fe37c11fe"
         ],
         "fileType": "folder",
-        "_id": "6631906d65380a6fe37c11f9",
         "isSelectedFile": false,
-        "createdAt": "2024-05-01T01:47:04.108Z",
-        "updatedAt": "2024-05-01T01:47:04.108Z",
+        "_id": "6631906d65380a6fe37c11f9",
+        "createdAt": "2026-12-07T10:30:36.506Z",
+        "updatedAt": "2026-12-07T10:30:36.506Z",
         "id": "6631906d65380a6fe37c11f9"
       },
       {
         "name": "sketch.js",
-        "content": "// https://editor.p5js.org/qshan/sketches/Lc10s6m60\n// CORS bug demo\n\nlet img;\n\nfunction preload() {\n  img = loadImage(\"images/vase.png\");\n}\nfunction setup() {\n  createCanvas(400, 400);\n}\n\nfunction draw() {\n  background(220);\n  image(img, 0, 0, width, height);\n}\n\n// https://github.com/processing/p5.js-web-editor/issues/3089\n",
+        "content": "// https://editor.p5js.org/jht9629-nyu/sketches/EY7PtpKAG\n// https://editor.p5js.org/qshan/sketches/Lc10s6m60\n// CORS bug demo\n\nlet img;\n\nfunction preload() {\n  img = loadImage(\"images/vase.png\");\n}\nfunction setup() {\n  createCanvas(400, 400);\n}\n\nfunction draw() {\n  background(220);\n  image(img, 0, 0, width, height);\n}\n\n// https://github.com/processing/p5.js-web-editor/issues/3089\n",
         "children": [],
         "fileType": "file",
-        "_id": "6631906d65380a6fe37c11fd",
         "isSelectedFile": true,
-        "createdAt": "2024-05-01T01:47:04.108Z",
-        "updatedAt": "2024-05-01T01:47:04.108Z",
+        "_id": "6631906d65380a6fe37c11fd",
+        "createdAt": "2026-12-07T10:30:36.506Z",
+        "updatedAt": "2026-12-07T10:30:36.506Z",
         "id": "6631906d65380a6fe37c11fd"
       },
       {
@@ -18769,10 +18878,10 @@
         "content": "<!DOCTYPE html>\n<html lang=\"en\">\n  <head>\n    <script src=\"https://cdnjs.cloudflare.com/ajax/libs/p5.js/1.9.1/p5.js\"></script>\n    <script src=\"https://cdnjs.cloudflare.com/ajax/libs/p5.js/1.9.1/addons/p5.sound.min.js\"></script>\n    <link rel=\"stylesheet\" type=\"text/css\" href=\"style.css\">\n    <meta charset=\"utf-8\" />\n\n  </head>\n  <body>\n    <main>\n    </main>\n    <script src=\"sketch.js\"></script>\n  </body>\n</html>\n",
         "children": [],
         "fileType": "file",
-        "_id": "6631906d65380a6fe37c11fc",
         "isSelectedFile": false,
-        "createdAt": "2024-05-01T01:47:04.108Z",
-        "updatedAt": "2024-05-01T01:47:04.108Z",
+        "_id": "6631906d65380a6fe37c11fc",
+        "createdAt": "2026-12-07T10:30:36.506Z",
+        "updatedAt": "2026-12-07T10:30:36.506Z",
         "id": "6631906d65380a6fe37c11fc"
       },
       {
@@ -18780,10 +18889,10 @@
         "content": "html, body {\n  margin: 0;\n  padding: 0;\n}\ncanvas {\n  display: block;\n}\n",
         "children": [],
         "fileType": "file",
-        "_id": "6631906d65380a6fe37c11fe",
         "isSelectedFile": false,
-        "createdAt": "2024-05-01T01:47:04.108Z",
-        "updatedAt": "2024-05-01T01:47:04.108Z",
+        "_id": "6631906d65380a6fe37c11fe",
+        "createdAt": "2026-12-07T10:30:36.506Z",
+        "updatedAt": "2026-12-07T10:30:36.506Z",
         "id": "6631906d65380a6fe37c11fe"
       },
       {
@@ -18793,27 +18902,28 @@
           "6631906d65380a6fe37c11fb"
         ],
         "fileType": "folder",
-        "_id": "6631906d65380a6fe37c11fa",
         "isSelectedFile": false,
-        "createdAt": "2024-05-01T01:47:04.108Z",
-        "updatedAt": "2024-05-01T01:47:04.108Z",
+        "_id": "6631906d65380a6fe37c11fa",
+        "createdAt": "2026-12-07T10:30:36.506Z",
+        "updatedAt": "2026-12-07T10:30:36.506Z",
         "id": "6631906d65380a6fe37c11fa"
       },
       {
         "name": "vase.png",
         "content": "",
+        "url": "https://assets.editor.p5js.org/60261b883e600f00240bd343/08d9cba1-3883-4d3f-9146-8b952914e989.png",
         "children": [],
         "fileType": "file",
-        "_id": "6631906d65380a6fe37c11fb",
-        "url": "https://assets.editor.p5js.org/60261b883e600f00240bd343/08d9cba1-3883-4d3f-9146-8b952914e989.png",
         "isSelectedFile": false,
-        "createdAt": "2024-05-01T01:47:04.108Z",
-        "updatedAt": "2024-05-01T01:47:04.108Z",
+        "_id": "6631906d65380a6fe37c11fb",
+        "createdAt": "2026-12-07T10:30:36.506Z",
+        "updatedAt": "2026-12-07T10:30:36.506Z",
         "id": "6631906d65380a6fe37c11fb"
       }
     ],
     "createdAt": "2024-05-01T00:44:29.437Z",
-    "updatedAt": "2024-05-01T01:47:04.108Z",
+    "updatedAt": "2026-12-07T10:30:36.506Z",
+    "visibility": "Public",
     "id": "EY7PtpKAG"
   },
   {
@@ -26270,8 +26380,8 @@
         "fileType": "folder",
         "isSelectedFile": false,
         "_id": "6937275f4e3e0f8997df2b8b",
-        "createdAt": "2025-12-08T20:19:49.750Z",
-        "updatedAt": "2025-12-08T20:19:49.750Z",
+        "createdAt": "2026-12-07T10:32:10.178Z",
+        "updatedAt": "2026-12-07T10:32:10.178Z",
         "id": "6937275f4e3e0f8997df2b8b"
       },
       {
@@ -26281,8 +26391,8 @@
         "fileType": "file",
         "isSelectedFile": true,
         "_id": "6937275f4e3e0f8997df2b9a",
-        "createdAt": "2025-12-08T20:19:49.750Z",
-        "updatedAt": "2025-12-08T20:19:49.750Z",
+        "createdAt": "2026-12-07T10:32:10.178Z",
+        "updatedAt": "2026-12-07T10:32:10.178Z",
         "id": "6937275f4e3e0f8997df2b9a"
       },
       {
@@ -26292,8 +26402,8 @@
         "fileType": "file",
         "isSelectedFile": false,
         "_id": "6937275f4e3e0f8997df2b8c",
-        "createdAt": "2025-12-08T20:19:49.750Z",
-        "updatedAt": "2025-12-08T20:19:49.750Z",
+        "createdAt": "2026-12-07T10:32:10.178Z",
+        "updatedAt": "2026-12-07T10:32:10.178Z",
         "id": "6937275f4e3e0f8997df2b8c"
       },
       {
@@ -26303,8 +26413,8 @@
         "fileType": "file",
         "isSelectedFile": false,
         "_id": "6937275f4e3e0f8997df2b9b",
-        "createdAt": "2025-12-08T20:19:49.750Z",
-        "updatedAt": "2025-12-08T20:19:49.750Z",
+        "createdAt": "2026-12-07T10:32:10.178Z",
+        "updatedAt": "2026-12-07T10:32:10.178Z",
         "id": "6937275f4e3e0f8997df2b9b"
       },
       {
@@ -26315,8 +26425,8 @@
         "fileType": "file",
         "isSelectedFile": false,
         "_id": "6937275f4e3e0f8997df2b99",
-        "createdAt": "2025-12-08T20:19:49.750Z",
-        "updatedAt": "2025-12-08T20:19:49.750Z",
+        "createdAt": "2026-12-07T10:32:10.178Z",
+        "updatedAt": "2026-12-07T10:32:10.178Z",
         "id": "6937275f4e3e0f8997df2b99"
       },
       {
@@ -26338,8 +26448,8 @@
         "fileType": "folder",
         "isSelectedFile": false,
         "_id": "6937275f4e3e0f8997df2b8d",
-        "createdAt": "2025-12-08T20:19:49.750Z",
-        "updatedAt": "2025-12-08T20:19:49.750Z",
+        "createdAt": "2026-12-07T10:32:10.178Z",
+        "updatedAt": "2026-12-07T10:32:10.178Z",
         "id": "6937275f4e3e0f8997df2b8d"
       },
       {
@@ -26350,8 +26460,8 @@
         "fileType": "file",
         "isSelectedFile": false,
         "_id": "6937275f4e3e0f8997df2b8e",
-        "createdAt": "2025-12-08T20:19:49.750Z",
-        "updatedAt": "2025-12-08T20:19:49.750Z",
+        "createdAt": "2026-12-07T10:32:10.178Z",
+        "updatedAt": "2026-12-07T10:32:10.178Z",
         "id": "6937275f4e3e0f8997df2b8e"
       },
       {
@@ -26362,8 +26472,8 @@
         "fileType": "file",
         "isSelectedFile": false,
         "_id": "6937275f4e3e0f8997df2b91",
-        "createdAt": "2025-12-08T20:19:49.750Z",
-        "updatedAt": "2025-12-08T20:19:49.750Z",
+        "createdAt": "2026-12-07T10:32:10.178Z",
+        "updatedAt": "2026-12-07T10:32:10.178Z",
         "id": "6937275f4e3e0f8997df2b91"
       },
       {
@@ -26374,8 +26484,8 @@
         "fileType": "file",
         "isSelectedFile": false,
         "_id": "6937275f4e3e0f8997df2b92",
-        "createdAt": "2025-12-08T20:19:49.750Z",
-        "updatedAt": "2025-12-08T20:19:49.750Z",
+        "createdAt": "2026-12-07T10:32:10.178Z",
+        "updatedAt": "2026-12-07T10:32:10.178Z",
         "id": "6937275f4e3e0f8997df2b92"
       },
       {
@@ -26386,8 +26496,8 @@
         "fileType": "file",
         "isSelectedFile": false,
         "_id": "6937275f4e3e0f8997df2b95",
-        "createdAt": "2025-12-08T20:19:49.750Z",
-        "updatedAt": "2025-12-08T20:19:49.750Z",
+        "createdAt": "2026-12-07T10:32:10.178Z",
+        "updatedAt": "2026-12-07T10:32:10.178Z",
         "id": "6937275f4e3e0f8997df2b95"
       },
       {
@@ -26398,8 +26508,8 @@
         "fileType": "file",
         "isSelectedFile": false,
         "_id": "6937275f4e3e0f8997df2b93",
-        "createdAt": "2025-12-08T20:19:49.750Z",
-        "updatedAt": "2025-12-08T20:19:49.750Z",
+        "createdAt": "2026-12-07T10:32:10.178Z",
+        "updatedAt": "2026-12-07T10:32:10.178Z",
         "id": "6937275f4e3e0f8997df2b93"
       },
       {
@@ -26410,8 +26520,8 @@
         "fileType": "file",
         "isSelectedFile": false,
         "_id": "6937275f4e3e0f8997df2b94",
-        "createdAt": "2025-12-08T20:19:49.750Z",
-        "updatedAt": "2025-12-08T20:19:49.750Z",
+        "createdAt": "2026-12-07T10:32:10.178Z",
+        "updatedAt": "2026-12-07T10:32:10.178Z",
         "id": "6937275f4e3e0f8997df2b94"
       },
       {
@@ -26422,8 +26532,8 @@
         "fileType": "file",
         "isSelectedFile": false,
         "_id": "6937275f4e3e0f8997df2b96",
-        "createdAt": "2025-12-08T20:19:49.750Z",
-        "updatedAt": "2025-12-08T20:19:49.750Z",
+        "createdAt": "2026-12-07T10:32:10.178Z",
+        "updatedAt": "2026-12-07T10:32:10.178Z",
         "id": "6937275f4e3e0f8997df2b96"
       },
       {
@@ -26434,8 +26544,8 @@
         "fileType": "file",
         "isSelectedFile": false,
         "_id": "6937275f4e3e0f8997df2b97",
-        "createdAt": "2025-12-08T20:19:49.750Z",
-        "updatedAt": "2025-12-08T20:19:49.750Z",
+        "createdAt": "2026-12-07T10:32:10.178Z",
+        "updatedAt": "2026-12-07T10:32:10.178Z",
         "id": "6937275f4e3e0f8997df2b97"
       },
       {
@@ -26446,8 +26556,8 @@
         "fileType": "file",
         "isSelectedFile": false,
         "_id": "6937275f4e3e0f8997df2b98",
-        "createdAt": "2025-12-08T20:19:49.750Z",
-        "updatedAt": "2025-12-08T20:19:49.750Z",
+        "createdAt": "2026-12-07T10:32:10.178Z",
+        "updatedAt": "2026-12-07T10:32:10.178Z",
         "id": "6937275f4e3e0f8997df2b98"
       },
       {
@@ -26458,8 +26568,8 @@
         "fileType": "file",
         "isSelectedFile": false,
         "_id": "6937275f4e3e0f8997df2b8f",
-        "createdAt": "2025-12-08T20:19:49.750Z",
-        "updatedAt": "2025-12-08T20:19:49.750Z",
+        "createdAt": "2026-12-07T10:32:10.178Z",
+        "updatedAt": "2026-12-07T10:32:10.178Z",
         "id": "6937275f4e3e0f8997df2b8f"
       },
       {
@@ -26468,15 +26578,16 @@
         "url": "https://assets.editor.p5js.org/60261b883e600f00240bd343/7653902a-c3e0-4c23-a7f4-b61f4c04d710.png",
         "children": [],
         "fileType": "file",
+        "isSelectedFile": false,
         "_id": "6937275f4e3e0f8997df2b90",
-        "createdAt": "2025-12-08T20:19:49.750Z",
-        "updatedAt": "2025-12-08T20:19:49.750Z",
+        "createdAt": "2026-12-07T10:32:10.178Z",
+        "updatedAt": "2026-12-07T10:32:10.178Z",
         "id": "6937275f4e3e0f8997df2b90"
       }
     ],
     "visibility": "Public",
     "createdAt": "2025-12-08T19:30:40.256Z",
-    "updatedAt": "2025-12-08T20:19:49.750Z",
+    "updatedAt": "2026-12-07T10:32:10.178Z",
     "id": "Aw9yteNgV"
   },
   {
@@ -31082,7 +31193,6 @@
     "id": "Wkl-MS8LU"
   },
   {
-    "visibility": "Public",
     "_id": "bxKaEtXBv",
     "name": "ICM Week 1 Assignment - Self Portrait copy",
     "files": [
@@ -31097,10 +31207,10 @@
           "6508aa2d2fb19b98f829cb04"
         ],
         "fileType": "folder",
-        "_id": "6508aa2d2fb19b98f829caff",
         "isSelectedFile": false,
-        "createdAt": "2023-12-04T23:27:16.458Z",
-        "updatedAt": "2023-12-04T23:27:16.458Z",
+        "_id": "6508aa2d2fb19b98f829caff",
+        "createdAt": "2026-12-07T04:46:26.870Z",
+        "updatedAt": "2026-12-07T04:46:26.870Z",
         "id": "6508aa2d2fb19b98f829caff"
       },
       {
@@ -31108,10 +31218,10 @@
         "content": "// https://editor.p5js.org/jht9629-nyu/sketches/bxKaEtXBv\n// ICM Week 1 Assignment - Self Portrait copy\n\n// https://editor.p5js.org/alira08/sketches/hp5QP5-Us\n// ICM Week 1 Assignment - Self Portrait Andre Lira\n\n/* USER INSTRUCTIONS:\n\nMove the slider all the way to the right to see the image this was based off of, and all the way to the left to see the self portrait\n\n\n*/\n\nlet img;\nfunction preload() {\n  // p5js editor bug? loadImage fails if string is literal\n  img = loadImage('JeepBRJuly2022'+'-1_AnushkaMenon.jpg'); // loads the initial background image\n}\n\nlet slider;\n\nfunction setup() {\n  createCanvas(400, 400);\n  background(img);\n\n  slider = createSlider(0, 255, 100); // creates slider from value 0 to value 255, starting at 100\n  slider.position(10, 10); // puts the slider at 10px in and 10px down\n  slider.style('width', '80px'); // sets the slider style\n  \n}\n\nfunction draw() {\n  \n//PURPLE BACKGROUND\nlet c = color(50,55,100);\nbackground(c);\n  \n// GRID SYSTEM\n\tfor (var x = 0; x < width; x += width / 10) {\n\t\tfor (var y = 0; y < height; y += height / 10) {\n\t\t\tstroke(250);\n\t\t\tstrokeWeight(1);\n\t\t\tline(x, 0, x, height);\n\t\t\tline(0, y, width, y);\n\t\t}\n\t}\n  \n// HEAD\n  stroke(0);\n  strokeWeight(4);\n  noFill();\n  fill('beige'); // skin tone\n  ellipse(190,170,170,270);\n  //ellipse(x, y, w, [h])\n  \n// HAIR\n  fill('yellow')\n  beginShape(TESS);\n  vertex(91, 170); \n  vertex(81,108)\n  vertex(100, 39); \n  vertex(190, 14); \n  vertex(281, 54); \n  vertex(288, 99); \n  vertex(245, 85);\n  vertex(249, 97);\n  vertex(217, 81);\n  vertex(231, 95);\n  vertex(187, 84);\n  vertex(205, 103);\n  vertex(164, 88);\n  vertex(182, 109);\n  vertex(143, 94);\n  vertex(111, 136);\n  endShape(CLOSE);\n  \n// NECK\n  fill('beige')\n  beginShape(TESS);\n  vertex(108, 222);\n  vertex(106, 314);\n  vertex(87, 327);\n  vertex(96, 345);\n  vertex(135, 359);\n  vertex(192, 357);\n  vertex(235, 341);\n  vertex(252, 317);\n  vertex(241, 282);\n  vertex(179, 288);\nendShape(CLOSE);\n  \n// SHIRT\n  fill('white')\nbeginShape(TESS);\n  vertex(104, 307);\n  vertex(0,361);\n  vertex(0,400);\n  vertex(400,400);\n  vertex(400,340);\n  vertex(325,322);\n  vertex(249,301);\n  vertex(239,340);\n  vertex(195,355);\n  vertex(135,359);\n  vertex(96,340);\n  vertex(89,330);\n  vertex(104,315);\nendShape(CLOSE);\n\n// CHAIN LEFT\n  fill('gold')\nbeginShape(TESS);\n  vertex(100, 308);\n  vertex(98,350);\n  vertex(111,400);\n  vertex(119,400);\n  vertex(110,366);\n  vertex(106,300);\nendShape(CLOSE);\n  \n//CHAIN RIGHT\nbeginShape(TESS);\n  vertex(245, 294);\n  vertex(246, 344);\n  vertex(249, 370);\n  vertex(248, 400);\n  vertex(254, 400);\n  vertex(257, 370);\n  vertex(251,300);\nendShape(CLOSE);\n\n// EAR\n  strokeWeight(1);\n  fill('beige');\n  arc(110, 180, 60, 70, QUARTER_PI, 1.5+ PI + QUARTER_PI, PIE); // outer ear\n  fill('black');\n  arc(110, 180, 15, 17.5, QUARTER_PI, 1.5+ PI + QUARTER_PI, PIE); // inner ear\n  \n// EYES\n  strokeWeight(1);\nfill('white')\n  circle (180,160,20) // eye left\n  circle (250,165,20) // eye right\n\nfill('black')\n  circle (180,160,8) //pupil left\n  circle (250,165,8) // pupil right\n  \n// EYEBROWS\nstrokeWeight(0);\n  fill('black')\nbezier(150, 156, 180, 120, 200, 120, 220, 140) // eyebrow left\nbezier(235, 150, 260, 120, 280, 140, 280, 160) // eyebrow right\n   \n  \n// NOSE\n  stroke(0);\n  strokeWeight(1);\n  fill('yellow')\n  //triangle(x1, y1, x2, y2, x3, y3)\n  triangle(225, 160, 200, 220, 240, 220) // nose bottom\n  fill('black')\n  circle (212,215,10) // nostril left\n  circle (227,215,10) // nostril left\n  \n// MOUSTACHE\nfill('black')\n  rectMode(CORNER);\n  rect(175, 225, 80, 15, 50); // moustache\n  rect(170, 225, 15, 74, 50); // handlebar left\n  \nbeginShape(TESS);\nvertex(250, 225);\nvertex(266, 230);\nvertex(249, 268);\nendShape(CLOSE); // moustache handlebar right\n  \n\n// BEARD BOTTOM\nbeginShape(TESS);\nvertex(116, 217);\nvertex(202, 271);\nvertex(246, 269);\nvertex(246, 275); \nvertex(218, 298); \nvertex(192, 305);\nvertex(156,293);\nvertex(130,264);\nvertex(110, 216); \nendShape(CLOSE);\n  \n  \n// MOUTH \n  fill('pink');\nrectMode(CENTER);\n  rect(215, 250, 60, 15, 80); // lips\n  fill('black');\n  line(185,250,245,250); // lip division\n  \n//SLIDER OPACITY CHANGES  \n let val = slider.value(); \n  background(img);\n  tint(255, 255, 255, val);  \n  \n\n// POSITION IDENTIFIER SYSTEM \n  fill('white');\n  text(mouseX + \",\" + mouseY, mouseX+10, mouseY); // // outputs the x/y coordinates of wherever the mouse is hovering over, and the text will be 10 px to the right of the mouse cursor.\n}\n  ",
         "children": [],
         "fileType": "file",
-        "_id": "6508aa2d2fb19b98f829cb03",
         "isSelectedFile": true,
-        "createdAt": "2023-12-04T23:27:16.458Z",
-        "updatedAt": "2023-12-04T23:27:16.458Z",
+        "_id": "6508aa2d2fb19b98f829cb03",
+        "createdAt": "2026-12-07T04:46:26.870Z",
+        "updatedAt": "2026-12-07T04:46:26.870Z",
         "id": "6508aa2d2fb19b98f829cb03"
       },
       {
@@ -31119,10 +31229,10 @@
         "content": "<!DOCTYPE html>\n<html lang=\"en\">\n  <head>\n    <script src=\"https://cdnjs.cloudflare.com/ajax/libs/p5.js/1.7.0/p5.js\"></script>\n    <script src=\"https://cdnjs.cloudflare.com/ajax/libs/p5.js/1.7.0/addons/p5.sound.min.js\"></script>\n    <link rel=\"stylesheet\" type=\"text/css\" href=\"style.css\">\n    <meta charset=\"utf-8\" />\n\n  </head>\n  <body>\n    <main>\n    </main>\n    <script src=\"sketch.js\"></script>\n  </body>\n</html>\n",
         "children": [],
         "fileType": "file",
-        "_id": "6508aa2d2fb19b98f829cb02",
         "isSelectedFile": false,
-        "createdAt": "2023-12-04T23:27:16.458Z",
-        "updatedAt": "2023-12-04T23:27:16.458Z",
+        "_id": "6508aa2d2fb19b98f829cb02",
+        "createdAt": "2026-12-07T04:46:26.870Z",
+        "updatedAt": "2026-12-07T04:46:26.870Z",
         "id": "6508aa2d2fb19b98f829cb02"
       },
       {
@@ -31130,39 +31240,40 @@
         "content": "html, body {\n  margin: 0;\n  padding: 0;\n}\ncanvas {\n  display: block;\n}\n",
         "children": [],
         "fileType": "file",
-        "_id": "6508aa2d2fb19b98f829cb04",
         "isSelectedFile": false,
-        "createdAt": "2023-12-04T23:27:16.458Z",
-        "updatedAt": "2023-12-04T23:27:16.458Z",
+        "_id": "6508aa2d2fb19b98f829cb04",
+        "createdAt": "2026-12-07T04:46:26.870Z",
+        "updatedAt": "2026-12-07T04:46:26.870Z",
         "id": "6508aa2d2fb19b98f829cb04"
       },
       {
         "name": "JeepBRJuly2022-1_AnushkaMenon.jpg",
         "content": "",
+        "url": "https://assets.editor.p5js.org/60261b883e600f00240bd343/0442a08b-780f-4b25-8f83-a62c513450c6.jpg",
         "children": [],
         "fileType": "file",
-        "_id": "6508aa2d2fb19b98f829cb01",
-        "url": "https://assets.editor.p5js.org/60261b883e600f00240bd343/0442a08b-780f-4b25-8f83-a62c513450c6.jpg",
         "isSelectedFile": false,
-        "updatedAt": "2023-12-04T23:27:16.458Z",
-        "createdAt": "2023-12-04T23:27:16.458Z",
+        "_id": "6508aa2d2fb19b98f829cb01",
+        "createdAt": "2026-12-07T04:46:26.870Z",
+        "updatedAt": "2026-12-07T04:46:26.870Z",
         "id": "6508aa2d2fb19b98f829cb01"
       },
       {
         "name": "JeepBRJuly2022-1_AnushkaMenon copy.jpg",
         "content": "",
+        "url": "https://assets.editor.p5js.org/60261b883e600f00240bd343/d46fed63-ba43-4120-a574-e2f328bb1552.jpg",
         "children": [],
         "fileType": "file",
-        "_id": "6508aa2d2fb19b98f829cb00",
-        "url": "https://assets.editor.p5js.org/60261b883e600f00240bd343/d46fed63-ba43-4120-a574-e2f328bb1552.jpg",
         "isSelectedFile": false,
-        "updatedAt": "2023-12-04T23:27:16.458Z",
-        "createdAt": "2023-12-04T23:27:16.458Z",
+        "_id": "6508aa2d2fb19b98f829cb00",
+        "createdAt": "2026-12-07T04:46:26.870Z",
+        "updatedAt": "2026-12-07T04:46:26.870Z",
         "id": "6508aa2d2fb19b98f829cb00"
       }
     ],
     "createdAt": "2023-09-18T19:51:10.927Z",
-    "updatedAt": "2023-12-04T23:27:16.458Z",
+    "updatedAt": "2026-12-07T04:46:26.870Z",
+    "visibility": "Public",
     "id": "bxKaEtXBv"
   },
   {
@@ -38801,406 +38912,6 @@
     "createdAt": "2026-05-01T20:08:32.561Z",
     "updatedAt": "2026-05-01T20:09:02.149Z",
     "id": "UDsjInX5Z"
-  },
-  {
-    "_id": "PQzI4NS3O",
-    "name": "law of detachment copy",
-    "files": [
-      {
-        "name": "root",
-        "content": "",
-        "children": [
-          "68b8398d39a5fe6d903d30e0",
-          "68b8398d39a5fe6d903d30e1",
-          "68b8398d39a5fe6d903d30e6",
-          "68b8398d39a5fe6d903d30e7",
-          "68b8398d39a5fe6d903d30ec",
-          "68b8398d39a5fe6d903d30ed"
-        ],
-        "fileType": "folder",
-        "isSelectedFile": false,
-        "_id": "68b8398d39a5fe6d903d30df",
-        "createdAt": "2025-06-26T19:12:22.505Z",
-        "updatedAt": "2025-06-26T19:12:22.505Z",
-        "id": "68b8398d39a5fe6d903d30df"
-      },
-      {
-        "name": "sketch.js",
-        "content": "// LAW OF DETACHMENT by Prisha Jain\n// Voice on the left, music on the right\n// Choose one of each and control individual volume right below\n// Control global reverb with the slider at the bottom\n\n// Arrays of textphrases for audio loops\nlet detachment = [\n  \"detach\", \n  \"yourself\", \n  \"from\", \n  \"yourself\"\n];\n\nlet instrumentals = [\n  \"going home\",\n  \"be yourself\",\n  \"i swear...\",\n  \"dj's organ chord\",\n];\n\n// Arrays to store loop objects\nlet detachmentLoops = [];\nlet instrumentalLoops = [];\n\n// Create a reverb effect with decay and wet (effect intensity) settings\nlet reverb = new Tone.Reverb({\n  decay: 0.8,  // How long the reverb sound continues\n  wet: 0.9,    // How much reverb is applied to the sound\n});\n\n// Slider to control reverb wet value\nlet reverbSlider;\n\n// Flags and tracking variables\nlet loaded = false;\nlet activeDetachment = null;  // Tracks the currently active detachment loop\nlet activeInstrumental = null;  // Tracks the currently active instrumental loop\n\n// Waveform analyzer to visualize audio\nlet waveform = new Tone.Waveform(1024); // Analyze 1024 samples of audio data\n\n// Color palette for loop tracks\nlet trackColors = [\n  \"#FF5733\",\n  \"#33FF57\",\n  \"#5733FF\",\n  \"#FF33A1\",\n  \"#33A1FF\",\n  \"#A1FF33\",\n  \"#FFA133\",\n  \"#33FFA1\",\n];\n\nfunction setup() {\n  createCanvas(600, 600);\n  \n  // Create a slider to control reverb effect\n  reverbSlider = createSlider(0, 1, 0.5, 0.1);\n  reverbSlider.position(width / 2 - 75, 550);  // Position slider at center top\n  // reverbSlider.style(\"width\", \"150px\");\n  reverbSlider.input(updateReverb);  // Call updateReverb when slider value changes\n  \n  loadLoops();  // Initialize audio loops\n}\n\nfunction draw() {\n  let reverbWet = reverbSlider.value();\n  \n  // Create a background that changes color based on reverb intensity\n  background(lerpColor(color(\"#FFFFFF\"), color(\"#E398F8\"), reverbWet));\n  \n  // textAlign(CENTER);\n  // textSize(30)\n  // noStroke();\n  // fill(lerpColor(color(\"#E398F8\"), color(\"#3F55FF\"), reverbWet));\n  // text(\"Law of Detachment\", width/2, 50);\n  \n  // Draw waveform visualizations for detachment and instrumental loops\n  drawWaveform(detachmentLoops, width * 0.25, height - 150);\n  drawWaveform(instrumentalLoops, width * 0.75, height - 150);\n}\n\n// Function to draw audio waveform\nfunction drawWaveform(loopArray, x, y) {\n  push();\n  translate(x - width / 4, y);\n  \n  // Iterate through loops to draw active loop waveforms\n  for (let i = 0; i < loopArray.length; i++) {\n    let activeLoop = loopArray[i];\n    \n    // Check if loop is currently playing\n    if (activeLoop && activeLoop.player.state === \"started\") {\n      let waveformData = waveform.getValue();\n      let waveWidth = width / 2;\n      let waveHeight = 100;\n      \n      stroke(activeLoop.color);  // Use loop's unique color\n      noFill();\n      \n      // Create multiple offset lines to create depth in waveform visualization\n      for (let offset = -15; offset <= 30; offset += 15) {\n        beginShape();\n        for (let j = 0; j < waveformData.length; j++) {\n          let xPos = map(j, 0, waveformData.length, 0, waveWidth);\n          let yPos = map(waveformData[j], -1, 1, -waveHeight / 2, waveHeight / 2) + offset;\n          vertex(xPos, yPos);\n        }\n        endShape();\n      }\n    }\n  }\n  pop();\n}\n\n// Function to load and initialize audio loops\nfunction loadLoops() {\n  Tone.Transport.bpm.value = 88;  // Set global tempo\n  \n  // Create 4 loops for each category (detachment and instrumental)\n  for (let i = 0; i < 4; i++) {\n    let detachmentName = detachment[i];\n    let instrumentalName = instrumentals[i];\n    \n    // Create detachment and instrumental loops with unique properties\n    detachmentLoops[i] = new Loop(\n      \"detachment/\" + i + \".mp3\",  // Audio file path\n      i,                            // Index\n      detachmentName,               // Display name\n      \"left\",                       // UI position\n      \"detachment\",                 // Category\n      trackColors[i]                // Color\n    );\n    \n    instrumentalLoops[i] = new Loop(\n      \"instrumentals/\" + i + \".mp3\",\n      i,\n      instrumentalName,\n      \"right\",\n      \"instrumental\",\n      trackColors[i + 4]\n    );\n    \n    // Connect players to waveform and reverb for analysis and effect\n    detachmentLoops[i].player.connect(waveform);\n    instrumentalLoops[i].player.connect(waveform);\n    detachmentLoops[i].player.connect(reverb);\n    instrumentalLoops[i].player.connect(reverb);\n  }\n  \n  reverb.toDestination();  // Route reverb to audio output\n}\n\n// Update reverb wet value based on slider\nfunction updateReverb() {\n  reverb.wet.rampTo(reverbSlider.value());\n}\n\n// Confirm audio is loaded\nTone.loaded().then(function () {\n  console.log(\"loaded\");\n});\n",
-        "children": [],
-        "fileType": "file",
-        "isSelectedFile": true,
-        "_id": "68b8398d39a5fe6d903d30ec",
-        "createdAt": "2025-06-26T19:12:22.505Z",
-        "updatedAt": "2025-06-26T19:12:22.505Z",
-        "id": "68b8398d39a5fe6d903d30ec"
-      },
-      {
-        "name": "index.html",
-        "content": "<!DOCTYPE html>\n<html lang=\"en\">\n  <head>\n    <script src=\"https://cdnjs.cloudflare.com/ajax/libs/p5.js/1.1.9/p5.js\"></script>\n    <script src=\"https://unpkg.com/tone@15.0.4/build/Tone.js\"></script>\n    <script src=\"lessonLoop.js\"></script>\n    <script src=\"instrumentalLoop.js\"></script>\n    <script src=\"Loop.js\"></script>\n    <link rel=\"stylesheet\" type=\"text/css\" href=\"style.css\">\n    <meta charset=\"utf-8\" />\n\n  </head>\n  <body>\n    <script src=\"sketch.js\"></script>\n  </body>\n</html>\n",
-        "children": [],
-        "fileType": "file",
-        "isSelectedFile": false,
-        "_id": "68b8398d39a5fe6d903d30e6",
-        "createdAt": "2025-06-26T19:12:22.505Z",
-        "updatedAt": "2025-06-26T19:12:22.505Z",
-        "id": "68b8398d39a5fe6d903d30e6"
-      },
-      {
-        "name": "style.css",
-        "content": "html, body {\n  margin: 0;\n  padding: 0;\n}\ncanvas {\n  display: block;\n}\n",
-        "children": [],
-        "fileType": "file",
-        "isSelectedFile": false,
-        "_id": "68b8398d39a5fe6d903d30ed",
-        "createdAt": "2025-06-26T19:12:22.505Z",
-        "updatedAt": "2025-06-26T19:12:22.505Z",
-        "id": "68b8398d39a5fe6d903d30ed"
-      },
-      {
-        "name": "instrumentals",
-        "content": "",
-        "children": [
-          "68b8398d39a5fe6d903d30e8",
-          "68b8398d39a5fe6d903d30e9",
-          "68b8398d39a5fe6d903d30ea",
-          "68b8398d39a5fe6d903d30eb"
-        ],
-        "fileType": "folder",
-        "isSelectedFile": false,
-        "_id": "68b8398d39a5fe6d903d30e7",
-        "createdAt": "2025-06-26T19:12:22.505Z",
-        "updatedAt": "2025-06-26T19:12:22.505Z",
-        "id": "68b8398d39a5fe6d903d30e7"
-      },
-      {
-        "name": "1.mp3",
-        "content": "",
-        "url": "https://assets.editor.p5js.org/60261b883e600f00240bd343/1b1d45d6-19fe-45a0-b95d-7dc692ad6ad3.mp3",
-        "children": [],
-        "fileType": "file",
-        "isSelectedFile": false,
-        "_id": "68b8398d39a5fe6d903d30e9",
-        "createdAt": "2025-06-26T19:12:22.505Z",
-        "updatedAt": "2025-06-26T19:12:22.505Z",
-        "id": "68b8398d39a5fe6d903d30e9"
-      },
-      {
-        "name": "0.mp3",
-        "content": "",
-        "url": "https://assets.editor.p5js.org/60261b883e600f00240bd343/ec0e83de-f909-46a0-b1d9-985a0cde3c3b.mp3",
-        "children": [],
-        "fileType": "file",
-        "isSelectedFile": false,
-        "_id": "68b8398d39a5fe6d903d30e8",
-        "createdAt": "2025-06-26T19:12:22.505Z",
-        "updatedAt": "2025-06-26T19:12:22.505Z",
-        "id": "68b8398d39a5fe6d903d30e8"
-      },
-      {
-        "name": "2.mp3",
-        "content": "",
-        "url": "https://assets.editor.p5js.org/60261b883e600f00240bd343/10cf45a8-ebf2-4d0b-9041-382881636408.mp3",
-        "children": [],
-        "fileType": "file",
-        "isSelectedFile": false,
-        "_id": "68b8398d39a5fe6d903d30ea",
-        "createdAt": "2025-06-26T19:12:22.505Z",
-        "updatedAt": "2025-06-26T19:12:22.505Z",
-        "id": "68b8398d39a5fe6d903d30ea"
-      },
-      {
-        "name": "3.mp3",
-        "content": "",
-        "url": "https://assets.editor.p5js.org/60261b883e600f00240bd343/0ce3afcb-3486-4469-b886-c5366ce48664.mp3",
-        "children": [],
-        "fileType": "file",
-        "isSelectedFile": false,
-        "_id": "68b8398d39a5fe6d903d30eb",
-        "createdAt": "2025-06-26T19:12:22.505Z",
-        "updatedAt": "2025-06-26T19:12:22.505Z",
-        "id": "68b8398d39a5fe6d903d30eb"
-      },
-      {
-        "name": "detachment",
-        "content": "",
-        "children": [
-          "68b8398d39a5fe6d903d30e2",
-          "68b8398d39a5fe6d903d30e3",
-          "68b8398d39a5fe6d903d30e4",
-          "68b8398d39a5fe6d903d30e5"
-        ],
-        "fileType": "folder",
-        "isSelectedFile": false,
-        "_id": "68b8398d39a5fe6d903d30e1",
-        "createdAt": "2025-06-26T19:12:22.505Z",
-        "updatedAt": "2025-06-26T19:12:22.505Z",
-        "id": "68b8398d39a5fe6d903d30e1"
-      },
-      {
-        "name": "3.mp3",
-        "content": "",
-        "url": "https://assets.editor.p5js.org/60261b883e600f00240bd343/455df266-2d76-4966-8587-6d4d3c5edd8c.mp3",
-        "children": [],
-        "fileType": "file",
-        "isSelectedFile": false,
-        "_id": "68b8398d39a5fe6d903d30e5",
-        "createdAt": "2025-06-26T19:12:22.505Z",
-        "updatedAt": "2025-06-26T19:12:22.505Z",
-        "id": "68b8398d39a5fe6d903d30e5"
-      },
-      {
-        "name": "2.mp3",
-        "content": "",
-        "url": "https://assets.editor.p5js.org/60261b883e600f00240bd343/3391abff-7cba-423b-8e27-4e651673fd0f.mp3",
-        "children": [],
-        "fileType": "file",
-        "isSelectedFile": false,
-        "_id": "68b8398d39a5fe6d903d30e4",
-        "createdAt": "2025-06-26T19:12:22.505Z",
-        "updatedAt": "2025-06-26T19:12:22.505Z",
-        "id": "68b8398d39a5fe6d903d30e4"
-      },
-      {
-        "name": "0.mp3",
-        "content": "",
-        "url": "https://assets.editor.p5js.org/60261b883e600f00240bd343/dd008edb-ac99-49e7-a8cf-eeb6b6075194.mp3",
-        "children": [],
-        "fileType": "file",
-        "isSelectedFile": false,
-        "_id": "68b8398d39a5fe6d903d30e2",
-        "createdAt": "2025-06-26T19:12:22.505Z",
-        "updatedAt": "2025-06-26T19:12:22.505Z",
-        "id": "68b8398d39a5fe6d903d30e2"
-      },
-      {
-        "name": "1.mp3",
-        "content": "",
-        "url": "https://assets.editor.p5js.org/60261b883e600f00240bd343/877e34de-39e4-47ea-996f-8ad7faa3e8b1.mp3",
-        "children": [],
-        "fileType": "file",
-        "isSelectedFile": false,
-        "_id": "68b8398d39a5fe6d903d30e3",
-        "createdAt": "2025-06-26T19:12:22.505Z",
-        "updatedAt": "2025-06-26T19:12:22.505Z",
-        "id": "68b8398d39a5fe6d903d30e3"
-      },
-      {
-        "name": "Loop.js",
-        "content": "// Custom Loop class to manage individual audio loops\nclass Loop {\n  constructor(url, i, name, side, category, color) {\n    // Create a Tone.js Player for each loop\n    this.player = new Tone.Player({\n      url: url,\n      loop: true,    // Enable looping\n      volume: -12    // Set default volume\n    }).toDestination();\n    \n    this.category = category;\n    this.color = color;\n    \n    // Create play/pause button\n    this.button = createButton(name);\n    this.button.mousePressed(this.toggle.bind(this));\n    this.styleButton();\n    \n    // Create volume slider\n    this.volumeSlider = createSlider(0, 1, 0.5, 0.1);\n    this.volumeSlider.input(this.updateVolume.bind(this));\n    this.styleVolumeSlider();\n    \n    // Position UI elements\n    let xPosition = side === \"left\" ? 50 : width - 200;\n    let yPosition = 100 + i * 70;\n    this.button.position(xPosition, yPosition);\n    this.volumeSlider.position(xPosition, yPosition + 55);\n  }\n  \n  // Button styling method\n  styleButton() {\n    this.button.style('width', '150px');\n    this.button.style('height', '50px');\n    this.button.style('font-size', '16px');\n    this.button.style('background-color', 'white');\n  }\n  \n  // Volume slider styling method (not shown in original code)\n  styleVolumeSlider() {\n    this.volumeSlider.style('width', '150px');\n  }\n  \n  // Toggle play/pause for the loop\n  toggle() {\n    // Start Tone.js Transport if not already started\n    if (Tone.Transport.state !== \"started\") {\n      Tone.start();\n      Tone.Transport.start();\n    }\n    \n    // Stop or start the loop\n    if (this.player.state === \"started\") {\n      this.scheduleStop();\n    } else {\n      this.scheduleStart();\n    }\n  }\n  \n  // Schedule starting the loop\n  scheduleStart() {\n    // Stop other active loops in the same category\n    if (this.category === \"detachment\" && activeDetachment) {\n      activeDetachment.scheduleStop();\n    } else if (this.category === \"instrumental\" && activeInstrumental) {\n      activeInstrumental.scheduleStop();\n    }\n    \n    // Set active loop for the category\n    if (this.category === \"detachment\") {\n      activeDetachment = this;\n    } else {\n      activeInstrumental = this;\n    }\n    \n    this.player.start();\n    // Schedule UI update after 2 measures\n    Tone.Draw.schedule(() => this.start(), \"@2m\");\n  }\n  \n  // Schedule stopping the loop\n  scheduleStop() {\n    this.player.stop();\n    // Schedule UI update after 2 measures\n    Tone.Draw.schedule(() => this.stop(), \"@2m\");\n    \n    // Clear active loop for the category\n    if (this.category === \"detachment\" && activeDetachment === this) {\n      activeDetachment = null;\n    } else if (this.category === \"instrumental\" && activeInstrumental === this) {\n      activeInstrumental = null;\n    }\n  }\n  \n  // UI method to show loop is active\n  start() {\n    this.button.style('background-color', this.color);\n    this.button.style('color', 'white');\n  }\n  \n  // UI method to show loop is stopped\n  stop() {\n    this.button.style('background-color', 'white');\n    this.button.style('color', 'black');\n  }\n  \n  // Update loop volume based on slider\n  updateVolume() {\n    let volumeValue = Tone.gainToDb(this.volumeSlider.value());\n    this.player.volume.rampTo(volumeValue, 0.1);\n  }\n}",
-        "children": [],
-        "fileType": "file",
-        "isSelectedFile": false,
-        "_id": "68b8398d39a5fe6d903d30e0",
-        "createdAt": "2025-06-26T19:12:22.505Z",
-        "updatedAt": "2025-06-26T19:12:22.505Z",
-        "id": "68b8398d39a5fe6d903d30e0"
-      }
-    ],
-    "visibility": "Public",
-    "createdAt": "2025-09-03T12:50:21.677Z",
-    "updatedAt": "2025-09-03T12:50:21.677Z",
-    "id": "PQzI4NS3O"
-  },
-  {
-    "_id": "SrelAPCUk",
-    "name": "law of detachment f2",
-    "files": [
-      {
-        "name": "root",
-        "content": "",
-        "children": [
-          "68b839f488423fbe03de44ca",
-          "68b839f488423fbe03de44cb",
-          "68b839f488423fbe03de44d0",
-          "68b839f488423fbe03de44d1",
-          "68b839f488423fbe03de44d6",
-          "68b839f488423fbe03de44d7"
-        ],
-        "fileType": "folder",
-        "isSelectedFile": false,
-        "_id": "68b839f488423fbe03de44c9",
-        "createdAt": "2025-09-03T12:52:39.113Z",
-        "updatedAt": "2025-09-03T12:52:39.113Z",
-        "id": "68b839f488423fbe03de44c9"
-      },
-      {
-        "name": "sketch.js",
-        "content": "// https://editor.p5js.org/jht9629-nyu/sketches/SrelAPCUk\n// law of detachment f2\n\n// https://editor.p5js.org/pj852/sketches/aU4rTILY_\n// LAW OF DETACHMENT by Prisha Jain\n// Voice on the left, music on the right\n// Choose one of each and control individual volume right below\n// Control global reverb with the slider at the bottom\n\n// Arrays of textphrases for audio loops\nlet detachment = [\n  \"detach\", \n  \"yourself\", \n  \"from\", \n  \"yourself\"\n];\n\nlet instrumentals = [\n  \"going home\",\n  \"be yourself\",\n  \"i swear...\",\n  \"dj's organ chord\",\n];\n\n// Arrays to store loop objects\nlet detachmentLoops = [];\nlet instrumentalLoops = [];\n\n// Create a reverb effect with decay and wet (effect intensity) settings\nlet reverb = new Tone.Reverb({\n  decay: 0.8,  // How long the reverb sound continues\n  wet: 0.9,    // How much reverb is applied to the sound\n});\n\n// Slider to control reverb wet value\nlet reverbSlider;\n\n// Flags and tracking variables\nlet loaded = false;\nlet activeDetachment = null;  // Tracks the currently active detachment loop\nlet activeInstrumental = null;  // Tracks the currently active instrumental loop\n\n// Waveform analyzer to visualize audio\nlet waveform = new Tone.Waveform(1024); // Analyze 1024 samples of audio data\n\n// Color palette for loop tracks\nlet trackColors = [\n  \"#FF5733\",\n  \"#33FF57\",\n  \"#5733FF\",\n  \"#FF33A1\",\n  \"#33A1FF\",\n  \"#A1FF33\",\n  \"#FFA133\",\n  \"#33FFA1\",\n];\n\nfunction setup() {\n  createCanvas(600, 600);\n  \n  // Create a slider to control reverb effect\n  reverbSlider = createSlider(0, 1, 0.5, 0.1);\n  reverbSlider.position(width / 2 - 75, 550);  // Position slider at center top\n  // reverbSlider.style(\"width\", \"150px\");\n  reverbSlider.input(updateReverb);  // Call updateReverb when slider value changes\n  \n  loadLoops();  // Initialize audio loops\n}\n\nfunction draw() {\n  let reverbWet = reverbSlider.value();\n  \n  // Create a background that changes color based on reverb intensity\n  background(lerpColor(color(\"#FFFFFF\"), color(\"#E398F8\"), reverbWet));\n  \n  // textAlign(CENTER);\n  // textSize(30)\n  // noStroke();\n  // fill(lerpColor(color(\"#E398F8\"), color(\"#3F55FF\"), reverbWet));\n  // text(\"Law of Detachment\", width/2, 50);\n  \n  // Draw waveform visualizations for detachment and instrumental loops\n  drawWaveform(detachmentLoops, width * 0.25, height - 150);\n  drawWaveform(instrumentalLoops, width * 0.75, height - 150);\n}\n\n// Function to draw audio waveform\nfunction drawWaveform(loopArray, x, y) {\n  push();\n  translate(x - width / 4, y);\n  \n  // Iterate through loops to draw active loop waveforms\n  for (let i = 0; i < loopArray.length; i++) {\n    let activeLoop = loopArray[i];\n    \n    // Check if loop is currently playing\n    if (activeLoop && activeLoop.player.state === \"started\") {\n      let waveformData = waveform.getValue();\n      let waveWidth = width / 2;\n      let waveHeight = 100;\n      \n      stroke(activeLoop.color);  // Use loop's unique color\n      noFill();\n      \n      // Create multiple offset lines to create depth in waveform visualization\n      for (let offset = -15; offset <= 30; offset += 15) {\n        beginShape();\n        for (let j = 0; j < waveformData.length; j++) {\n          let xPos = map(j, 0, waveformData.length, 0, waveWidth);\n          let yPos = map(waveformData[j], -1, 1, -waveHeight / 2, waveHeight / 2) + offset;\n          vertex(xPos, yPos);\n        }\n        endShape();\n      }\n    }\n  }\n  pop();\n}\n\n// Function to load and initialize audio loops\nfunction loadLoops() {\n  Tone.Transport.bpm.value = 88;  // Set global tempo\n  \n  // Create 4 loops for each category (detachment and instrumental)\n  for (let i = 0; i < 4; i++) {\n    let detachmentName = detachment[i];\n    let instrumentalName = instrumentals[i];\n    \n    // Create detachment and instrumental loops with unique properties\n    detachmentLoops[i] = new Loop(\n      \"detachment/\" + i + \".mp3\",  // Audio file path\n      i,                            // Index\n      detachmentName,               // Display name\n      \"left\",                       // UI position\n      \"detachment\",                 // Category\n      trackColors[i]                // Color\n    );\n    \n    instrumentalLoops[i] = new Loop(\n      \"instrumentals/\" + i + \".mp3\",\n      i,\n      instrumentalName,\n      \"right\",\n      \"instrumental\",\n      trackColors[i + 4]\n    );\n    \n    // Connect players to waveform and reverb for analysis and effect\n    detachmentLoops[i].player.connect(waveform);\n    instrumentalLoops[i].player.connect(waveform);\n    detachmentLoops[i].player.connect(reverb);\n    instrumentalLoops[i].player.connect(reverb);\n  }\n  \n  reverb.toDestination();  // Route reverb to audio output\n}\n\n// Update reverb wet value based on slider\nfunction updateReverb() {\n  reverb.wet.rampTo(reverbSlider.value());\n}\n\n// Confirm audio is loaded\nTone.loaded().then(function () {\n  console.log(\"loaded\");\n});\n",
-        "children": [],
-        "fileType": "file",
-        "isSelectedFile": true,
-        "_id": "68b839f488423fbe03de44d6",
-        "createdAt": "2025-09-03T12:52:39.113Z",
-        "updatedAt": "2025-09-03T12:52:39.113Z",
-        "id": "68b839f488423fbe03de44d6"
-      },
-      {
-        "name": "index.html",
-        "content": "<!DOCTYPE html>\n<html lang=\"en\">\n  <head>\n    <script src=\"https://cdnjs.cloudflare.com/ajax/libs/p5.js/1.1.9/p5.js\"></script>\n    <script src=\"https://unpkg.com/tone@15.0.4/build/Tone.js\"></script>\n    <script src=\"lessonLoop.js\"></script>\n    <script src=\"instrumentalLoop.js\"></script>\n    <script src=\"Loop.js\"></script>\n    <link rel=\"stylesheet\" type=\"text/css\" href=\"style.css\">\n    <meta charset=\"utf-8\" />\n\n  </head>\n  <body>\n    <script src=\"sketch.js\"></script>\n  </body>\n</html>\n",
-        "children": [],
-        "fileType": "file",
-        "isSelectedFile": false,
-        "_id": "68b839f488423fbe03de44d0",
-        "createdAt": "2025-09-03T12:52:39.113Z",
-        "updatedAt": "2025-09-03T12:52:39.113Z",
-        "id": "68b839f488423fbe03de44d0"
-      },
-      {
-        "name": "style.css",
-        "content": "html, body {\n  margin: 0;\n  padding: 0;\n}\ncanvas {\n  display: block;\n}\n",
-        "children": [],
-        "fileType": "file",
-        "isSelectedFile": false,
-        "_id": "68b839f488423fbe03de44d7",
-        "createdAt": "2025-09-03T12:52:39.113Z",
-        "updatedAt": "2025-09-03T12:52:39.113Z",
-        "id": "68b839f488423fbe03de44d7"
-      },
-      {
-        "name": "instrumentals",
-        "content": "",
-        "children": [
-          "68b839f488423fbe03de44d2",
-          "68b839f488423fbe03de44d3",
-          "68b839f488423fbe03de44d4",
-          "68b839f488423fbe03de44d5"
-        ],
-        "fileType": "folder",
-        "isSelectedFile": false,
-        "_id": "68b839f488423fbe03de44d1",
-        "createdAt": "2025-09-03T12:52:39.113Z",
-        "updatedAt": "2025-09-03T12:52:39.113Z",
-        "id": "68b839f488423fbe03de44d1"
-      },
-      {
-        "name": "1.mp3",
-        "content": "",
-        "url": "https://assets.editor.p5js.org/60261b883e600f00240bd343/01b605f6-8c5d-4bf5-85c4-274985a43ab8.mp3",
-        "children": [],
-        "fileType": "file",
-        "isSelectedFile": false,
-        "_id": "68b839f488423fbe03de44d3",
-        "createdAt": "2025-09-03T12:52:39.113Z",
-        "updatedAt": "2025-09-03T12:52:39.113Z",
-        "id": "68b839f488423fbe03de44d3"
-      },
-      {
-        "name": "0.mp3",
-        "content": "",
-        "url": "https://assets.editor.p5js.org/60261b883e600f00240bd343/ca649f15-4a13-4c75-a20d-34cd01d11410.mp3",
-        "children": [],
-        "fileType": "file",
-        "isSelectedFile": false,
-        "_id": "68b839f488423fbe03de44d2",
-        "createdAt": "2025-09-03T12:52:39.113Z",
-        "updatedAt": "2025-09-03T12:52:39.113Z",
-        "id": "68b839f488423fbe03de44d2"
-      },
-      {
-        "name": "2.mp3",
-        "content": "",
-        "url": "https://assets.editor.p5js.org/60261b883e600f00240bd343/bc983e78-726e-4045-a12f-15d61041488b.mp3",
-        "children": [],
-        "fileType": "file",
-        "isSelectedFile": false,
-        "_id": "68b839f488423fbe03de44d4",
-        "createdAt": "2025-09-03T12:52:39.113Z",
-        "updatedAt": "2025-09-03T12:52:39.113Z",
-        "id": "68b839f488423fbe03de44d4"
-      },
-      {
-        "name": "3.mp3",
-        "content": "",
-        "url": "https://assets.editor.p5js.org/60261b883e600f00240bd343/e12adb96-c422-4adb-b622-f95099620942.mp3",
-        "children": [],
-        "fileType": "file",
-        "isSelectedFile": false,
-        "_id": "68b839f488423fbe03de44d5",
-        "createdAt": "2025-09-03T12:52:39.113Z",
-        "updatedAt": "2025-09-03T12:52:39.113Z",
-        "id": "68b839f488423fbe03de44d5"
-      },
-      {
-        "name": "detachment",
-        "content": "",
-        "children": [
-          "68b839f488423fbe03de44cc",
-          "68b839f488423fbe03de44cd",
-          "68b839f488423fbe03de44ce",
-          "68b839f488423fbe03de44cf"
-        ],
-        "fileType": "folder",
-        "isSelectedFile": false,
-        "_id": "68b839f488423fbe03de44cb",
-        "createdAt": "2025-09-03T12:52:39.113Z",
-        "updatedAt": "2025-09-03T12:52:39.113Z",
-        "id": "68b839f488423fbe03de44cb"
-      },
-      {
-        "name": "3.mp3",
-        "content": "",
-        "url": "https://assets.editor.p5js.org/60261b883e600f00240bd343/4a1d5556-00da-4b94-bc2d-2e5c062436a6.mp3",
-        "children": [],
-        "fileType": "file",
-        "isSelectedFile": false,
-        "_id": "68b839f488423fbe03de44cf",
-        "createdAt": "2025-09-03T12:52:39.113Z",
-        "updatedAt": "2025-09-03T12:52:39.113Z",
-        "id": "68b839f488423fbe03de44cf"
-      },
-      {
-        "name": "2.mp3",
-        "content": "",
-        "url": "https://assets.editor.p5js.org/60261b883e600f00240bd343/a9b41570-911c-4401-97ea-5340b5cf4ff5.mp3",
-        "children": [],
-        "fileType": "file",
-        "isSelectedFile": false,
-        "_id": "68b839f488423fbe03de44ce",
-        "createdAt": "2025-09-03T12:52:39.113Z",
-        "updatedAt": "2025-09-03T12:52:39.113Z",
-        "id": "68b839f488423fbe03de44ce"
-      },
-      {
-        "name": "0.mp3",
-        "content": "",
-        "url": "https://assets.editor.p5js.org/60261b883e600f00240bd343/860fe22b-5046-4a9d-a030-49fc2ac0f609.mp3",
-        "children": [],
-        "fileType": "file",
-        "isSelectedFile": false,
-        "_id": "68b839f488423fbe03de44cc",
-        "createdAt": "2025-09-03T12:52:39.113Z",
-        "updatedAt": "2025-09-03T12:52:39.113Z",
-        "id": "68b839f488423fbe03de44cc"
-      },
-      {
-        "name": "1.mp3",
-        "content": "",
-        "url": "https://assets.editor.p5js.org/60261b883e600f00240bd343/237c942d-4dea-4093-82f7-45e691ca62dd.mp3",
-        "children": [],
-        "fileType": "file",
-        "isSelectedFile": false,
-        "_id": "68b839f488423fbe03de44cd",
-        "createdAt": "2025-09-03T12:52:39.113Z",
-        "updatedAt": "2025-09-03T12:52:39.113Z",
-        "id": "68b839f488423fbe03de44cd"
-      },
-      {
-        "name": "Loop.js",
-        "content": "// Custom Loop class to manage individual audio loops\nclass Loop {\n  constructor(url, i, name, side, category, color) {\n    // Create a Tone.js Player for each loop\n    this.player = new Tone.Player({\n      url: url,\n      loop: true,    // Enable looping\n      volume: -12    // Set default volume\n    }).toDestination();\n    \n    this.category = category;\n    this.color = color;\n    \n    // Create play/pause button\n    this.button = createButton(name);\n    this.button.mousePressed(this.toggle.bind(this));\n    this.styleButton();\n    \n    // Create volume slider\n    this.volumeSlider = createSlider(0, 1, 0.5, 0.1);\n    this.volumeSlider.input(this.updateVolume.bind(this));\n    this.styleVolumeSlider();\n    \n    // Position UI elements\n    let xPosition = side === \"left\" ? 50 : width - 200;\n    let yPosition = 100 + i * 70;\n    this.button.position(xPosition, yPosition);\n    this.volumeSlider.position(xPosition, yPosition + 55);\n  }\n  \n  // Button styling method\n  styleButton() {\n    this.button.style('width', '150px');\n    this.button.style('height', '50px');\n    this.button.style('font-size', '16px');\n    this.button.style('background-color', 'white');\n  }\n  \n  // Volume slider styling method (not shown in original code)\n  styleVolumeSlider() {\n    this.volumeSlider.style('width', '150px');\n  }\n  \n  // Toggle play/pause for the loop\n  toggle() {\n    // Start Tone.js Transport if not already started\n    if (Tone.Transport.state !== \"started\") {\n      Tone.start();\n      Tone.Transport.start();\n    }\n    \n    // Stop or start the loop\n    if (this.player.state === \"started\") {\n      this.scheduleStop();\n    } else {\n      this.scheduleStart();\n    }\n  }\n  \n  // Schedule starting the loop\n  scheduleStart() {\n    // Stop other active loops in the same category\n    if (this.category === \"detachment\" && activeDetachment) {\n      activeDetachment.scheduleStop();\n    } else if (this.category === \"instrumental\" && activeInstrumental) {\n      activeInstrumental.scheduleStop();\n    }\n    \n    // Set active loop for the category\n    if (this.category === \"detachment\") {\n      activeDetachment = this;\n    } else {\n      activeInstrumental = this;\n    }\n    \n    this.player.start();\n    // Schedule UI update after 2 measures\n    Tone.Draw.schedule(() => this.start(), \"@2m\");\n  }\n  \n  // Schedule stopping the loop\n  scheduleStop() {\n    this.player.stop();\n    // Schedule UI update after 2 measures\n    Tone.Draw.schedule(() => this.stop(), \"@2m\");\n    \n    // Clear active loop for the category\n    if (this.category === \"detachment\" && activeDetachment === this) {\n      activeDetachment = null;\n    } else if (this.category === \"instrumental\" && activeInstrumental === this) {\n      activeInstrumental = null;\n    }\n  }\n  \n  // UI method to show loop is active\n  start() {\n    this.button.style('background-color', this.color);\n    this.button.style('color', 'white');\n  }\n  \n  // UI method to show loop is stopped\n  stop() {\n    this.button.style('background-color', 'white');\n    this.button.style('color', 'black');\n  }\n  \n  // Update loop volume based on slider\n  updateVolume() {\n    let volumeValue = Tone.gainToDb(this.volumeSlider.value());\n    this.player.volume.rampTo(volumeValue, 0.1);\n  }\n}",
-        "children": [],
-        "fileType": "file",
-        "isSelectedFile": false,
-        "_id": "68b839f488423fbe03de44ca",
-        "createdAt": "2025-09-03T12:52:39.113Z",
-        "updatedAt": "2025-09-03T12:52:39.113Z",
-        "id": "68b839f488423fbe03de44ca"
-      }
-    ],
-    "visibility": "Public",
-    "createdAt": "2025-09-03T12:52:05.052Z",
-    "updatedAt": "2025-09-03T12:52:39.113Z",
-    "id": "SrelAPCUk"
   },
   {
     "visibility": "Public",
@@ -64905,359 +64616,6 @@
     "createdAt": "2025-03-31T15:54:13.051Z",
     "updatedAt": "2025-03-31T18:04:06.033Z",
     "id": "8QbXlVlww"
-  },
-  {
-    "visibility": "Public",
-    "_id": "1nLfUa1PU",
-    "name": "portals by oliviaemlee v0",
-    "files": [
-      {
-        "name": "root",
-        "content": "",
-        "children": [
-          "67e12d53f90395a837f78baf",
-          "67e12d53f90395a837f78bb0",
-          "67e12d53f90395a837f78bb1",
-          "67e12d53f90395a837f78bb2",
-          "67e12d53f90395a837f78bb3",
-          "67e12d53f90395a837f78bb4",
-          "67e12d53f90395a837f78bc7",
-          "67e12d53f90395a837f78bc8"
-        ],
-        "fileType": "folder",
-        "isSelectedFile": false,
-        "_id": "67e12d53f90395a837f78bae",
-        "createdAt": "2025-03-26T23:35:00.365Z",
-        "updatedAt": "2025-03-26T23:35:00.365Z",
-        "id": "67e12d53f90395a837f78bae"
-      },
-      {
-        "name": "index.html",
-        "content": "<!DOCTYPE html>\n<html lang=\"en\">\n  <head>\n    <meta charset=\"UTF-8\" />\n    <meta http-equiv=\"X-UA-Compatible\" content=\"IE=edge\" />\n    <meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\" />\n    <title>ml5.js bodySegmentation Parts Example</title>\n    <script src=\"https://cdnjs.cloudflare.com/ajax/libs/p5.js/1.9.4/p5.min.js\"></script>\n    <script src=\"https://unpkg.com/ml5@1/dist/ml5.min.js\"></script>\n  </head>\n  <body>\n    <script src=\"alterEgo.js\"></script>\n  </body>\n</html>\n",
-        "children": [],
-        "fileType": "file",
-        "isSelectedFile": false,
-        "_id": "67e12d53f90395a837f78bc7",
-        "createdAt": "2025-03-26T23:35:00.365Z",
-        "updatedAt": "2025-03-26T23:35:00.365Z",
-        "id": "67e12d53f90395a837f78bc7"
-      },
-      {
-        "name": "images",
-        "content": "",
-        "children": [
-          "67e12d53f90395a837f78bb5",
-          "67e12d53f90395a837f78bb6",
-          "67e12d53f90395a837f78bb7",
-          "67e12d53f90395a837f78bb8",
-          "67e12d53f90395a837f78bb9",
-          "67e12d53f90395a837f78bba",
-          "67e12d53f90395a837f78bbb",
-          "67e12d53f90395a837f78bbc",
-          "67e12d53f90395a837f78bbd",
-          "67e12d53f90395a837f78bbe",
-          "67e12d53f90395a837f78bbf",
-          "67e12d53f90395a837f78bc0",
-          "67e12d53f90395a837f78bc1",
-          "67e12d53f90395a837f78bc2",
-          "67e12d53f90395a837f78bc3",
-          "67e12d53f90395a837f78bc4",
-          "67e12d53f90395a837f78bc5",
-          "67e12d53f90395a837f78bc6"
-        ],
-        "fileType": "folder",
-        "isSelectedFile": false,
-        "_id": "67e12d53f90395a837f78bb4",
-        "createdAt": "2025-03-26T23:35:00.365Z",
-        "updatedAt": "2025-03-26T23:35:00.365Z",
-        "id": "67e12d53f90395a837f78bb4"
-      },
-      {
-        "name": "3.jpeg",
-        "content": "",
-        "url": "https://assets.editor.p5js.org/60261b883e600f00240bd343/e1321961-4c84-410e-b132-340ed500dd74.jpeg",
-        "children": [],
-        "fileType": "file",
-        "isSelectedFile": false,
-        "_id": "67e12d53f90395a837f78bc0",
-        "createdAt": "2025-03-26T23:35:00.365Z",
-        "updatedAt": "2025-03-26T23:35:00.365Z",
-        "id": "67e12d53f90395a837f78bc0"
-      },
-      {
-        "name": "1.jpeg",
-        "content": "",
-        "url": "https://assets.editor.p5js.org/60261b883e600f00240bd343/bf404f40-66ee-44ea-aab2-a71357ad97cb.jpeg",
-        "children": [],
-        "fileType": "file",
-        "isSelectedFile": false,
-        "_id": "67e12d53f90395a837f78bb5",
-        "createdAt": "2025-03-26T23:35:00.365Z",
-        "updatedAt": "2025-03-26T23:35:00.365Z",
-        "id": "67e12d53f90395a837f78bb5"
-      },
-      {
-        "name": "2.jpeg",
-        "content": "",
-        "url": "https://assets.editor.p5js.org/60261b883e600f00240bd343/7b083b20-99f4-45c3-9cc6-3485c6f3cc14.jpeg",
-        "children": [],
-        "fileType": "file",
-        "isSelectedFile": false,
-        "_id": "67e12d53f90395a837f78bbf",
-        "createdAt": "2025-03-26T23:35:00.365Z",
-        "updatedAt": "2025-03-26T23:35:00.365Z",
-        "id": "67e12d53f90395a837f78bbf"
-      },
-      {
-        "name": "4.jpeg",
-        "content": "",
-        "url": "https://assets.editor.p5js.org/60261b883e600f00240bd343/8b1a4ecb-877d-4880-a7e8-5b2f65b88263.jpeg",
-        "children": [],
-        "fileType": "file",
-        "isSelectedFile": false,
-        "_id": "67e12d53f90395a837f78bc1",
-        "createdAt": "2025-03-26T23:35:00.365Z",
-        "updatedAt": "2025-03-26T23:35:00.365Z",
-        "id": "67e12d53f90395a837f78bc1"
-      },
-      {
-        "name": "5.jpeg",
-        "content": "",
-        "url": "https://assets.editor.p5js.org/60261b883e600f00240bd343/61c6ae6f-0c86-4d8b-a683-b4810fa478ea.jpeg",
-        "children": [],
-        "fileType": "file",
-        "isSelectedFile": false,
-        "_id": "67e12d53f90395a837f78bc2",
-        "createdAt": "2025-03-26T23:35:00.365Z",
-        "updatedAt": "2025-03-26T23:35:00.365Z",
-        "id": "67e12d53f90395a837f78bc2"
-      },
-      {
-        "name": "15.jpeg",
-        "content": "",
-        "url": "https://assets.editor.p5js.org/60261b883e600f00240bd343/3400017a-67d0-4522-8719-0ee4b65d46b7.jpeg",
-        "children": [],
-        "fileType": "file",
-        "isSelectedFile": false,
-        "_id": "67e12d53f90395a837f78bbb",
-        "createdAt": "2025-03-26T23:35:00.365Z",
-        "updatedAt": "2025-03-26T23:35:00.365Z",
-        "id": "67e12d53f90395a837f78bbb"
-      },
-      {
-        "name": "16.jpeg",
-        "content": "",
-        "url": "https://assets.editor.p5js.org/60261b883e600f00240bd343/288e0c43-fa5d-4349-ad7e-76dcfc72251b.jpeg",
-        "children": [],
-        "fileType": "file",
-        "isSelectedFile": false,
-        "_id": "67e12d53f90395a837f78bbc",
-        "createdAt": "2025-03-26T23:35:00.365Z",
-        "updatedAt": "2025-03-26T23:35:00.365Z",
-        "id": "67e12d53f90395a837f78bbc"
-      },
-      {
-        "name": "17.jpeg",
-        "content": "",
-        "url": "https://assets.editor.p5js.org/60261b883e600f00240bd343/d90a7973-1633-4651-945e-b532d013e683.jpeg",
-        "children": [],
-        "fileType": "file",
-        "isSelectedFile": false,
-        "_id": "67e12d53f90395a837f78bbd",
-        "createdAt": "2025-03-26T23:35:00.365Z",
-        "updatedAt": "2025-03-26T23:35:00.365Z",
-        "id": "67e12d53f90395a837f78bbd"
-      },
-      {
-        "name": "7.jpeg",
-        "content": "",
-        "url": "https://assets.editor.p5js.org/60261b883e600f00240bd343/29dbc2e7-c039-4d48-90e1-1d66c9b2b037.jpeg",
-        "children": [],
-        "fileType": "file",
-        "isSelectedFile": false,
-        "_id": "67e12d53f90395a837f78bc4",
-        "createdAt": "2025-03-26T23:35:00.365Z",
-        "updatedAt": "2025-03-26T23:35:00.365Z",
-        "id": "67e12d53f90395a837f78bc4"
-      },
-      {
-        "name": "6.jpeg",
-        "content": "",
-        "url": "https://assets.editor.p5js.org/60261b883e600f00240bd343/c1b2136d-14de-4886-b4f5-fec84aa9c0f9.jpeg",
-        "children": [],
-        "fileType": "file",
-        "isSelectedFile": false,
-        "_id": "67e12d53f90395a837f78bc3",
-        "createdAt": "2025-03-26T23:35:00.365Z",
-        "updatedAt": "2025-03-26T23:35:00.365Z",
-        "id": "67e12d53f90395a837f78bc3"
-      },
-      {
-        "name": "8.jpeg",
-        "content": "",
-        "url": "https://assets.editor.p5js.org/60261b883e600f00240bd343/60db91fd-f21c-4d46-a064-d45bfa8b116d.jpeg",
-        "children": [],
-        "fileType": "file",
-        "isSelectedFile": false,
-        "_id": "67e12d53f90395a837f78bc5",
-        "createdAt": "2025-03-26T23:35:00.365Z",
-        "updatedAt": "2025-03-26T23:35:00.365Z",
-        "id": "67e12d53f90395a837f78bc5"
-      },
-      {
-        "name": "12.jpeg",
-        "content": "",
-        "url": "https://assets.editor.p5js.org/60261b883e600f00240bd343/966a55d4-ac1a-4dfe-aa7a-0ab353c490b2.jpeg",
-        "children": [],
-        "fileType": "file",
-        "isSelectedFile": false,
-        "_id": "67e12d53f90395a837f78bb8",
-        "createdAt": "2025-03-26T23:35:00.365Z",
-        "updatedAt": "2025-03-26T23:35:00.365Z",
-        "id": "67e12d53f90395a837f78bb8"
-      },
-      {
-        "name": "13.jpeg",
-        "content": "",
-        "url": "https://assets.editor.p5js.org/60261b883e600f00240bd343/2f050c14-1195-4baf-ab7a-87bd1a0bedcd.jpeg",
-        "children": [],
-        "fileType": "file",
-        "isSelectedFile": false,
-        "_id": "67e12d53f90395a837f78bb9",
-        "createdAt": "2025-03-26T23:35:00.365Z",
-        "updatedAt": "2025-03-26T23:35:00.365Z",
-        "id": "67e12d53f90395a837f78bb9"
-      },
-      {
-        "name": "14.jpeg",
-        "content": "",
-        "url": "https://assets.editor.p5js.org/60261b883e600f00240bd343/80816dee-6e7a-4c5d-86f0-4a8085b5483b.jpeg",
-        "children": [],
-        "fileType": "file",
-        "isSelectedFile": false,
-        "_id": "67e12d53f90395a837f78bba",
-        "createdAt": "2025-03-26T23:35:00.365Z",
-        "updatedAt": "2025-03-26T23:35:00.365Z",
-        "id": "67e12d53f90395a837f78bba"
-      },
-      {
-        "name": "18.jpeg",
-        "content": "",
-        "url": "https://assets.editor.p5js.org/60261b883e600f00240bd343/0950215b-11bb-43d0-bc0c-1f83f864c7e5.jpeg",
-        "children": [],
-        "fileType": "file",
-        "isSelectedFile": false,
-        "_id": "67e12d53f90395a837f78bbe",
-        "createdAt": "2025-03-26T23:35:00.365Z",
-        "updatedAt": "2025-03-26T23:35:00.365Z",
-        "id": "67e12d53f90395a837f78bbe"
-      },
-      {
-        "name": "10.jpeg",
-        "content": "",
-        "url": "https://assets.editor.p5js.org/60261b883e600f00240bd343/3b47055b-c63d-4ed1-8006-14c1d1614467.jpeg",
-        "children": [],
-        "fileType": "file",
-        "isSelectedFile": false,
-        "_id": "67e12d53f90395a837f78bb6",
-        "createdAt": "2025-03-26T23:35:00.365Z",
-        "updatedAt": "2025-03-26T23:35:00.365Z",
-        "id": "67e12d53f90395a837f78bb6"
-      },
-      {
-        "name": "9.jpeg",
-        "content": "",
-        "url": "https://assets.editor.p5js.org/60261b883e600f00240bd343/913ef365-3828-432f-b0a0-103490525cc3.jpeg",
-        "children": [],
-        "fileType": "file",
-        "isSelectedFile": false,
-        "_id": "67e12d53f90395a837f78bc6",
-        "createdAt": "2025-03-26T23:35:00.365Z",
-        "updatedAt": "2025-03-26T23:35:00.365Z",
-        "id": "67e12d53f90395a837f78bc6"
-      },
-      {
-        "name": "11.jpeg",
-        "content": "",
-        "url": "https://assets.editor.p5js.org/60261b883e600f00240bd343/e4f42fd4-ea4c-4e63-9fbf-6b7dae5a2201.jpeg",
-        "children": [],
-        "fileType": "file",
-        "isSelectedFile": false,
-        "_id": "67e12d53f90395a837f78bb7",
-        "createdAt": "2025-03-26T23:35:00.365Z",
-        "updatedAt": "2025-03-26T23:35:00.365Z",
-        "id": "67e12d53f90395a837f78bb7"
-      },
-      {
-        "name": "rippleEffect.js",
-        "content": "// Body segmentation variables\nlet bodySegmentation;\nlet video;\nlet segmentation;\nlet personImage;\n\nlet options = {\n  maskType: \"parts\",\n};\n\nlet portals = [];\nlet fishEye;\n\nfunction preload() {\n  let images = 3;\n  for (let i = 1; i <= images; i++) {\n    let path = 'images/' + i + '.jpeg';\n    loadImage(path, img => {\n      img.resize(640, 480);\n      portals.push(img);\n    });\n  }\n\n  bodySegmentation = ml5.bodySegmentation(\"BodyPix\", options);\n}\n\nfunction setup() {\n  createCanvas(640, 480);\n  \n  video = createCapture(VIDEO);\n  video.size(640, 480);\n  video.hide();\n\n  bodySegmentation.detectStart(video, gotResults);\n\n  personImage = createImage(video.width, video.height);\n  \n  // **Create fisheye buffer**\n  fishEye = createGraphics(video.width, video.height);\n  \n  frameRate(30);\n}\n\nfunction draw() {\n  background(0);\n  \n  // **Apply fisheye effect every frame**\n   applyFisheyeEffect(portals[2], fishEye, width / 2, height / 2);\n  \n  // **Step 1: Display the fisheye-processed video**\n  image(portals[2], 0, 0, width, height);\n   //image(fishEye, 0, 0, width*2, height*4);\n\n  if (segmentation) {\n    copyForegroundPixels(fishEye, segmentation.mask, personImage);\n    image(personImage, 0, 0, width, height);\n  }\n}\n\n// Callback for body segmentation\nfunction gotResults(result) {\n  segmentation = result;\n}\n\n// **Optimized function for copying pixels based on segmentation**\nfunction copyForegroundPixels(imgSource, imgMask, imgResult) {\n  imgSource.loadPixels();\n  imgMask.loadPixels();\n  imgResult.loadPixels();\n\n  let totalPixels = imgResult.pixels.length;\n  const imgChannels = 4;\n\n  for (let i = 0; i < totalPixels; i += imgChannels) {\n    let maskR = imgMask.pixels[i]; // Red channel in grayscale mask\n\n    if (maskR === 255) {  // Background -> Transparent\n      imgResult.pixels[i + 3] = 0;\n    } else {  // Foreground -> Keep pixels\n      imgResult.pixels[i] = imgSource.pixels[i];\n      imgResult.pixels[i + 1] = imgSource.pixels[i + 1];\n      imgResult.pixels[i + 2] = imgSource.pixels[i + 2];\n      imgResult.pixels[i + 3] = 255;\n    }\n  }\n\n  imgResult.updatePixels();\n}\n\n\n// **Optimized fisheye function (now applied every frame)**\nfunction applyFisheyeEffect(input, output, centerX, centerY) {\n  input.loadPixels(); // **Get the latest frame from the video**\n  output.loadPixels();\n  \n  let maxDistance = dist(centerX, centerY, 0, 0);\n  let tempPixels = new Uint8ClampedArray(output.pixels); // Faster array processing\n\n  for (let y = 0; y < input.height; y++) {\n    for (let x = 0; x < input.width; x++) {\n      let dx = x - centerX;\n      let dy = y - centerY;\n      let distance = sqrt(dx * dx + dy * dy);\n      let angle = atan2(dy, dx);\n\n      // **Apply Centered Ripple Effect**\n      distance = distance + 20 * sin(distance / 2);\n\n      let tempX = floor(centerX + cos(angle) * distance);\n      let tempY = floor(centerY + sin(angle) * distance);\n\n      if (tempX >= 0 && tempX < input.width && tempY >= 0 && tempY < input.height) {\n        let srcIndex = (tempY * input.width + tempX) * 4;\n        let dstIndex = (y * input.width + x) * 4;\n        \n        tempPixels[dstIndex] = input.pixels[srcIndex];\n        tempPixels[dstIndex + 1] = input.pixels[srcIndex + 1];\n        tempPixels[dstIndex + 2] = input.pixels[srcIndex + 2];\n        tempPixels[dstIndex + 3] = 255;\n      }\n    }\n  }\n\n  output.pixels.set(tempPixels);\n  output.updatePixels();\n}\n",
-        "children": [],
-        "fileType": "file",
-        "isSelectedFile": false,
-        "_id": "67e12d53f90395a837f78bc8",
-        "createdAt": "2025-03-26T23:35:00.365Z",
-        "updatedAt": "2025-03-26T23:35:00.365Z",
-        "id": "67e12d53f90395a837f78bc8"
-      },
-      {
-        "name": "defunct.js",
-        "content": "// Body segmentation variables\nlet bodySegmentation;\nlet video;\nlet segmentation;\nlet personImage;\n\nlet options = {\n  maskType: \"parts\",\n};\n\nlet portals = [];\nlet fishEye;\n\n\nfunction preload() {\n  let images = 3;\n  for (let i = 1; i < images + 1; i++) {\n    let path = 'images/' + String(i) + '.jpeg';\n    loadImage(path, \n      img => {\n        img.resize(640, 480);\n        portals.push(img);\n        // console.log(\"Loaded:\", path);\n      }, \n      err => console.error(\"Failed to load:\", path, err)\n    );\n  }\n\n  bodySegmentation = ml5.bodySegmentation(\"BodyPix\", options);\n}\n\n\nfunction setup() {\n  createCanvas(640, 480);\n  // Create the video\n  video = createCapture(VIDEO);\n  video.size(640, 480);\n  video.hide();\n\n  bodySegmentation.detectStart(video, gotResults);\n\n  // Create an image for segmented output\n  personImage = createImage(video.width, video.height);\n  \n  // let IMG = image(portals[2],0,0,640,480)\n  fishEye = fisheye(portals[2], 320, 240)\n  frameRate(1);\n  // noLoop();\n}\n\nfunction draw() {\n  background(0);\n  image(fishEye, 0, 0, 640, 480);\n\n  // Display the segmented video grid\n  if (segmentation) {\n    copyForegroundPixels(portals[2], segmentation.mask, personImage);\n    image(personImage, 0, 0, width, height);\n  }\n}\n\n// callback function for body segmentation\nfunction gotResults(result) {\n  segmentation = result;\n}\n\n// Copy foreground pixels from the video based on the mask\nfunction copyForegroundPixels(imgSource, imgMask, imgResult) {\n  imgSource.loadPixels();\n  imgMask.loadPixels();\n  imgResult.loadPixels();\n\n  const imgWidth = imgResult.width;\n  const imgHeight = imgResult.height;\n  const imgChannels = 4;\n\n  const sourceWidth = imgSource.width;\n  const sourceHeight = imgSource.height;\n\n  const scaleX = sourceWidth / imgWidth;\n  const scaleY = sourceHeight / imgHeight;\n\n  for (let y = 0; y < imgHeight; y++) {\n    for (let x = 0; x < imgWidth; x++) {\n      let index = (y * imgWidth + x) * imgChannels;\n      let maskR = imgMask.pixels[index];\n      let maskG = imgMask.pixels[index + 1];\n      let maskB = imgMask.pixels[index + 2];\n\n      // Map coordinates to the source image\n      let srcX = floor(x * scaleX);\n      let srcY = floor(y * scaleY);\n      let srcIndex = (srcY * sourceWidth + srcX) * imgChannels;\n\n      if (maskR === 255 && maskG === 255 && maskB === 255) {\n        // If the mask is white, make pixel transparent\n        imgResult.pixels[index] = 0;\n        imgResult.pixels[index + 1] = 0;\n        imgResult.pixels[index + 2] = 0;\n        imgResult.pixels[index + 3] = 0;\n      } else {\n        // Map pixels from portals[2] properly\n        imgResult.pixels[index] = imgSource.pixels[srcIndex];\n        imgResult.pixels[index + 1] = imgSource.pixels[srcIndex + 1];\n        imgResult.pixels[index + 2] = imgSource.pixels[srcIndex + 2];\n        imgResult.pixels[index + 3] = 255; // Full opacity\n      }\n    }\n  }\n\n  imgResult.updatePixels();\n}\n\n\n// callback function for body segmentation\nfunction gotResults(result) {\n  segmentation = result;\n}\n\n\n\nfunction fisheye(input, centerX, centerY) { \n  let distances = [ \n    dist(centerX,centerY, 0,0),\n    dist(centerX,centerY, input.width,0),\n    dist(centerX,centerY, input.width,input.height),\n    dist(centerX,centerY, 0,input.height)\n  ];\n  let distanceMax = max(distances);\n  \n  let output = createImage(input.width, input.height);  \n  input.loadPixels();\n  output.loadPixels();\n  for (let y=0; y<input.height; y++) {\n    for (let x=0; x<input.width; x++) {\n      \n      // calculate the angle and distance between our\n      // center point and the current x/y position\n      // (these are 'polar' coordinates – a position defined\n      // not by x/y but by angle and distance!)\n      let distance = dist(x,y, centerX,centerY);  // also called 'rho'\n      let angle = atan2(y-centerY, x-centerX);    // also called 'theta'\n      \n      // the magic!\n      // first, a fisheye effect\n      // transform distance my squaring it, then dividing\n      // by the max possible distance from the center\n      // the angle value stays the same\n      distance = distance * distance / distanceMax;\n      \n      // ...or try these (comment out the others)\n      \n      // ripple effect\n      // use distance with sin(), keep angle the same\n      // distance = distance + 8 * sin(distance/2);\n      \n      // freaky twist\n      // square angle and divide by 360º, keep distance the same\n      // angle = angle * angle / TWO_PI;\n      \n      // convert back to cartesian (x/y) coordinates \n      // using some trig so we can grab a pixel from the\n      // the source image\n      let tempX = centerX + cos(angle) * distance;\n      let tempY = centerY + sin(angle) * distance;\n      \n      // get the pixel and put it into the output image\n      let px = input.get(tempX, tempY);\n      output.set(x,y, px);\n    }\n  }\n  output.updatePixels();\n  return output;\n}\n\n",
-        "children": [],
-        "fileType": "file",
-        "isSelectedFile": false,
-        "_id": "67e12d53f90395a837f78bb2",
-        "createdAt": "2025-03-26T23:35:00.365Z",
-        "updatedAt": "2025-03-26T23:35:00.365Z",
-        "id": "67e12d53f90395a837f78bb2"
-      },
-      {
-        "name": "alterEgo.js",
-        "content": "// https://editor.p5js.org/jht9629-nyu/sketches/1nLfUa1PU\n// portals by oliviaemlee v0\n\nlet bodySegmentation;\nlet video;\nlet segmentation;\nlet personImage;\n\nlet options = {\n  maskType: \"person\",\n};\n\nlet portals = [];\nlet fishEye;\n\nfunction preload() {\n  // let images = 3;\n  // for (let i = 1; i <= images; i++) {\n  //   let path = 'images/' + i + '.jpeg';\n  //   loadImage(path, img => {\n  //     img.resize(640, 480);\n  //     portals.push(img);\n  //   });\n  // }\n  bodySegmentation = ml5.bodySegmentation(\"BodyPix\", options);\n}\n\nfunction setup() {\n  createCanvas(640, 480);\n  pixelDensity(1)\n  \n  video = createCapture(VIDEO);\n  video.size(640, 480);\n  video.hide();\n\n  bodySegmentation.detectStart(video, gotResults);\n\n  personImage = createImage(video.width, video.height);\n  fishEye1 = createGraphics(video.width, video.height);\n  \n  frameRate(30);\n}\n\nfunction draw() {\n  background(0);\n\n  applyAnimatedFisheyeEffect(video, fishEye1, width / 2, height / 2);\n  image(video, 0, 0, width, height);\n // image(fishEye1, 0, 0, width, height);\n  if (segmentation) {  \n   // copyForegroundPixels(video, segmentation.mask, personImage);\n   copyForegroundPixels(fishEye1, segmentation.mask, personImage);\n    translate(width,0);\n    scale(-1, 1);\n    image(personImage, 0, 0, width, height);\n  }\n}\n\n// function for copying pixels based on segmentation\n\nfunction copyForegroundPixels(imgSource, imgMask, imgResult) {\n  imgSource.loadPixels();\n  imgMask.loadPixels();\n  imgResult.loadPixels();\n\n  let totalPixels = imgResult.pixels.length;\n  const imgChannels = 4;\n\n  for (let i = 0; i < totalPixels; i += imgChannels) {\n    let maskR = imgMask.pixels[i + 3]; \n\n    if (maskR === 255) { \n      imgResult.pixels[i + 3] = 0;\n  \n    } else {\n      imgResult.pixels[i] = imgSource.pixels[i];\n      imgResult.pixels[i + 1] = imgSource.pixels[i + 1];\n      imgResult.pixels[i + 2] = imgSource.pixels[i + 2];\n      imgResult.pixels[i + 3] = 255; // Keep fully opaque\n    }\n  }\n\n  imgResult.updatePixels();\n}\n\n\n// Callback for body segmentation\nfunction gotResults(result) {\n  segmentation = result;\n}\n\n// Animated Fisheye Effect\n// I used chatGPT to animate and optimize this function so it would be faster... I'm not sure what \"Uint8ClampedArray\" is though\n\nfunction applyAnimatedFisheyeEffect(input, output, centerX, centerY) {\n  input.loadPixels();\n  output.loadPixels();\n  \n  let maxDistance = dist(centerX, centerY, 0, 0);\n  let tempPixels = new Uint8ClampedArray(output.pixels);\n\n  let time = frameCount / 10; // **Time-based animation**\n\n  for (let y = 0; y < input.height; y++) {\n    for (let x = 0; x < input.width; x++) {\n      let dx = x - centerX;\n      let dy = y - centerY;\n      let distance = sqrt(dx * dx + dy * dy);\n      let angle = atan2(dy, dx);\n\n   // **Apply distortion effect**\n     distance = distance + 100 * sin((distance / 10) + time);\n      // angle = angle * angle / TWO_PI;\n      //  distance = distance * distance / min(width,height);\n      let tempX = floor(centerX + cos(angle) * distance);\n      let tempY = floor(centerY + sin(angle) * distance);\n\n      if (tempX >= 0 && tempX < input.width && tempY >= 0 && tempY < input.height) {\n        let srcIndex = (tempY * input.width + tempX) * 4;\n        let dstIndex = (y * input.width + x) * 4;\n        \n        tempPixels[dstIndex] = input.pixels[srcIndex];\n        tempPixels[dstIndex + 1] = input.pixels[srcIndex + 1];\n        tempPixels[dstIndex + 2] = input.pixels[srcIndex + 2];\n        tempPixels[dstIndex + 3] = input.pixels[srcIndex + 3]; // Preserve alpha\n      } else {\n        tempPixels[(y * input.width + x) * 4 + 3] = 0; // Make out-of-bounds pixels transparent\n      }\n    }\n  }\n\n  output.pixels.set(tempPixels);\n  output.updatePixels();\n}\n\n// Animated Fisheye Effect\n// https://editor.p5js.org/jeffThompson/sketches/amZAWPv9S\n\n// https://editor.p5js.org/oliviaemlee/sketches/CDwTbFgAL\n// portals by oliviaemlee\n",
-        "children": [],
-        "fileType": "file",
-        "isSelectedFile": true,
-        "_id": "67e12d53f90395a837f78baf",
-        "createdAt": "2025-03-26T23:35:00.365Z",
-        "updatedAt": "2025-03-26T23:35:00.365Z",
-        "id": "67e12d53f90395a837f78baf"
-      },
-      {
-        "name": "clear.js",
-        "content": "// Body segmentation variables\nlet bodySegmentation;\nlet video;\nlet segmentation;\nlet personImage;\n\nlet options = {\n  maskType: \"parts\",\n};\n\nlet portals = [];\nlet fishEye;\n\nfunction preload() {\n  let images = 3;\n  for (let i = 1; i <= images; i++) {\n    let path = 'images/' + i + '.jpeg';\n    loadImage(path, img => {\n      img.resize(640, 480);\n      portals.push(img);\n    });\n  }\n\n  bodySegmentation = ml5.bodySegmentation(\"BodyPix\", options);\n}\n\nfunction setup() {\n  createCanvas(640, 480);\n  \n  video = createCapture(VIDEO);\n  video.size(640, 480);\n  video.hide();\n\n  bodySegmentation.detectStart(video, gotResults);\n\n  personImage = createImage(video.width, video.height);\n  \n  // **Create fisheye buffer**\n  fishEye = createGraphics(video.width, video.height);\n  \n  frameRate(30);\n}\n\nfunction draw() {\n  background(0);\n  \n  // **Apply fisheye effect every frame**\n  applyFisheyeEffect(portals[2], fishEye, width / 2, height / 2);\n  \n  image(portals[2], 0, 0, width, height);\n  image(fishEye, 0, 0, width*2, height*4);\n\n  if (segmentation) {\n    translate(width,0);\n    scale(-1, 1);\n    copyForegroundPixels(portals[2], segmentation.mask, personImage);\n \n    image(personImage, 0, 0, width, height);\n  }\n}\n\n// Callback for body segmentation\nfunction gotResults(result) {\n  segmentation = result;\n}\n\n// **Optimized function for copying pixels based on segmentation**\nfunction copyForegroundPixels(imgSource, imgMask, imgResult) {\n  imgSource.loadPixels();\n  imgMask.loadPixels();\n  imgResult.loadPixels();\n\n  let totalPixels = imgResult.pixels.length;\n  const imgChannels = 4;\n\n  for (let i = 0; i < totalPixels; i += imgChannels) {\n    let maskR = imgMask.pixels[i];\n    \n    if (maskR === 255) {\n      imgResult.pixels[i + 3] = 0; // Transparent\n    } else {\n      imgResult.pixels[i] = imgSource.pixels[i];\n      imgResult.pixels[i + 1] = imgSource.pixels[i + 1];\n      imgResult.pixels[i + 2] = imgSource.pixels[i + 2];\n      imgResult.pixels[i + 3] = 255;\n    }\n  }\n  \n  imgResult.updatePixels();\n}\n\n// **Optimized fisheye function (now applied every frame)**\nfunction applyFisheyeEffect(input, output, centerX, centerY) {\n  input.loadPixels(); // **Get the latest frame from the video**\n  output.loadPixels();\n  \n  let maxDistance = dist(centerX, centerY, 0, 0);\n  let tempPixels = new Uint8ClampedArray(output.pixels); // Faster array processing\n\n  for (let y = 0; y < input.height; y++) {\n    for (let x = 0; x < input.width; x++) {\n      let dx = x - centerX;\n      let dy = y - centerY;\n      let distance = sqrt(dx * dx + dy * dy);\n      let angle = atan2(dy, dx);\n\n      // **Apply Centered Ripple Effect**\n      distance = distance + 20 * sin(distance / 2);\n\n      let tempX = floor(centerX + cos(angle) * distance);\n      let tempY = floor(centerY + sin(angle) * distance);\n\n      if (tempX >= 0 && tempX < input.width && tempY >= 0 && tempY < input.height) {\n        let srcIndex = (tempY * input.width + tempX) * 4;\n        let dstIndex = (y * input.width + x) * 4;\n        \n        tempPixels[dstIndex] = input.pixels[srcIndex];\n        tempPixels[dstIndex + 1] = input.pixels[srcIndex + 1];\n        tempPixels[dstIndex + 2] = input.pixels[srcIndex + 2];\n        tempPixels[dstIndex + 3] = 255;\n      }\n    }\n  }\n\n  output.pixels.set(tempPixels);\n  output.updatePixels();\n}\n",
-        "children": [],
-        "fileType": "file",
-        "isSelectedFile": false,
-        "_id": "67e12d53f90395a837f78bb1",
-        "createdAt": "2025-03-26T23:35:00.365Z",
-        "updatedAt": "2025-03-26T23:35:00.365Z",
-        "id": "67e12d53f90395a837f78bb1"
-      },
-      {
-        "name": "alterEgos-adj.js",
-        "content": "let bodySegmentation;\nlet video;\nlet segmentation;\nlet personImage;\n\nlet options = {\n  maskType: \"person\",\n};\n\nlet portals = [];\nlet fishEye1;\nlet canvasWidth, canvasHeight;\n\n// **Easily Change Aspect Ratio Here**\nlet aspectRatio = 4 / 3;  // Change this to 4/3, 1/1, etc.\n\nfunction preload() {\n  // let images = 3;\n  // for (let i = 1; i <= images; i++) {\n  //   let path = 'images/' + i + '.jpeg';\n  //   loadImage(path, img => {\n  //     img.resize(640, 480);\n  //     portals.push(img);\n  //   });\n  // }\n  bodySegmentation = ml5.bodySegmentation(\"BodyPix\", options);\n}\n\nfunction setup() {\n  calculateCanvasSize();\n  \n  video = createCapture(VIDEO);\n  video.size(canvasWidth, canvasHeight);\n  video.hide();\n  bodySegmentation.detectStart(video, gotResults);\n\n  personImage = createImage(canvasWidth, canvasHeight);\n  fishEye1 = createGraphics(canvasWidth, canvasHeight);\n  \n  createCanvas(canvasWidth, canvasHeight);\n  frameRate(30);\n}\n\nfunction draw() {\n  background(0);\n\n  applyAnimatedFisheyeEffect(video, fishEye1, width / 2, height / 2);\n  image(video, 0, 0, width, height);\n\n  if (segmentation) {  \n    copyForegroundPixels(fishEye1, segmentation.mask, personImage);\n    translate(width, 0);\n    scale(-1, 1);\n    image(personImage, 0, 0, width, height);\n  }\n}\n\n// **Calculate the largest possible size while keeping aspect ratio**\nfunction calculateCanvasSize() {\n  if (windowWidth / windowHeight > aspectRatio) {\n    canvasHeight = windowHeight;\n    canvasWidth = canvasHeight * aspectRatio;\n  } else {\n    canvasWidth = windowWidth;\n    canvasHeight = canvasWidth / aspectRatio;\n  }\n}\n\n// **Optimized function for copying pixels based on segmentation**\nfunction copyForegroundPixels(imgSource, imgMask, imgResult) {\n  imgSource.loadPixels();\n  imgMask.loadPixels();\n  imgResult.loadPixels();\n\n  let totalPixels = imgResult.pixels.length;\n  const imgChannels = 4;\n\n  for (let i = 0; i < totalPixels; i += imgChannels) {\n    let maskR = imgMask.pixels[i + 3]; // Read red channel of the mask\n\n    if (maskR === 255) { \n      imgResult.pixels[i + 3] = 0;\n    } else {\n      imgResult.pixels[i] = imgSource.pixels[i];\n      imgResult.pixels[i + 1] = imgSource.pixels[i + 1];\n      imgResult.pixels[i + 2] = imgSource.pixels[i + 2];\n      imgResult.pixels[i + 3] = 255; // Keep fully opaque\n    }\n  }\n\n  imgResult.updatePixels();\n}\n\n// **Callback for body segmentation**\nfunction gotResults(result) {\n  segmentation = result;\n}\n\n// **Animated Fisheye Effect**\nfunction applyAnimatedFisheyeEffect(input, output, centerX, centerY) {\n  input.loadPixels();\n  output.loadPixels();\n  \n  let maxDistance = dist(centerX, centerY, 0, 0);\n  let tempPixels = new Uint8ClampedArray(output.pixels);\n\n  let time = frameCount / 10; // **Time-based animation**\n\n  for (let y = 0; y < input.height; y++) {\n    for (let x = 0; x < input.width; x++) {\n      let dx = x - centerX;\n      let dy = y - centerY;\n      let distance = sqrt(dx * dx + dy * dy);\n      let angle = atan2(dy, dx);\n\n      // **Apply distortion effect**\n      distance = distance + 100 * sin((distance / 10) + time);\n\n      let tempX = floor(centerX + cos(angle) * distance);\n      let tempY = floor(centerY + sin(angle) * distance);\n\n      if (tempX >= 0 && tempX < input.width && tempY >= 0 && tempY < input.height) {\n        let srcIndex = (tempY * input.width + tempX) * 4;\n        let dstIndex = (y * input.width + x) * 4;\n        \n        tempPixels[dstIndex] = input.pixels[srcIndex];\n        tempPixels[dstIndex + 1] = input.pixels[srcIndex + 1];\n        tempPixels[dstIndex + 2] = input.pixels[srcIndex + 2];\n        tempPixels[dstIndex + 3] = input.pixels[srcIndex + 3]; // Preserve alpha\n      } else {\n        tempPixels[(y * input.width + x) * 4 + 3] = 0; // Make out-of-bounds pixels transparent\n      }\n    }\n  }\n\n  output.pixels.set(tempPixels);\n  output.updatePixels();\n}\n",
-        "children": [],
-        "fileType": "file",
-        "isSelectedFile": false,
-        "_id": "67e12d53f90395a837f78bb0",
-        "createdAt": "2025-03-26T23:35:00.365Z",
-        "updatedAt": "2025-03-26T23:35:00.365Z",
-        "id": "67e12d53f90395a837f78bb0"
-      },
-      {
-        "name": "glitch.js",
-        "content": "let bodySegmentation;\nlet video;\nlet segmentation;\nlet personImage;\n\nlet options = {\n  maskType: \"person\",\n};\n\nlet portals = [];\nlet fishEye1;\nlet canvasWidth, canvasHeight;\n\n// **Easily Change Aspect Ratio Here**\nlet aspectRatio = 1 / 1;  // Change this to 4/3, 1/1, etc.\n\nfunction preload() {\n  // let images = 3;\n  // for (let i = 1; i <= images; i++) {\n  //   let path = 'images/' + i + '.jpeg';\n  //   loadImage(path, img => {\n  //     img.resize(640, 480);\n  //     portals.push(img);\n  //   });\n  // }\n  bodySegmentation = ml5.bodySegmentation(\"BodyPix\", options);\n}\n\nfunction setup() {\n  calculateCanvasSize();\n  \n  video = createCapture(VIDEO);\n // video.size(canvasWidth, canvasHeight);\n  video.hide();\n  calculateVideoDimensions();\n  bodySegmentation.detectStart(video, gotResults);\n\n  personImage = createImage(canvasWidth, canvasHeight);\n  fishEye1 = createGraphics(canvasWidth, canvasHeight);\n  \n  createCanvas(canvasWidth, canvasHeight);\n  frameRate(30);\n}\n\nfunction calculateVideoDimensions() {\n  if (windowWidth / windowHeight > aspectRatio) {\n    videoHeight = windowHeight;\n    videoWidth = videoHeight * aspectRatio;\n  } else {\n    videoWidth = windowWidth;\n    videoHeight = videoWidth / aspectRatio;\n  }\n}\n\nfunction draw() {\n  background(0);\n\n  applyAnimatedFisheyeEffect(video, fishEye1, width / 2, height / 2);\n  image(video, 0, 0, width, height);\n\n  if (segmentation) {  \n    copyForegroundPixels(fishEye1, segmentation.mask, personImage);\n    translate(width, 0);\n    scale(-1, 1);\n    image(personImage, 0, 0, width, height);\n  }\n}\n\n// **Calculate the largest possible size while keeping aspect ratio**\nfunction calculateCanvasSize() {\n  if (windowWidth / windowHeight > aspectRatio) {\n    canvasHeight = windowHeight;\n    canvasWidth = canvasHeight * aspectRatio;\n  } else {\n    canvasWidth = windowWidth;\n    canvasHeight = canvasWidth / aspectRatio;\n  }\n}\n\n// **Optimized function for copying pixels based on segmentation**\nfunction copyForegroundPixels(imgSource, imgMask, imgResult) {\n  imgSource.loadPixels();\n  imgMask.loadPixels();\n  imgResult.loadPixels();\n\n  let totalPixels = imgResult.pixels.length;\n  const imgChannels = 4;\n\n  for (let i = 0; i < totalPixels; i += imgChannels) {\n    let maskR = imgMask.pixels[i + 3]; // Read red channel of the mask\n\n    if (maskR === 255) { \n      imgResult.pixels[i + 3] = 0;\n    } else {\n      imgResult.pixels[i] = imgSource.pixels[i];\n      imgResult.pixels[i + 1] = imgSource.pixels[i + 1];\n      imgResult.pixels[i + 2] = imgSource.pixels[i + 2];\n      imgResult.pixels[i + 3] = 255; // Keep fully opaque\n    }\n  }\n\n  imgResult.updatePixels();\n}\n\n// **Callback for body segmentation**\nfunction gotResults(result) {\n  segmentation = result;\n}\n\n// **Animated Fisheye Effect**\nfunction applyAnimatedFisheyeEffect(input, output, centerX, centerY) {\n  input.loadPixels();\n  output.loadPixels();\n  \n  let maxDistance = dist(centerX, centerY, 0, 0);\n  let tempPixels = new Uint8ClampedArray(output.pixels);\n\n  let time = frameCount / 10; // **Time-based animation**\n\n  for (let y = 0; y < input.height; y++) {\n    for (let x = 0; x < input.width; x++) {\n      let dx = x - centerX;\n      let dy = y - centerY;\n      let distance = sqrt(dx * dx + dy * dy);\n      let angle = atan2(dy, dx);\n\n      // **Apply distortion effect**\n      distance = distance + 100 * sin((distance / 10) + time);\n\n      let tempX = floor(centerX + cos(angle) * distance);\n      let tempY = floor(centerY + sin(angle) * distance);\n\n      if (tempX >= 0 && tempX < input.width && tempY >= 0 && tempY < input.height) {\n        let srcIndex = (tempY * input.width + tempX) * 4;\n        let dstIndex = (y * input.width + x) * 4;\n        \n        tempPixels[dstIndex] = input.pixels[srcIndex];\n        tempPixels[dstIndex + 1] = input.pixels[srcIndex + 1];\n        tempPixels[dstIndex + 2] = input.pixels[srcIndex + 2];\n        tempPixels[dstIndex + 3] = input.pixels[srcIndex + 3]; // Preserve alpha\n      } else {\n        tempPixels[(y * input.width + x) * 4 + 3] = 0; // Make out-of-bounds pixels transparent\n      }\n    }\n  }\n\n  output.pixels.set(tempPixels);\n  output.updatePixels();\n}\n",
-        "children": [],
-        "fileType": "file",
-        "isSelectedFile": false,
-        "_id": "67e12d53f90395a837f78bb3",
-        "createdAt": "2025-03-26T23:35:00.365Z",
-        "updatedAt": "2025-03-26T23:35:00.365Z",
-        "id": "67e12d53f90395a837f78bb3"
-      }
-    ],
-    "createdAt": "2025-03-24T10:00:52.221Z",
-    "updatedAt": "2025-03-26T23:35:00.365Z",
-    "id": "1nLfUa1PU"
   },
   {
     "_id": "lrITLfSgG",

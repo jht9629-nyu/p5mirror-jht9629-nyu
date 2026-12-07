@@ -21,7 +21,8 @@ function draw1() {
 	var b = 0;
 	for (var y = 0; y < dim; y++) {
 		for (var x = 0; x < dim; x++) {
-			stroke(color(g,r,b));
+			// stroke(color(g,r,b));
+			stroke(color(b,g,r));
 			point(x,y);
 			r++;
 			if (r > 255) {

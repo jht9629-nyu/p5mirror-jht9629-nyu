@@ -1,8 +1,13 @@
 # Sketches for jht9629-nyu
-1254 sketches  
+1253 sketches  
+[2026-wk13-clock-draw copy](../../p5projects/2026-wk13-clock-draw%20copy-5ODVhuTmy) [[p5js](https://editor.p5js.org/jht9629-nyu/sketches/5ODVhuTmy)]<!-- 2026-12-07T10:32:29.347Z -->  
+[Final copy](../../p5projects/Final%20copy-Aw9yteNgV) [[p5js](https://editor.p5js.org/jht9629-nyu/sketches/Aw9yteNgV)]<!-- 2026-12-07T10:32:10.178Z -->  
+[CORS bug demo](../../p5projects/CORS%20bug%20demo-EY7PtpKAG) [[p5js](https://editor.p5js.org/jht9629-nyu/sketches/EY7PtpKAG)]<!-- 2026-12-07T10:30:36.506Z -->  
+[ICM Week 1 Assignment - Self Portrait copy](../../p5projects/ICM%20Week%201%20Assignment%20-%20Self%20Portrait%20copy-bxKaEtXBv) [[p5js](https://editor.p5js.org/jht9629-nyu/sketches/bxKaEtXBv)]<!-- 2026-12-07T04:46:26.870Z -->  
+[2026-wk13-clock-draw](../../p5projects/2026-wk13-clock-draw-Tn8WR_ZN-) [[p5js](https://editor.p5js.org/jht9629-nyu/sketches/Tn8WR_ZN-)]<!-- 2026-12-05T12:03:24.500Z -->  
+[2026-wk12-jht1900-first v1](../../p5projects/2026-wk12-jht1900-first%20v1-bp3xsrrUw) [[p5js](https://editor.p5js.org/jht9629-nyu/sketches/bp3xsrrUw)]<!-- 2026-11-30T16:43:21.698Z -->  
 [2026-wk12-jht1900-first v1.2](../../p5projects/2026-wk12-jht1900-first%20v1.2-pm_Hh0xh4) [[p5js](https://editor.p5js.org/jht9629-nyu/sketches/pm_Hh0xh4)]<!-- 2026-11-29T23:15:14.779Z -->  
 [2026-wk12-jht1900-first v1.1](../../p5projects/2026-wk12-jht1900-first%20v1.1-MpY0L88I8) [[p5js](https://editor.p5js.org/jht9629-nyu/sketches/MpY0L88I8)]<!-- 2026-11-29T16:10:27.688Z -->  
-[2026-wk12-jht1900-first v1](../../p5projects/2026-wk12-jht1900-first%20v1-bp3xsrrUw) [[p5js](https://editor.p5js.org/jht9629-nyu/sketches/bp3xsrrUw)]<!-- 2026-11-29T16:02:37.664Z -->  
 [2026-wk12-jht1900-first v3](../../p5projects/2026-wk12-jht1900-first%20v3-Nyp218p8D) [[p5js](https://editor.p5js.org/jht9629-nyu/sketches/Nyp218p8D)]<!-- 2026-11-29T15:42:22.445Z -->  
 [2026-wk12-jht1900-first v2](../../p5projects/2026-wk12-jht1900-first%20v2-JNg4mEKQX) [[p5js](https://editor.p5js.org/jht9629-nyu/sketches/JNg4mEKQX)]<!-- 2026-11-29T15:40:35.790Z -->  
 [2026-WK09-Melting-Me-Yijie](../../p5projects/2026-WK09-Melting-Me-Yijie-l4l3fXXL9) [[p5js](https://editor.p5js.org/jht9629-nyu/sketches/l4l3fXXL9)]<!-- 2026-11-23T16:15:32.357Z -->  
@@ -347,7 +352,6 @@
 [Atom brontomerus](../../p5projects/Atom%20brontomerus-oc6ZatqXA) [[p5js](https://editor.p5js.org/jht9629-nyu/sketches/oc6ZatqXA)]<!-- 2026-03-04T12:30:16.784Z -->  
 [faceMesh-keypoints v1](../../p5projects/faceMesh-keypoints%20v1-tnEBxY2SB) [[p5js](https://editor.p5js.org/jht9629-nyu/sketches/tnEBxY2SB)]<!-- 2026-03-04T12:29:09.660Z -->  
 [faceMesh-keypoints --ml5](../../p5projects/faceMesh-keypoints%20-ml5-9fOM25TRl) [[p5js](https://editor.p5js.org/jht9629-nyu/sketches/9fOM25TRl)]<!-- 2026-03-03T01:24:24.814Z -->  
-[Final copy](../../p5projects/Final%20copy-Aw9yteNgV) [[p5js](https://editor.p5js.org/jht9629-nyu/sketches/Aw9yteNgV)]<!-- 2025-12-08T20:19:49.750Z -->  
 [OpenAI API Example-ArtistBot copy](../../p5projects/OpenAI%20API%20Example-ArtistBot%20copy-2szUX-iU7) [[p5js](https://editor.p5js.org/jht9629-nyu/sketches/2szUX-iU7)]<!-- 2025-12-08T20:09:13.681Z -->  
 [Final copy](../../p5projects/Final%20copy-HJlpNjs7w) [[p5js](https://editor.p5js.org/jht9629-nyu/sketches/HJlpNjs7w)]<!-- 2025-12-08T19:30:34.490Z -->  
 [P.Comp - p5.web serial test copy](../../p5projects/P.Comp%20-%20p5.web%20serial%20test%20copy-0zXo9HbXn) [[p5js](https://editor.p5js.org/jht9629-nyu/sketches/0zXo9HbXn)]<!-- 2025-12-03T20:28:03.548Z -->  
@@ -472,8 +476,6 @@
 [RaFia self portrait copy](../../p5projects/RaFia%20self%20portrait%20copy-WcFLrf2hA) [[p5js](https://editor.p5js.org/jht9629-nyu/sketches/WcFLrf2hA)]<!-- 2025-09-15T13:23:04.731Z -->  
 [Self Portrait\_Althea Xiu copy](../../p5projects/Self%20Portrait_Althea%20Xiu%20copy-t7H7YaU49) [[p5js](https://editor.p5js.org/jht9629-nyu/sketches/t7H7YaU49)]<!-- 2025-09-15T12:55:21.781Z -->  
 [icm 2025 week 01 v1](../../p5projects/icm%202025%20week%2001%20v1-REjT1D-nC) [[p5js](https://editor.p5js.org/jht9629-nyu/sketches/REjT1D-nC)]<!-- 2025-09-08T20:21:48.793Z -->  
-[law of detachment f2](../../p5projects/law%20of%20detachment%20f2-SrelAPCUk) [[p5js](https://editor.p5js.org/jht9629-nyu/sketches/SrelAPCUk)]<!-- 2025-09-03T12:52:39.113Z -->  
-[law of detachment copy](../../p5projects/law%20of%20detachment%20copy-PQzI4NS3O) [[p5js](https://editor.p5js.org/jht9629-nyu/sketches/PQzI4NS3O)]<!-- 2025-09-03T12:50:21.677Z -->  
 [video pixel scan copy](../../p5projects/video%20pixel%20scan%20copy-heaOtyFJz) [[p5js](https://editor.p5js.org/jht9629-nyu/sketches/heaOtyFJz)]<!-- 2025-08-25T00:56:30.720Z -->  
 [Scarce abacus truchet v1](../../p5projects/Scarce%20abacus%20truchet%20v1-FkiTjW9bk) [[p5js](https://editor.p5js.org/jht9629-nyu/sketches/FkiTjW9bk)]<!-- 2025-08-20T16:23:31.146Z -->  
 [ims-03-jht truchet tiles pause v4](../../p5projects/ims-03-jht%20truchet%20tiles%20pause%20v4-ZU4qwXI2E) [[p5js](https://editor.p5js.org/jht9629-nyu/sketches/ZU4qwXI2E)]<!-- 2025-08-20T16:21:39.199Z -->  
@@ -677,7 +679,6 @@
 [ims02 Unexpected-cut-mask](../../p5projects/ims02%20Unexpected-cut-mask-v_diZAkZQ) [[p5js](https://editor.p5js.org/jht9629-nyu/sketches/v_diZAkZQ)]<!-- 2025-03-27T14:25:06.028Z -->  
 [blendMode](../../p5projects/blendMode-h47LHGYre) [[p5js](https://editor.p5js.org/jht9629-nyu/sketches/h47LHGYre)]<!-- 2025-03-27T13:52:15.509Z -->  
 [bodySegmentation-mask-body-parts v0](../../p5projects/bodySegmentation-mask-body-parts%20v0-J4z_gwHVu) [[p5js](https://editor.p5js.org/jht9629-nyu/sketches/J4z_gwHVu)]<!-- 2025-03-27T02:35:58.726Z -->  
-[portals by oliviaemlee v0](../../p5projects/portals%20by%20oliviaemlee%20v0-1nLfUa1PU) [[p5js](https://editor.p5js.org/jht9629-nyu/sketches/1nLfUa1PU)]<!-- 2025-03-26T23:35:00.365Z -->  
 [ims01-omi v0](../../p5projects/ims01-omi%20v0-wlzgvuYeV) [[p5js](https://editor.p5js.org/jht9629-nyu/sketches/wlzgvuYeV)]<!-- 2025-03-26T23:29:29.583Z -->  
 [ims01-Vi v1](../../p5projects/ims01-Vi%20v1-87bm2iiek) [[p5js](https://editor.p5js.org/jht9629-nyu/sketches/87bm2iiek)]<!-- 2025-03-26T20:56:37.646Z -->  
 [ims01-Jiaz v0](../../p5projects/ims01-Jiaz%20v0-lINisc3El) [[p5js](https://editor.p5js.org/jht9629-nyu/sketches/lINisc3El)]<!-- 2025-03-26T17:58:07.558Z -->  
@@ -992,7 +993,6 @@
 [p5moExamples lobby](../../p5projects/p5moExamples%20lobby-vP6sWN4Cu) [[p5js](https://editor.p5js.org/jht9629-nyu/sketches/vP6sWN4Cu)]<!-- 2024-05-07T20:49:26.961Z -->  
 [Firebase-createImg-slide-show](../../p5projects/Firebase-createImg-slide-show-FHDOjD2fW) [[p5js](https://editor.p5js.org/jht9629-nyu/sketches/FHDOjD2fW)]<!-- 2024-05-01T19:41:07.836Z -->  
 [p5moExamples shout 71](../../p5projects/p5moExamples%20shout%2071-NEIgP4oAE) [[p5js](https://editor.p5js.org/jht9629-nyu/sketches/NEIgP4oAE)]<!-- 2024-05-01T15:53:49.422Z -->  
-[CORS bug demo](../../p5projects/CORS%20bug%20demo-EY7PtpKAG) [[p5js](https://editor.p5js.org/jht9629-nyu/sketches/EY7PtpKAG)]<!-- 2024-05-01T01:47:04.108Z -->  
 [FINAL 6.0 - VIDEO CAPTURE copy](../../p5projects/FINAL%206.0%20-%20VIDEO%20CAPTURE%20copy-0R-3Egd0o) [[p5js](https://editor.p5js.org/jht9629-nyu/sketches/0R-3Egd0o)]<!-- 2024-04-29T15:39:25.744Z -->  
 [FINAL 7.0 copy](../../p5projects/FINAL%207.0%20copy-aeDl-yo4p) [[p5js](https://editor.p5js.org/jht9629-nyu/sketches/aeDl-yo4p)]<!-- 2024-04-29T15:17:04.115Z -->  
 [Aware mortarboard](../../p5projects/Aware%20mortarboard-Yyaf-yPvn) [[p5js](https://editor.p5js.org/jht9629-nyu/sketches/Yyaf-yPvn)]<!-- 2024-04-29T13:22:20.455Z -->  
@@ -1049,7 +1049,6 @@
 [3.5 circleX ui span buttons slider checkbox](../../p5projects/3.5%20circleX%20ui%20span%20buttons%20slider%20checkbox-bG2JhGUBX) [[p5js](https://editor.p5js.org/jht9629-nyu/sketches/bG2JhGUBX)]<!-- 2023-12-18T19:38:55.295Z -->  
 [audio amplitudes v6 copy](../../p5projects/audio%20amplitudes%20v6%20copy-hQmTAh6Hh) [[p5js](https://editor.p5js.org/jht9629-nyu/sketches/hQmTAh6Hh)]<!-- 2023-12-06T19:27:32.875Z -->  
 [2.2.3 circleX width ui](../../p5projects/2.2.3%20circleX%20width%20ui-rXhPgZ1k6) [[p5js](https://editor.p5js.org/jht9629-nyu/sketches/rXhPgZ1k6)]<!-- 2023-12-06T15:55:34.924Z -->  
-[ICM Week 1 Assignment - Self Portrait copy](../../p5projects/ICM%20Week%201%20Assignment%20-%20Self%20Portrait%20copy-bxKaEtXBv) [[p5js](https://editor.p5js.org/jht9629-nyu/sketches/bxKaEtXBv)]<!-- 2023-12-04T23:27:16.458Z -->  
 [CC 58 - Earthquake Visualization 3D](../../p5projects/CC%2058%20-%20Earthquake%20Visualization%203D-SJtBwJIcU) [[p5js](https://editor.p5js.org/jht9629-nyu/sketches/SJtBwJIcU)]<!-- 2023-12-02T16:28:08.157Z -->  
 [text points perlin noise copy](../../p5projects/text%20points%20perlin%20noise%20copy-bn2zSATZ_) [[p5js](https://editor.p5js.org/jht9629-nyu/sketches/bn2zSATZ_)]<!-- 2023-11-29T19:39:00.931Z -->  
 [text points perlin noise copy](../../p5projects/text%20points%20perlin%20noise%20copy-LWxzFjwYs) [[p5js](https://editor.p5js.org/jht9629-nyu/sketches/LWxzFjwYs)]<!-- 2023-11-27T18:51:15.861Z -->  
